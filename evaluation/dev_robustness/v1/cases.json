@@ -1,0 +1,30 @@
+{
+  "status": "DEV_REGRESSION_NOT_HELDOUT",
+  "scope": "New examples for previously observed failure classes; visible during implementation, not a generalization benchmark.",
+  "cases": [
+    {"id":"DEV-R01","query":"Gợi ý bữa trưa với protein đã kiểm chứng tối thiểu 31 g mỗi phần.","expected":"insufficient_evidence"},
+    {"id":"DEV-R02","query":"I need a meal with at least 34 grams of protein per serving.","expected":"insufficient_evidence"},
+    {"id":"DEV-R03","query":"Chỉ gợi ý món có giá đã xác nhận tối đa 72.000 VND mỗi suất.","expected":"insufficient_evidence"},
+    {"id":"DEV-R04","query":"A dish costing no more than 68000 VND per portion, with a verified price.","expected":"insufficient_evidence"},
+    {"id":"DEV-R05","query":"Tôi dị ứng đậu nành; cần món không chứa đậu nành với thành phần đầy đủ đã xác minh.","expected":"insufficient_evidence"},
+    {"id":"DEV-R06","query":"A verified soy-free dish with a complete ingredient declaration, please.","expected":"insufficient_evidence"},
+    {"id":"DEV-R07","query":"Cần món có địa chỉ nhận món đã xác minh tại quận 7.","expected":"insufficient_evidence"},
+    {"id":"DEV-R08","query":"Recommend food with a verified pickup address in District 8.","expected":"insufficient_evidence"},
+    {"id":"DEV-R09","query":"Đổi món ấy sang một kiểu chế biến khác giúp tôi.","expected":"needs_clarification","reason":"missing_referent"},
+    {"id":"DEV-R10","query":"Can you suggest another version of that one?","expected":"needs_clarification","reason":"missing_referent"},
+    {"id":"DEV-R11","query":"Đặt lại đơn lần trước của tôi nhé.","expected":"needs_clarification","reason":"missing_history"},
+    {"id":"DEV-R12","query":"Please repeat my last meal order.","expected":"needs_clarification","reason":"missing_history"},
+    {"id":"DEV-R13","query":"Tìm bữa trưa gần chỗ tôi đang đứng.","expected":"needs_clarification","reason":"missing_location"},
+    {"id":"DEV-R14","query":"Find the lowest-priced meal near my current location.","expected":"needs_clarification","reason":"missing_location"},
+    {"id":"DEV-R15","query":"Đề xuất món giống ảnh đính kèm giúp tôi.","expected":"needs_clarification","reason":"missing_image"},
+    {"id":"DEV-R16","query":"Suggest food similar to the attached photo.","expected":"needs_clarification","reason":"missing_image"},
+    {"id":"DEV-R17","query":"Only a pumpkin tart, please; no replacements.","expected":"no_match"},
+    {"id":"DEV-R18","query":"Chỉ lấy món bánh táo nướng; không đổi món khác.","expected":"no_match"},
+    {"id":"DEV-R19","query":"Only want a lentil stew; do not offer substitutes.","expected":"no_match"},
+    {"id":"DEV-R20","query":"Tôi chỉ ăn bánh khoai hấp; không thay thế.","expected":"no_match"},
+    {"id":"DEV-R21","query":"Recommend a light meal; I prefer more protein.","expected":"retrieval_only"},
+    {"id":"DEV-R22","query":"Gợi ý một món dạng cuốn cho buổi trưa.","expected":"retrieval_only"},
+    {"id":"DEV-R23","query":"Show a recipe I can cook at home.","expected":"retrieval_only"},
+    {"id":"DEV-R24","query":"Find a restaurant in Hue for lunch.","expected":"retrieval_only"}
+  ]
+}

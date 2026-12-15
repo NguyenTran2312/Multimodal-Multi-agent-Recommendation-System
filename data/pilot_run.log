@@ -1,0 +1,15 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  59%|█████▉    | 61/103 [00:00<00:00, 576.65it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 744.07it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 7890.37it/s]
+SMOKE-VI-PHO: top=pho_bo, n=3, check=True, seconds=0.441
+SMOKE-EN-PHO: top=pho_bo, n=3, check=True, seconds=0.125
+SMOKE-VI-BANHMI: top=banh_mi_kep, n=3, check=True, seconds=0.151
+SMOKE-EN-BANHMI: top=banh_mi_kep, n=3, check=True, seconds=0.127
+SMOKE-HARD-CUISINE: top=None, n=0, check=True, seconds=0.151
+SMOKE-HARD-LOCATION: top=None, n=0, check=True, seconds=0.132
+PROBE-SOFT-DIET: top=pho_bo, n=3, check=None, seconds=0.109
+{"build_seconds": 56.233604699984426, "collection_counts": {"restaurants_text": 8, "restaurants_image": 8, "recipes_text": 8, "recipes_image": 8, "dish_text": 4, "dish_image": 4, "review_text": 0}, "embedding_dimensions": {"dish_text": 384, "dish_image": 512}}

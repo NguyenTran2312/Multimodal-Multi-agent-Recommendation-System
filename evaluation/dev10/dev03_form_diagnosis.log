@@ -1,0 +1,6 @@
+Frozen dev10/v1 verified: 24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 9408.03it/s]
+DEV-03 {'form': 'pancake', 'scores': {'noodle_soup': 0.26614967654359994, 'noodle_dish': 0.3163320403775844, 'roll': 0.29778003778036566, 'pancake': 0.33717829749157097, 'rice': 0.30727021076460204, 'sandwich': 0.24773515961912937}, 'margin': 0.020846257113986577, 'accepted': False, 'minimum_similarity': 0.2, 'minimum_margin': 0.03, 'calibrated_probability': False}
+DEV-04 {'form': 'noodle_soup', 'scores': {'noodle_soup': 0.3197856363700511, 'noodle_dish': 0.30196315981052296, 'roll': 0.25952147603743714, 'pancake': 0.22433428987784804, 'rice': 0.2378717776079243, 'sandwich': 0.20888362345800807}, 'margin': 0.017822476559528122, 'accepted': False, 'minimum_similarity': 0.2, 'minimum_margin': 0.03, 'calibrated_probability': False}

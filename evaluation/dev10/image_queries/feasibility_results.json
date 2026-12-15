@@ -1,0 +1,712 @@
+{
+  "timestamp_utc": "2026-12-14T01:18:47.373469+00:00",
+  "paid_api_calls": 0,
+  "llm_generation_run": false,
+  "production_modified": false,
+  "index_rebuilt": false,
+  "query_assets_indexed": false,
+  "counts_before": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 19,
+    "dish_image": 16,
+    "review_text": 0
+  },
+  "counts_after": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 19,
+    "dish_image": 16,
+    "review_text": 0
+  },
+  "semantic_index_sha256_before": "b4b5f8b1e1e0a50d0a4a2f26b5eae39dd65d6c9b6921d2bdda73bc452139f526",
+  "semantic_index_sha256_after": "b4b5f8b1e1e0a50d0a4a2f26b5eae39dd65d6c9b6921d2bdda73bc452139f526",
+  "manifest_sha256": "5a55303fff046d45b1c4360ae442c9c8f84e99f5fc74d5f8d0dfa4a24d650432",
+  "prepared_cases_sha256": "298838e58a9e23e14d786324a52d4d39052a61f4d6559d3d382bc34af1e1ff08",
+  "source_sha256": {
+    "src/config.py": "f7fa7d062371adcf1dbb1456619ef4933bbcccddde04dca5d51a5ea6dbddc301",
+    "src/__init__.py": "ba4ab19bf78617be57332d8cc8e9d23f1c3702d4b6e5b2b6a886c3785a6e00ae",
+    "src/agents/nutrition.py": "89f322dcadc22be264c2aff49cde562ec25310d31c7fdefeab7b19049360a93c",
+    "src/agents/profile.py": "1130b26e6d18db3d880d8d1ed00ebc17b9176b5fc29748d9c2c82833918a0124",
+    "src/agents/prompt_policy.py": "c845d36f1405cb3c985a572282ef42f1c1e60601509eea1d8675762944ec08ed",
+    "src/agents/recommender.py": "3f793da81121d9f1cb12a78fac554db4aba3be839dcb58333064c5fffd0d16aa",
+    "src/agents/schemas.py": "6623302ef0b8d2c69ed989ae423f699bf578d2711eaabbef4fc9952f6aaa3186",
+    "src/agents/style.py": "24afe72eaf46f7d5d75d1b20d95d2e9e0709eda84440e277f6698a26152c0388",
+    "src/agents/trends.py": "66758b533374c79893f2a7e08de0f1d464751079169ca8a416feb46233dc6c07",
+    "src/agents/_common.py": "11a72e94a31b4fcdfa24fd7edd5a8f729578b6f32b665e0a7c9c7de0436bacc7",
+    "src/agents/__init__.py": "976d45cf97a86a3978eef21668349fc243181ba10e71ac1d7c03560f0f43fcf3",
+    "src/data/external.py": "9865eabd3151c0c32bcaf8e629c66f98fd2d5883e836545f0f86d13903d5eeb0",
+    "src/data/loader.py": "839b45fc173260c04b11519fcdc2543f08f3ca36e5563fa63191a0a873d29e4d",
+    "src/data/models.py": "de66c3e2dd9d1ccaa973042975f962c378565a3f8e939c5882b151e57cb74e60",
+    "src/data/preprocessing.py": "7a1f663c0e7276fa1b5ece4ad2cad237c932b8e72b06432fa2e2d95d99c2ee27",
+    "src/data/vietnamese.py": "ff7b9b9474df53cf3dcd306a4b5411858cc278e8b87f04b10288eeb30cfe32cb",
+    "src/data/__init__.py": "e594ff63687d2af8ce687fcb881115b1602a0406ffdec916df6ea546d91ec296",
+    "src/embeddings/image.py": "127fc1c5a598989591a0d6de362a1934be26bd3d0c2f4d9c6a5ad0cc9f57e4a1",
+    "src/embeddings/text.py": "68187429efbee508996810797b84851e21c991f386114b74afb3c0dcc9140534",
+    "src/embeddings/__init__.py": "9c2b81d6eb3f84b5497392c7e085eeef0daab1f34e84da0a7b62ddf7157269ed",
+    "src/retrieval/dietary.py": "5ce710fc22af7075456f30ab43c7c7f678522140cecd1e588cf891f1a82976ce",
+    "src/retrieval/dish_constraints.py": "374aeaecc67cd8d4657ea7a3a18aaeb16f8b6a69db88b29ba349d6e227f76f98",
+    "src/retrieval/external.py": "83f60e0d1867e24b9376f2ae1fcd180a2885968751ac6812aedf18cfd15f7b8a",
+    "src/retrieval/fusion.py": "361e07dc0dd14ef28de1540fb3ecf87f561ddd3d12652f0eabddd17f6bbf5b17",
+    "src/retrieval/ranking.py": "97205a76b35eca2d585aa4597b7d0b9dcb4e0bf13f968ec0c41ae43197d3a5a9",
+    "src/retrieval/search.py": "4246824413d8d810818d64d86fc23edfc580dd7cb68113e6643cd15865d8810c",
+    "src/retrieval/vector_store.py": "14c8aa12a2e9ed8d947197f61d012398e984f76a9b27019583b6ca0ca083558f",
+    "src/retrieval/__init__.py": "5adc8388fd37824a421b34088c30696e707d0bd0a3d2c5e15de720575be01f59",
+    "src/tools/web_search.py": "d2930e685fa658c21bfb1a7dc1c49bf4815f588118f5caa1e13ef8d0b5c4a823",
+    "src/tools/__init__.py": "51c87cc1e33cf37b2966ccbfb380330b81fbe8343ed109f617ce8278457a92f0",
+    "src/ui/chatbot.py": "04ed2eda24b29fef66b4d02b053d9a50971830e73f86d8ba0fbf41a97f487291",
+    "src/ui/__init__.py": "227cdbcc1b06c64d11bedb221806a50a74aaf778bb51bd6999c46e1a181c6a1a",
+    "src/workflow/recommendation.py": "227ca10a1aed0f0c9e364f74eb2b1ed9d43a1d2918ad80d356c1db6c58137d65",
+    "src/workflow/__init__.py": "c0b6168be4d75b1fbda889b070eb998b953e90fb01d961d8ef6164eb1fc14c30"
+  },
+  "image_embedding": {
+    "model": "openai/clip-vit-base-patch32",
+    "dimension": 512,
+    "count": 5,
+    "device": "cpu",
+    "embedding_seconds": 48.4029691000178,
+    "search_seconds": 0.026371399988420308
+  },
+  "independence": {
+    "flagged_pairs": [],
+    "minimum_query_gallery_hamming": 14,
+    "minimum_query_query_hamming": 20
+  },
+  "runtime_contract": {
+    "retrieve_signature": "(store, query: 'str', preferences: 'UserPreferences', *, candidate_depth: 'int' = 20, retrieval_k: 'int' = 3, web_search_client=None, web_candidate_extractor=None) -> 'list[dict]'",
+    "workflow_signature": "(self, query: 'str') -> 'dict'",
+    "graph_workflow_signature": "(self, query: 'str') -> 'dict'",
+    "state_fields": [
+      "query",
+      "preferences",
+      "profile",
+      "candidates",
+      "trends",
+      "style",
+      "nutrition",
+      "recommendations",
+      "status"
+    ],
+    "ui_chat_interface": "gr.ChatInterface(fn=chat), default text input; no uploader/multimodal flag",
+    "image_query_binding_checks": [
+      {
+        "case_id": "DEV-03",
+        "supported": false,
+        "error": "got an unexpected keyword argument 'query_image'"
+      },
+      {
+        "case_id": "DEV-04",
+        "supported": false,
+        "error": "got an unexpected keyword argument 'query_image'"
+      },
+      {
+        "case_id": "DEV-05",
+        "supported": false,
+        "error": "got an unexpected keyword argument 'query_image'"
+      },
+      {
+        "case_id": "DEV-06",
+        "supported": false,
+        "error": "got an unexpected keyword argument 'query_image'"
+      },
+      {
+        "case_id": "DEV-07",
+        "supported": false,
+        "error": "got an unexpected keyword argument 'query_image'"
+      }
+    ],
+    "note": "Signature binding only; rejected before execution. No LLM/API was invoked."
+  },
+  "component_probes": [
+    {
+      "case_id": "DEV-03",
+      "component_status": "PASS_EXECUTION_ONLY",
+      "end_to_end_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "input": "pixels only; no captions, concept labels or query text supplied",
+      "top3_distinct_concepts": [
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "name": "Bánh xèo",
+          "distance": 0.3779044449329376
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.4055243134498596
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.44355034828186035
+        }
+      ],
+      "all_distinct_concepts": [
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "name": "Bánh xèo",
+          "distance": 0.3779044449329376
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.4055243134498596
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.44355034828186035
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "name": "Cao lầu",
+          "distance": 0.44723859429359436
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.5025273561477661
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "name": "Bún thịt nướng",
+          "distance": 0.5086492896080017
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.5314815044403076
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "name": "Mì Quảng",
+          "distance": 0.5349448919296265
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.5383501648902893
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "name": "Bún riêu cua",
+          "distance": 0.5438724160194397
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt",
+          "distance": 0.5562882423400879
+        },
+        {
+          "id": "commons:130623310",
+          "concept_id": "pho_bo",
+          "name": "Phở bò",
+          "distance": 0.5600101351737976
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "name": "Bánh mì kẹp thịt heo",
+          "distance": 0.5813055634498596
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "name": "Bún chả",
+          "distance": 0.6332162618637085
+        }
+      ],
+      "relevance_labels": null,
+      "metrics": null
+    },
+    {
+      "case_id": "DEV-04",
+      "component_status": "PASS_EXECUTION_ONLY",
+      "end_to_end_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "input": "pixels only; no captions, concept labels or query text supplied",
+      "top3_distinct_concepts": [
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.20138292014598846
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.21525776386260986
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.26015958189964294
+        }
+      ],
+      "all_distinct_concepts": [
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.20138292014598846
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.21525776386260986
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.26015958189964294
+        },
+        {
+          "id": "commons:130623310",
+          "concept_id": "pho_bo",
+          "name": "Phở bò",
+          "distance": 0.28014087677001953
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "name": "Bún riêu cua",
+          "distance": 0.32058438658714294
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "name": "Mì Quảng",
+          "distance": 0.3695830702781677
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "name": "Bún chả",
+          "distance": 0.4459240436553955
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.4696854054927826
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "name": "Cao lầu",
+          "distance": 0.47285085916519165
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt",
+          "distance": 0.5279668569564819
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "name": "Bánh xèo",
+          "distance": 0.5367811918258667
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "name": "Bún thịt nướng",
+          "distance": 0.5504379272460938
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.5733926892280579
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "name": "Bánh mì kẹp thịt heo",
+          "distance": 0.580135703086853
+        }
+      ],
+      "relevance_labels": null,
+      "metrics": null
+    },
+    {
+      "case_id": "DEV-05",
+      "component_status": "PASS_EXECUTION_ONLY",
+      "end_to_end_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "input": "pixels only; no captions, concept labels or query text supplied",
+      "top3_distinct_concepts": [
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "name": "Phở bò",
+          "distance": 0.25929051637649536
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.26191937923431396
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.27550846338272095
+        }
+      ],
+      "all_distinct_concepts": [
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "name": "Phở bò",
+          "distance": 0.25929051637649536
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.26191937923431396
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.27550846338272095
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "name": "Bún riêu cua",
+          "distance": 0.29461580514907837
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.3368033170700073
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "name": "Mì Quảng",
+          "distance": 0.40597087144851685
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "name": "Cao lầu",
+          "distance": 0.4146195650100708
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "name": "Bún chả",
+          "distance": 0.443691611289978
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "name": "Bún thịt nướng",
+          "distance": 0.49442315101623535
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.4977365732192993
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt",
+          "distance": 0.5247503519058228
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.5463367104530334
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "name": "Bánh mì kẹp thịt heo",
+          "distance": 0.5777648091316223
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "name": "Bánh xèo",
+          "distance": 0.5984992980957031
+        }
+      ],
+      "relevance_labels": null,
+      "metrics": null
+    },
+    {
+      "case_id": "DEV-06",
+      "component_status": "PASS_EXECUTION_ONLY",
+      "end_to_end_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "input": "pixels only; no captions, concept labels or query text supplied",
+      "top3_distinct_concepts": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.31074976921081543
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.38178494572639465
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "name": "Cao lầu",
+          "distance": 0.38900282979011536
+        }
+      ],
+      "all_distinct_concepts": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.31074976921081543
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.38178494572639465
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "name": "Cao lầu",
+          "distance": 0.38900282979011536
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.41284286975860596
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "name": "Phở bò",
+          "distance": 0.4433574378490448
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "name": "Bún riêu cua",
+          "distance": 0.48588496446609497
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "name": "Bún chả",
+          "distance": 0.5588716864585876
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.5732187628746033
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "name": "Mì Quảng",
+          "distance": 0.576512336730957
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "name": "Bánh mì kẹp thịt heo",
+          "distance": 0.6588523983955383
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.6734359860420227
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "name": "Bánh xèo",
+          "distance": 0.7105892300605774
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt",
+          "distance": 0.761272132396698
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "name": "Bún thịt nướng",
+          "distance": 0.7919889688491821
+        }
+      ],
+      "relevance_labels": null,
+      "metrics": null
+    },
+    {
+      "case_id": "DEV-07",
+      "component_status": "PASS_EXECUTION_ONLY",
+      "end_to_end_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "input": "pixels only; no captions, concept labels or query text supplied",
+      "top3_distinct_concepts": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt",
+          "distance": 0.4181901812553406
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.5012168884277344
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.5539679527282715
+        }
+      ],
+      "all_distinct_concepts": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt",
+          "distance": 0.4181901812553406
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt",
+          "distance": 0.5012168884277344
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "name": "Cơm tấm sườn",
+          "distance": 0.5539679527282715
+        },
+        {
+          "id": "commons:130623310",
+          "concept_id": "pho_bo",
+          "name": "Phở bò",
+          "distance": 0.5789448022842407
+        },
+        {
+          "id": "commons:146364392",
+          "concept_id": "banh_mi_kep",
+          "name": "Bánh mì kẹp",
+          "distance": 0.5845875144004822
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "name": "Phở gà",
+          "distance": 0.5848084688186646
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "name": "Bánh xèo",
+          "distance": 0.5851058959960938
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "name": "Cao lầu",
+          "distance": 0.6218019723892212
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "name": "Bún bò Huế",
+          "distance": 0.6319563388824463
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "name": "Hủ tiếu Nam Vang nước",
+          "distance": 0.6345386505126953
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "name": "Mì Quảng",
+          "distance": 0.6657987236976624
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "name": "Bún chả",
+          "distance": 0.7091847658157349
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "name": "Bún riêu cua",
+          "distance": 0.7416502237319946
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "name": "Bún thịt nướng",
+          "distance": 0.7710232734680176
+        }
+      ],
+      "relevance_labels": null,
+      "metrics": null
+    }
+  ],
+  "dev07_temperature_check": {
+    "where": {
+      "serving_temperature": {
+        "$in": [
+          "cold",
+          "room_temperature"
+        ]
+      }
+    },
+    "dish_image_matching_ids": [],
+    "dish_text_matching_ids": [
+      "recipe_profile_10"
+    ],
+    "note": "No image record has confirmed cold/room-temperature evidence. Recipe profile evidence is text-only and not transferable to photographed variants."
+  },
+  "note": "Component nearest-neighbor results are not relevance grades, image recognition accuracy or completed image/combined dev evaluation. No new fusion/exclusion/vision logic added."
+}

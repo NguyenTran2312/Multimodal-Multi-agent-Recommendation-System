@@ -1,0 +1,515 @@
+{
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=hu+tieu+nam+vang&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+  "pages": [
+    {
+      "pageid": 89820352,
+      "ns": 6,
+      "title": "File:Hủ tiếu Nam Vang giò 2.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3034883,
+          "width": 3120,
+          "height": 4160,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/H%E1%BB%A7_ti%E1%BA%BFu_Nam_Vang_gi%C3%B2_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_Vang_gi%C3%B2_2.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89820352",
+          "sha1": "0792f52980db68d3fbc25f46f6b274fdbbc7f5db",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-01-13 09:26:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hủ tiếu Nam Vang giò 2",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hủ tiếu|Kuy teav|Self-published work|PD-self|Photos uploaded by User:Phương Huy",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Hủ tiếu Nam Vang giò 2",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://vi.wikipedia.org/wiki/User:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User:Phương Huy\">Phương Huy</a> (<a href=\"https://vi.wikipedia.org/wiki/User_talk:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User talk:Phương Huy\">thảo luận</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 89820376,
+      "ns": 6,
+      "title": "File:Hủ tiếu Nam vang giò.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2937403,
+          "width": 3120,
+          "height": 4160,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89820376",
+          "sha1": "529dc60b0a6fd1646d18afe73f66f4a4052de14b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-01-13 09:24:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hủ tiếu Nam vang giò",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hủ tiếu|Kuy teav|Self-published work|PD-self|Photos uploaded by User:Phương Huy",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Hủ tiếu Nam vang giò",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://vi.wikipedia.org/wiki/User:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User:Phương Huy\">Phương Huy</a> (<a href=\"https://vi.wikipedia.org/wiki/User_talk:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User talk:Phương Huy\">thảo luận</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 89820355,
+      "ns": 6,
+      "title": "File:Hủ tiếu nam vang giò 3.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3121951,
+          "width": 3120,
+          "height": 4160,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_3.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89820355",
+          "sha1": "3eeeafe9dd0ed5e9fc6eb4a75deefae15de17009",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-01-13 09:27:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hủ tiếu nam vang giò 3",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hủ tiếu|Kuy teav|Self-published work|PD-self|Photos uploaded by User:Phương Huy",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Hủ tiếu nam vang giò 3",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://vi.wikipedia.org/wiki/User:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User:Phương Huy\">Phương Huy</a> (<a href=\"https://vi.wikipedia.org/wiki/User_talk:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User talk:Phương Huy\">thảo luận</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 89820357,
+      "ns": 6,
+      "title": "File:Hủ tiếu nam vang giò 4.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3243935,
+          "width": 3120,
+          "height": 4160,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_4.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89820357",
+          "sha1": "9b91bfdb917ab558231d469dd7ca6dcfa05d97c0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-01-13 09:27:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hủ tiếu nam vang giò 4",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hủ tiếu|Kuy teav|Self-published work|PD-self|Photos uploaded by User:Phương Huy",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Hủ tiếu nam vang giò 4",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://vi.wikipedia.org/wiki/User:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User:Phương Huy\">Phương Huy</a> (<a href=\"https://vi.wikipedia.org/wiki/User_talk:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User talk:Phương Huy\">thảo luận</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 89820365,
+      "ns": 6,
+      "title": "File:Hủ tiếu nam vang giò 5.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3055147,
+          "width": 4160,
+          "height": 3120,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89820365",
+          "sha1": "8320f8f21cbc561313b12d76378f8a6f01ebf3fb",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-01-13 09:28:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hủ tiếu nam vang giò 5",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hủ tiếu|Kuy teav|Self-published work|PD-self|Photos uploaded by User:Phương Huy",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Hủ tiếu nam vang giò 5",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://vi.wikipedia.org/wiki/User:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User:Phương Huy\">Phương Huy</a> (<a href=\"https://vi.wikipedia.org/wiki/User_talk:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User talk:Phương Huy\">thảo luận</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 89820372,
+      "ns": 6,
+      "title": "File:Hủ tiếu nam vang giò 6.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2246490,
+          "width": 3120,
+          "height": 4160,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_nam_vang_gi%C3%B2_6.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89820372",
+          "sha1": "5367d0090803e1c8594a1edff197762400675da6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-01-13 09:28:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hủ tiếu nam vang giò 6",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hủ tiếu|Kuy teav|Self-published work|PD-self|Photos uploaded by User:Phương Huy",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Hủ tiếu nam vang giò 6",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://vi.wikipedia.org/wiki/User:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User:Phương Huy\">Phương Huy</a> (<a href=\"https://vi.wikipedia.org/wiki/User_talk:Ph%C6%B0%C6%A1ng_Huy\" class=\"extiw\" title=\"vi:User talk:Phương Huy\">thảo luận</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

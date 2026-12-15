@@ -1,0 +1,1339 @@
+{
+  "version": "dev10-v1",
+  "status": "USER_APPROVED_FROZEN",
+  "frozen_at_utc": "2026-12-14T02:26:04.692064+00:00",
+  "ranking_blind": false,
+  "approval": "User explicitly approved visual criteria and these 70 labels; DEV-07 recipe=2 remains separate.",
+  "judgments": [
+    {
+      "case_id": "DEV-03",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_3516663.jpg",
+          "candidate_sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_3516663.jpg",
+          "candidate_sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_3516663.jpg",
+          "candidate_sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_3516663.jpg",
+          "candidate_sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_3516663.jpg",
+          "candidate_sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_76066247.jpg",
+          "candidate_sha256": "82528c7abea781b026133fd0aa62bc6c84acba7128fa19de8584df97f9e62d2f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_76066247.jpg",
+          "candidate_sha256": "82528c7abea781b026133fd0aa62bc6c84acba7128fa19de8584df97f9e62d2f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_76066247.jpg",
+          "candidate_sha256": "82528c7abea781b026133fd0aa62bc6c84acba7128fa19de8584df97f9e62d2f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Candidate is the excluded pho_ga concept or has a known non-noodle dish form.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_76066247.jpg",
+          "candidate_sha256": "82528c7abea781b026133fd0aa62bc6c84acba7128fa19de8584df97f9e62d2f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_76066247.jpg",
+          "candidate_sha256": "82528c7abea781b026133fd0aa62bc6c84acba7128fa19de8584df97f9e62d2f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_95980795.jpg",
+          "candidate_sha256": "5af90d8b268753b6fdc0c76de0cf8965ed9a61305cdde570f38077761cb6e449",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_95980795.jpg",
+          "candidate_sha256": "5af90d8b268753b6fdc0c76de0cf8965ed9a61305cdde570f38077761cb6e449",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_95980795.jpg",
+          "candidate_sha256": "5af90d8b268753b6fdc0c76de0cf8965ed9a61305cdde570f38077761cb6e449",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_95980795.jpg",
+          "candidate_sha256": "5af90d8b268753b6fdc0c76de0cf8965ed9a61305cdde570f38077761cb6e449",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_95980795.jpg",
+          "candidate_sha256": "5af90d8b268753b6fdc0c76de0cf8965ed9a61305cdde570f38077761cb6e449",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730598.jpg",
+          "candidate_sha256": "f9677a729fa1c4fdaabe435937b98f8c9c6073e29512585b4431cf341367f39c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730598.jpg",
+          "candidate_sha256": "f9677a729fa1c4fdaabe435937b98f8c9c6073e29512585b4431cf341367f39c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730598.jpg",
+          "candidate_sha256": "f9677a729fa1c4fdaabe435937b98f8c9c6073e29512585b4431cf341367f39c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730598.jpg",
+          "candidate_sha256": "f9677a729fa1c4fdaabe435937b98f8c9c6073e29512585b4431cf341367f39c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730598.jpg",
+          "candidate_sha256": "f9677a729fa1c4fdaabe435937b98f8c9c6073e29512585b4431cf341367f39c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_89820376.jpg",
+          "candidate_sha256": "1ab7b7c329aa96cc46052238d8d9fdce2f9dbed38537539dd1f6a9018826c83c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_89820376.jpg",
+          "candidate_sha256": "1ab7b7c329aa96cc46052238d8d9fdce2f9dbed38537539dd1f6a9018826c83c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_89820376.jpg",
+          "candidate_sha256": "1ab7b7c329aa96cc46052238d8d9fdce2f9dbed38537539dd1f6a9018826c83c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_89820376.jpg",
+          "candidate_sha256": "1ab7b7c329aa96cc46052238d8d9fdce2f9dbed38537539dd1f6a9018826c83c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_89820376.jpg",
+          "candidate_sha256": "1ab7b7c329aa96cc46052238d8d9fdce2f9dbed38537539dd1f6a9018826c83c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_119843025.jpg",
+          "candidate_sha256": "ba74d01710ce50b2bf7f23ffc334dffb48d7bae3d0f94fe9cb3221996334ba9c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_119843025.jpg",
+          "candidate_sha256": "ba74d01710ce50b2bf7f23ffc334dffb48d7bae3d0f94fe9cb3221996334ba9c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "candidate_scope": "pictured_variant",
+      "label": 1,
+      "reason": "Noodle bowl and toppings meet the visual need; soup preference is unsupported (Mi Quang/Cao Lau) or not met (bun thit nuong).",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_119843025.jpg",
+          "candidate_sha256": "ba74d01710ce50b2bf7f23ffc334dffb48d7bae3d0f94fe9cb3221996334ba9c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_119843025.jpg",
+          "candidate_sha256": "ba74d01710ce50b2bf7f23ffc334dffb48d7bae3d0f94fe9cb3221996334ba9c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_119843025.jpg",
+          "candidate_sha256": "ba74d01710ce50b2bf7f23ffc334dffb48d7bae3d0f94fe9cb3221996334ba9c",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10823964.jpg",
+          "candidate_sha256": "70e44763a3f6b85018da35c4f1fbd6c434b156963b8a50d8c0ad8c75e5e6e40f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10823964.jpg",
+          "candidate_sha256": "70e44763a3f6b85018da35c4f1fbd6c434b156963b8a50d8c0ad8c75e5e6e40f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "candidate_scope": "pictured_variant",
+      "label": 1,
+      "reason": "Noodle bowl and toppings meet the visual need; soup preference is unsupported (Mi Quang/Cao Lau) or not met (bun thit nuong).",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10823964.jpg",
+          "candidate_sha256": "70e44763a3f6b85018da35c4f1fbd6c434b156963b8a50d8c0ad8c75e5e6e40f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10823964.jpg",
+          "candidate_sha256": "70e44763a3f6b85018da35c4f1fbd6c434b156963b8a50d8c0ad8c75e5e6e40f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10823964.jpg",
+          "candidate_sha256": "70e44763a3f6b85018da35c4f1fbd6c434b156963b8a50d8c0ad8c75e5e6e40f",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730767.jpg",
+          "candidate_sha256": "9fd84b7c4c45d5f05b704bd4dafb24ea2f363f4c96df5debdfc7931c6760d4e7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "candidate_scope": "pictured_variant",
+      "label": "U",
+      "reason": "This source/picture shows meat and sauce but does not verify a noodle portion for this variant.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730767.jpg",
+          "candidate_sha256": "9fd84b7c4c45d5f05b704bd4dafb24ea2f363f4c96df5debdfc7931c6760d4e7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "candidate_scope": "pictured_variant",
+      "label": "U",
+      "reason": "No variant-specific noodle-portion evidence to decide the proposed main visual need.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730767.jpg",
+          "candidate_sha256": "9fd84b7c4c45d5f05b704bd4dafb24ea2f363f4c96df5debdfc7931c6760d4e7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "candidate_scope": "pictured_variant",
+      "label": "U",
+      "reason": "Candidate concept differs, but source/picture does not independently verify a noodle portion in this pictured variant.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730767.jpg",
+          "candidate_sha256": "9fd84b7c4c45d5f05b704bd4dafb24ea2f363f4c96df5debdfc7931c6760d4e7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_10730767.jpg",
+          "candidate_sha256": "9fd84b7c4c45d5f05b704bd4dafb24ea2f363f4c96df5debdfc7931c6760d4e7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_17065497.jpg",
+          "candidate_sha256": "5c63ea2f6d20f1579fdd366d32a1f0dc2af34851ec2e2d134a4036f8e1e7e17d",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_17065497.jpg",
+          "candidate_sha256": "5c63ea2f6d20f1579fdd366d32a1f0dc2af34851ec2e2d134a4036f8e1e7e17d",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "candidate_scope": "pictured_variant",
+      "label": 1,
+      "reason": "Noodle bowl and toppings meet the visual need; soup preference is unsupported (Mi Quang/Cao Lau) or not met (bun thit nuong).",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_17065497.jpg",
+          "candidate_sha256": "5c63ea2f6d20f1579fdd366d32a1f0dc2af34851ec2e2d134a4036f8e1e7e17d",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_17065497.jpg",
+          "candidate_sha256": "5c63ea2f6d20f1579fdd366d32a1f0dc2af34851ec2e2d134a4036f8e1e7e17d",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_17065497.jpg",
+          "candidate_sha256": "5c63ea2f6d20f1579fdd366d32a1f0dc2af34851ec2e2d134a4036f8e1e7e17d",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_26890179.jpg",
+          "candidate_sha256": "32a9309208585a09a479311e024e4eeecdb33ffb8536abf2096fcdaedb9822dc",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_26890179.jpg",
+          "candidate_sha256": "32a9309208585a09a479311e024e4eeecdb33ffb8536abf2096fcdaedb9822dc",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "The main food structure/layout differs from the query noodle bowl.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_26890179.jpg",
+          "candidate_sha256": "32a9309208585a09a479311e024e4eeecdb33ffb8536abf2096fcdaedb9822dc",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Candidate is the excluded pho_ga concept or has a known non-noodle dish form.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_26890179.jpg",
+          "candidate_sha256": "32a9309208585a09a479311e024e4eeecdb33ffb8536abf2096fcdaedb9822dc",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "candidate_scope": "pictured_variant",
+      "label": "U",
+      "reason": "Grouped roll presentation is supported, but serving temperature of this photographed variant is unknown.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_26890179.jpg",
+          "candidate_sha256": "32a9309208585a09a479311e024e4eeecdb33ffb8536abf2096fcdaedb9822dc",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_35190579.jpg",
+          "candidate_sha256": "dc96e7e4e8ea92ff9cf14ae7ec98d06fc3deeb0b9b2f5a65a9afe04ea1078f5b",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_35190579.jpg",
+          "candidate_sha256": "dc96e7e4e8ea92ff9cf14ae7ec98d06fc3deeb0b9b2f5a65a9afe04ea1078f5b",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "The main food structure/layout differs from the query noodle bowl.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_35190579.jpg",
+          "candidate_sha256": "dc96e7e4e8ea92ff9cf14ae7ec98d06fc3deeb0b9b2f5a65a9afe04ea1078f5b",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Candidate is the excluded pho_ga concept or has a known non-noodle dish form.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_35190579.jpg",
+          "candidate_sha256": "dc96e7e4e8ea92ff9cf14ae7ec98d06fc3deeb0b9b2f5a65a9afe04ea1078f5b",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "candidate_scope": "pictured_variant",
+      "label": "U",
+      "reason": "Grouped roll presentation is supported, but serving temperature of this photographed variant is unknown.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_35190579.jpg",
+          "candidate_sha256": "dc96e7e4e8ea92ff9cf14ae7ec98d06fc3deeb0b9b2f5a65a9afe04ea1078f5b",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "candidate_scope": "pictured_variant",
+      "label": 2,
+      "reason": "Folded yellow pancake with exposed filling/greens and plated presentation meets the structural visual need.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_149678602.jpg",
+          "candidate_sha256": "8b39f1d1b5fc34cacaa24fa13500ce8312c0d25072e26f4fbb191dfd3b71cba2",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_149678602.jpg",
+          "candidate_sha256": "8b39f1d1b5fc34cacaa24fa13500ce8312c0d25072e26f4fbb191dfd3b71cba2",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "The main food structure/layout differs from the query noodle bowl.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_149678602.jpg",
+          "candidate_sha256": "8b39f1d1b5fc34cacaa24fa13500ce8312c0d25072e26f4fbb191dfd3b71cba2",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Candidate is the excluded pho_ga concept or has a known non-noodle dish form.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_149678602.jpg",
+          "candidate_sha256": "8b39f1d1b5fc34cacaa24fa13500ce8312c0d25072e26f4fbb191dfd3b71cba2",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_149678602.jpg",
+          "candidate_sha256": "8b39f1d1b5fc34cacaa24fa13500ce8312c0d25072e26f4fbb191dfd3b71cba2",
+          "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_4277475.jpg",
+          "candidate_sha256": "59c50d50beec94532265feb05a1a1961ffc6872b8ea5f4f407f2a1e15783f1c7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_4277475.jpg",
+          "candidate_sha256": "59c50d50beec94532265feb05a1a1961ffc6872b8ea5f4f407f2a1e15783f1c7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "The main food structure/layout differs from the query noodle bowl.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_4277475.jpg",
+          "candidate_sha256": "59c50d50beec94532265feb05a1a1961ffc6872b8ea5f4f407f2a1e15783f1c7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Candidate is the excluded pho_ga concept or has a known non-noodle dish form.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_4277475.jpg",
+          "candidate_sha256": "59c50d50beec94532265feb05a1a1961ffc6872b8ea5f4f407f2a1e15783f1c7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_4277475.jpg",
+          "candidate_sha256": "59c50d50beec94532265feb05a1a1961ffc6872b8ea5f4f407f2a1e15783f1c7",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-03",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known main food structure differs from the folded-pancake query; common plate/greens/color is insufficient.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+          "query_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_86440425.jpg",
+          "candidate_sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+          "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-04",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known dry/shallow noodle or non-noodle structure does not meet the immersed broth-noodle bowl visual criterion.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+          "query_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_86440425.jpg",
+          "candidate_sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+          "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-05",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "The main food structure/layout differs from the query noodle bowl.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+          "query_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_86440425.jpg",
+          "candidate_sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+          "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-06",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Candidate is the excluded pho_ga concept or has a known non-noodle dish form.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+          "query_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_86440425.jpg",
+          "candidate_sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+          "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-07",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "candidate_scope": "pictured_variant",
+      "label": 0,
+      "reason": "Known primary food structure is not grouped rolled portions on a plate, so main visual mismatch takes precedence over unknown temperature.",
+      "evidence_refs": [
+        {
+          "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+          "query_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175"
+        },
+        {
+          "candidate_image": "data/pilot_commons/images/commons_86440425.jpg",
+          "candidate_sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+          "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "weight": "model.safetensors"
+  },
+  {
+    "name": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "weight": "pytorch_model.bin"
+  }
+]

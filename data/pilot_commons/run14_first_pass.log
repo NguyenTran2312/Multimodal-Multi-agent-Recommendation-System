@@ -1,0 +1,44 @@
+Starting existing build_index() with cached real models...
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  56%|█████▋    | 58/103 [00:00<00:00, 564.88it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 916.66it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 7316.89it/s]
+Index built in 77.154s: {'restaurants_text': 8, 'restaurants_image': 8, 'recipes_text': 8, 'recipes_image': 8, 'dish_text': 16, 'dish_image': 16, 'review_text': 0}
+VI-pho_bo: top=pho_bo; n=3; expected=pho_bo; 0.383s
+EN-pho_bo: top=pho_bo; n=3; expected=pho_bo; 0.109s
+VI-pho_ga: top=pho_ga; n=3; expected=pho_ga; 0.085s
+EN-pho_ga: top=pho_ga; n=3; expected=pho_ga; 0.072s
+VI-bun_bo_hue: top=bun_bo_hue; n=3; expected=bun_bo_hue; 0.089s
+EN-bun_bo_hue: top=bun_bo_hue; n=3; expected=bun_bo_hue; 0.065s
+VI-bun_rieu_cua: top=bun_rieu_cua; n=3; expected=bun_rieu_cua; 0.054s
+EN-bun_rieu_cua: top=bun_rieu_cua; n=3; expected=bun_rieu_cua; 0.071s
+VI-hu_tieu_nam_vang_nuoc: top=hu_tieu_nam_vang_nuoc; n=3; expected=hu_tieu_nam_vang_nuoc; 0.082s
+EN-hu_tieu_nam_vang_nuoc: top=hu_tieu_nam_vang_nuoc; n=3; expected=hu_tieu_nam_vang_nuoc; 0.125s
+VI-mi_quang: top=mi_quang; n=3; expected=mi_quang; 0.071s
+EN-mi_quang: top=mi_quang; n=3; expected=mi_quang; 0.064s
+VI-cao_lau: top=cao_lau; n=3; expected=cao_lau; 0.063s
+EN-cao_lau: top=cao_lau; n=3; expected=cao_lau; 0.061s
+VI-bun_cha: top=bun_rieu_cua; n=3; expected=bun_cha; 0.052s
+EN-bun_cha: top=bun_cha; n=3; expected=bun_cha; 0.052s
+VI-bun_thit_nuong: top=hu_tieu_nam_vang_nuoc; n=3; expected=bun_thit_nuong; 0.072s
+EN-bun_thit_nuong: top=bun_thit_nuong; n=3; expected=bun_thit_nuong; 0.094s
+VI-goi_cuon_tom_thit: top=hu_tieu_nam_vang_nuoc; n=3; expected=goi_cuon_tom_thit; 0.103s
+EN-goi_cuon_tom_thit: top=goi_cuon_tom_thit; n=3; expected=goi_cuon_tom_thit; 0.085s
+VI-banh_cuon_nhan_thit: top=banh_cuon_nhan_thit; n=3; expected=banh_cuon_nhan_thit; 0.075s
+EN-banh_cuon_nhan_thit: top=banh_cuon_nhan_thit; n=3; expected=banh_cuon_nhan_thit; 0.066s
+VI-banh_xeo: top=banh_xeo; n=3; expected=banh_xeo; 0.071s
+EN-banh_xeo: top=banh_xeo; n=3; expected=banh_xeo; 0.078s
+VI-com_tam_suon: top=hu_tieu_nam_vang_nuoc; n=3; expected=com_tam_suon; 0.070s
+EN-com_tam_suon: top=com_tam_suon; n=3; expected=com_tam_suon; 0.073s
+VI-banh_mi_kep: top=banh_mi_kep; n=3; expected=banh_mi_kep; 0.087s
+EN-banh_mi_kep: top=banh_mi_kep; n=3; expected=banh_mi_kep; 0.085s
+SOFT-VEGETARIAN: top=banh_mi_kep; n=1; expected=None; 0.083s
+STRICT-VEGETARIAN: top=None; n=0; expected=None; 0.109s
+STRICT-VEGAN: top=None; n=0; expected=None; 0.103s
+STRICT-MULTIPLE: top=None; n=0; expected=None; 0.169s
+STRICT-CUISINE: top=None; n=0; expected=None; 0.085s
+STRICT-LOCATION: top=None; n=0; expected=None; 0.053s
+{"build_seconds": 77.15411350000068, "name_lookup_summary": {"VI-": {"top1": 10, "total": 14}, "EN-": {"top1": 14, "total": 14}}, "checks": {"unique_concept_results": true, "known_dietary_conflicts_excluded": true, "unknown_never_exact": true, "strict_unknown_excluded": true, "image_self_retrieval_passed": 16}, "data": {"records": 16, "concepts": 14, "image_bytes": 19760001, "vegetarian_false": 15, "vegetarian_unknown": 1, "vegetarian_true": 0}}

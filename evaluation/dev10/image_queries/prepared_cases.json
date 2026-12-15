@@ -1,0 +1,110 @@
+{
+  "frozen_at_utc": "2026-12-14T01:17:55.480332+00:00",
+  "original_cases_sha256": "67c8758a80028284644a6e4d6a5851a187b81edbc28e8c7bbe47430a4e09fca2",
+  "relevance_assigned": false,
+  "cases": [
+    {
+      "id": "DEV-03",
+      "input_type": "image",
+      "query": null,
+      "image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+      "source_asset_id": "commons:2984849",
+      "image_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b",
+      "main": [
+        "visual_recommendation"
+      ],
+      "hard": [],
+      "soft": [],
+      "evidence": "visual_review.json#DEV-03",
+      "image_preparation_status": "READY",
+      "runtime_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "relevance_labels": null,
+      "evaluation_only_identity": "banh_xeo",
+      "identity_is_not_runtime_input": true
+    },
+    {
+      "id": "DEV-04",
+      "input_type": "image",
+      "query": null,
+      "image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+      "source_asset_id": "commons:56763783",
+      "image_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41",
+      "main": [
+        "visually_confusable_dish"
+      ],
+      "hard": [],
+      "soft": [],
+      "evidence": "visual_review.json#DEV-04",
+      "image_preparation_status": "READY",
+      "runtime_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "relevance_labels": null,
+      "evaluation_only_identity": "pho_ga",
+      "identity_is_not_runtime_input": true
+    },
+    {
+      "id": "DEV-05",
+      "input_type": "combined",
+      "query": "Gợi ý món có hình thức gần với ảnh này; ưu tiên món nước.",
+      "image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+      "source_asset_id": "commons:12742382",
+      "image_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0",
+      "main": [
+        "visual_similarity"
+      ],
+      "hard": [],
+      "soft": [
+        "noodle_soup"
+      ],
+      "evidence": "visual_review.json#DEV-05",
+      "image_preparation_status": "READY",
+      "runtime_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "relevance_labels": null,
+      "evaluation_only_identity": "bun_bo_hue",
+      "identity_is_not_runtime_input": true
+    },
+    {
+      "id": "DEV-06",
+      "input_type": "combined",
+      "query": "Tôi muốn một món khác món trong ảnh, nhưng vẫn là món dạng sợi.",
+      "image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+      "source_asset_id": "commons:112162",
+      "image_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5",
+      "main": [
+        "noodle_dish"
+      ],
+      "hard": [
+        "different_concept_from_query_image"
+      ],
+      "soft": [],
+      "evidence": "visual_review.json#DEV-06",
+      "image_preparation_status": "READY",
+      "runtime_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "relevance_labels": null,
+      "evaluation_only_identity": "pho_ga",
+      "identity_is_not_runtime_input": true
+    },
+    {
+      "id": "DEV-07",
+      "input_type": "combined",
+      "query": "Gợi ý món có cách trình bày gần ảnh này, nhưng bắt buộc ăn nguội; ưu tiên dạng cuốn.",
+      "image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+      "source_asset_id": "commons:35194041",
+      "image_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175",
+      "main": [
+        "visual_presentation_similarity"
+      ],
+      "hard": [
+        "served_cold_or_room"
+      ],
+      "soft": [
+        "roll"
+      ],
+      "evidence": "visual_review.json#DEV-07",
+      "image_preparation_status": "READY",
+      "runtime_status": "NOT_RUN_UNSUPPORTED_IMAGE_INPUT",
+      "relevance_labels": null,
+      "evaluation_only_identity": "goi_cuon_tom_thit",
+      "identity_is_not_runtime_input": true
+    }
+  ]
+}

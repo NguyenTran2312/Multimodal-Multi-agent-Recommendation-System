@@ -1,0 +1,55 @@
+{
+  "checked_at_utc": "2026-12-13T16:37:35.084608+00:00",
+  "profiles": [
+    {
+      "id": "recipe_profile_01",
+      "concept_id": "pho_bo",
+      "source": "https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483",
+      "source_title": "Cookbook:Phở Bò (Vietnamese Beef Noodle Soup)",
+      "source_revision": 4518483,
+      "source_timestamp": "2025-06-21T16:27:49Z",
+      "fetch_sha256": "05efb757812cc52fc94be2d4cbfcdfdde5d710cc5b9e189c347f2c1136285637",
+      "section": "Ingredients / Serving; Procedure 4–5",
+      "attributes": {
+        "dish_form": "noodle_soup",
+        "is_soup": true,
+        "serving_temperature": "hot"
+      },
+      "summary": "Phiên bản recipe phở bò: sợi phở với nước dùng nóng, phục vụ ngay. Vị thanh và mức cay chưa được xác nhận.",
+      "rights": "Own factual summary; Wikimedia source attribution retained; no recipe images copied."
+    },
+    {
+      "id": "recipe_profile_03",
+      "concept_id": "bun_bo_hue",
+      "source": "https://chinsu.com/blog/bun-bo-hue-recipe",
+      "source_title": "bun-bo-hue-recipe",
+      "fetch_sha256": "30897ca31d4be794721ac0fcd7df5b773ee185a80a3a885d727942dbafb7e089",
+      "section": "Ingredients; Step 11: Assemble the Bowl",
+      "attributes": {
+        "dish_form": "noodle_soup",
+        "is_soup": true,
+        "serving_temperature": "hot"
+      },
+      "summary": "Phiên bản recipe bún bò Huế: bún và nước dùng nóng, phục vụ ngay. Chưa có xác nhận ít cay hoặc vị thanh.",
+      "rights": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed."
+    },
+    {
+      "id": "recipe_profile_10",
+      "concept_id": "goi_cuon_tom_thit",
+      "source": "https://chinsu.com/blog/goi-cuon-recipe",
+      "source_title": "goi-cuon-recipe",
+      "fetch_sha256": "46f0ca4fed36773a09c043fe28b8e9aaa304d93203760698798a7dba74c0378e",
+      "section": "Introduction; What Is Goi Cuon?; Serving",
+      "attributes": {
+        "dish_form": "roll",
+        "is_soup": false,
+        "serving_temperature": "room_temperature",
+        "light_meal_fit": true
+      },
+      "summary": "Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+      "rights": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed."
+    }
+  ],
+  "photo_assertions_separate": true,
+  "article_images_copied": false
+}

@@ -1,0 +1,303 @@
+{
+  "status": "STATIC_TEXT_ONLY_NO_PARSER_OR_RETRIEVAL",
+  "normalization": "NFC + casefold + collapse whitespace; punctuation retained for exact audit",
+  "compared_json_query_occurrences": 369,
+  "compared_test_string_literals": 345,
+  "unique_normalized_comparison_strings": 346,
+  "exact_matches": 0,
+  "new_queries_unique": 48,
+  "semantic_disjointness_certified": false,
+  "jaccard_threshold_for_review": 0.8,
+  "near_duplicate_flags": [],
+  "nearest_neighbors": [
+    {
+      "case_id": "PF48-01",
+      "max_token_jaccard": 0.3462,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Tìm món có vỏ bánh mì kẹp nhân; tôi ưu tiên nhân thịt heo."
+    },
+    {
+      "case_id": "PF48-02",
+      "max_token_jaccard": 0.2174,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Recommend a filled baguette sandwich; pork filling would be ideal."
+    },
+    {
+      "case_id": "PF48-03",
+      "max_token_jaccard": 0.36,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Tôi muốn các cuộn bánh bột gạo đã hấp với nhân thịt băm."
+    },
+    {
+      "case_id": "PF48-04",
+      "max_token_jaccard": 0.1034,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Find steamed rice rolls containing minced meat, rather than a bread sandwich."
+    },
+    {
+      "case_id": "PF48-05",
+      "max_token_jaccard": 0.2857,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Gợi ý những cuốn có lớp vỏ trong nhìn thấy phần tôm bên trong."
+    },
+    {
+      "case_id": "PF48-06",
+      "max_token_jaccard": 0.3478,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "I want translucent wrapped rolls with shrimp visible through the wrapper."
+    },
+    {
+      "case_id": "PF48-07",
+      "max_token_jaccard": 0.2414,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Tôi thích kiểu bánh mỏng gập đôi có nhân, ăn kèm rau đặt bên cạnh."
+    },
+    {
+      "case_id": "PF48-08",
+      "max_token_jaccard": 0.2692,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Suggest a thin savory pancake folded over filling with greens on the side."
+    },
+    {
+      "case_id": "PF48-09",
+      "max_token_jaccard": 0.4348,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Tôi muốn một đĩa cơm hạt với miếng sườn heo làm phần chính."
+    },
+    {
+      "case_id": "PF48-10",
+      "max_token_jaccard": 0.3043,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Recommend a rice plate with a pork chop as the main topping."
+    },
+    {
+      "case_id": "PF48-11",
+      "max_token_jaccard": 0.1818,
+      "nearest_source": "tests/test_named_dish_ranking.py",
+      "nearest_text": "Gỏi cuốn tôm thịt"
+    },
+    {
+      "case_id": "PF48-12",
+      "max_token_jaccard": 0.2,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Shrimp and pork summer rolls dish"
+    },
+    {
+      "case_id": "PF48-13",
+      "max_token_jaccard": 0.1765,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Món Phở gà"
+    },
+    {
+      "case_id": "PF48-14",
+      "max_token_jaccard": 0.1667,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Chicken pho dish"
+    },
+    {
+      "case_id": "PF48-15",
+      "max_token_jaccard": 0.2105,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Món Bún riêu cua"
+    },
+    {
+      "case_id": "PF48-16",
+      "max_token_jaccard": 0.2105,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Crab bun rieu dish"
+    },
+    {
+      "case_id": "PF48-17",
+      "max_token_jaccard": 0.1071,
+      "nearest_source": "evaluation/dev10/cases.json",
+      "nearest_text": "Tôi muốn món nước, bắt buộc được xác nhận là ít cay."
+    },
+    {
+      "case_id": "PF48-18",
+      "max_token_jaccard": 0.12,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Choose between a rice plate and a folded pancake; I prefer the pancake."
+    },
+    {
+      "case_id": "PF48-19",
+      "max_token_jaccard": 0.1724,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Tôi muốn sợi bún phủ thịt heo nướng, không trình bày như một tô canh."
+    },
+    {
+      "case_id": "PF48-20",
+      "max_token_jaccard": 0.1667,
+      "nearest_source": "tests/test_chatbot.py",
+      "nearest_text": "What Vietnamese dish would you recommend if I want noodles, beef, and something spicy?"
+    },
+    {
+      "case_id": "PF48-21",
+      "max_token_jaccard": 0.2667,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Món có lượng protein mỗi phần được xác minh ít nhất 25 gram."
+    },
+    {
+      "case_id": "PF48-22",
+      "max_token_jaccard": 0.3182,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "A dish must provide at least 29 g protein per serving."
+    },
+    {
+      "case_id": "PF48-23",
+      "max_token_jaccard": 0.2353,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Tôi chỉ muốn món đã xác minh giá không quá 50.000 VND cho một phần."
+    },
+    {
+      "case_id": "PF48-24",
+      "max_token_jaccard": 0.2258,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "A dish costing no more than 68000 VND per portion, with a verified price."
+    },
+    {
+      "case_id": "PF48-25",
+      "max_token_jaccard": 0.3448,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "Tôi dị ứng đậu nành; cần món không chứa đậu nành với thành phần đầy đủ đã xác minh."
+    },
+    {
+      "case_id": "PF48-26",
+      "max_token_jaccard": 0.3182,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "A verified soy-free dish with a complete ingredient declaration, please."
+    },
+    {
+      "case_id": "PF48-27",
+      "max_token_jaccard": 0.2667,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "Cần món có địa chỉ nhận món đã xác minh tại quận 7."
+    },
+    {
+      "case_id": "PF48-28",
+      "max_token_jaccard": 0.25,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "A dish with a verified pickup address in District 8."
+    },
+    {
+      "case_id": "PF48-29",
+      "max_token_jaccard": 0.2143,
+      "nearest_source": "tests/test_named_dish_ranking.py",
+      "nearest_text": "Món tương tự bún chả"
+    },
+    {
+      "case_id": "PF48-30",
+      "max_token_jaccard": 0.1538,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Something like the picture."
+    },
+    {
+      "case_id": "PF48-31",
+      "max_token_jaccard": 0.2273,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "Đặt lại đơn lần trước của tôi nhé."
+    },
+    {
+      "case_id": "PF48-32",
+      "max_token_jaccard": 0.1429,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "Match a dish to the attached photograph."
+    },
+    {
+      "case_id": "PF48-33",
+      "max_token_jaccard": 0.2941,
+      "nearest_source": "evaluation/heldout30/frozen_v1/cases.json",
+      "nearest_text": "Chọn món rẻ nhất ở gần tôi."
+    },
+    {
+      "case_id": "PF48-34",
+      "max_token_jaccard": 0.25,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "Find food near me at the moment."
+    },
+    {
+      "case_id": "PF48-35",
+      "max_token_jaccard": 0.2353,
+      "nearest_source": "tests/test_multimodal_pipeline.py",
+      "nearest_text": "Tôi không muốn một món khác món trong ảnh."
+    },
+    {
+      "case_id": "PF48-36",
+      "max_token_jaccard": 0.2,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "Suggest food similar to the attached photo."
+    },
+    {
+      "case_id": "PF48-37",
+      "max_token_jaccard": 0.2857,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "Chỉ lấy món bánh táo nướng; không đổi món khác."
+    },
+    {
+      "case_id": "PF48-38",
+      "max_token_jaccard": 0.0968,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "I do not want my last order, suggest a meal like the attached photograph."
+    },
+    {
+      "case_id": "PF48-39",
+      "max_token_jaccard": 0.25,
+      "nearest_source": "tests/test_dietary_parser.py",
+      "nearest_text": "Chỉ đề xuất món không có gluten và tránh món chay."
+    },
+    {
+      "case_id": "PF48-40",
+      "max_token_jaccard": 0.125,
+      "nearest_source": "tests/test_dish_requirements.py",
+      "nearest_text": "Exact-only no-match must not call web fallback"
+    },
+    {
+      "case_id": "PF48-41",
+      "max_token_jaccard": 0.1538,
+      "nearest_source": "tests/test_multimodal_pipeline.py",
+      "nearest_text": "Tôi không muốn một món khác món trong ảnh."
+    },
+    {
+      "case_id": "PF48-42",
+      "max_token_jaccard": 0.125,
+      "nearest_source": "evaluation/dev_robustness/v1/cases.json",
+      "nearest_text": "Find the lowest-priced meal near my current location."
+    },
+    {
+      "case_id": "PF48-43",
+      "max_token_jaccard": 0.2174,
+      "nearest_source": "tests/test_multimodal_pipeline.py",
+      "nearest_text": "Tôi không muốn một món khác món trong ảnh."
+    },
+    {
+      "case_id": "PF48-44",
+      "max_token_jaccard": 0.1905,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Broken rice with pork chop dish"
+    },
+    {
+      "case_id": "PF48-45",
+      "max_token_jaccard": 0.2308,
+      "nearest_source": "evaluation/dev10/cases.json",
+      "nearest_text": "Tôi muốn món nước, bắt buộc được xác nhận là ít cay."
+    },
+    {
+      "case_id": "PF48-46",
+      "max_token_jaccard": 0.24,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "A meal with at least 32 g protein per serving."
+    },
+    {
+      "case_id": "PF48-47",
+      "max_token_jaccard": 0.2222,
+      "nearest_source": "evaluation/dev10/repair/results.json",
+      "nearest_text": "Món Bún riêu cua"
+    },
+    {
+      "case_id": "PF48-48",
+      "max_token_jaccard": 0.24,
+      "nearest_source": "tests/test_dev_robustness.py",
+      "nearest_text": "I do not want my last order, suggest a meal like the attached photograph."
+    }
+  ],
+  "limitations": "Token Jaccard is lexical only, includes conservative test-literal fragments, and cannot exclude paraphrases/shared intents. Cases not run/removed based on model or parser success."
+}

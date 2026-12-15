@@ -1,0 +1,7 @@
+{
+  "before_sha256": "9967856c61c01559966a75195f5a4e9db078be8e2304e136ff389cde14833b70",
+  "before_content": "[pytest]\npythonpath = .\n",
+  "change": "Add testpaths = tests to avoid collecting frozen source/test snapshots; all actual repository tests are under tests/. No frozen runner/results modified or experiment rerun.",
+  "red_log": "pytest.log",
+  "green_log": "pytest_final.log"
+}

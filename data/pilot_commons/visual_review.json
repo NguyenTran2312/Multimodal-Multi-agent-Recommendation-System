@@ -1,0 +1,29 @@
+{
+  "reviewer": "assistant visual inspection, not user relevance annotation",
+  "assets": [
+    {
+      "id": "commons:3516663",
+      "concept_id": "pho_bo",
+      "visible_content": "Bowl of noodle soup with sliced meat and herbs; source specifies beef.",
+      "conclusion": "Accept for tiny index smoke dataset; no ingredient, allergy, dietary or price annotation."
+    },
+    {
+      "id": "commons:130623310",
+      "concept_id": "pho_bo",
+      "visible_content": "Bowl of noodle soup with sliced meat and herbs; separate bowl and drink also visible. Source specifies beef pho.",
+      "conclusion": "Accept for tiny index smoke dataset; no ingredient, allergy, dietary or price annotation."
+    },
+    {
+      "id": "commons:86440425",
+      "concept_id": "banh_mi_kep",
+      "visible_content": "Filled baguette with visible sliced filling and herbs; source title specifies pork banh mi.",
+      "conclusion": "Accept for tiny index smoke dataset; no ingredient, allergy, dietary or price annotation."
+    },
+    {
+      "id": "commons:146364392",
+      "concept_id": "banh_mi_kep",
+      "visible_content": "Two filled baguette portions and a drink; broader scene, filling recipe not established.",
+      "conclusion": "Accept for tiny index smoke dataset; no ingredient, allergy, dietary or price annotation."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "frozen_manifest_sha256": "24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4",
+  "confirmed_identity_supplied": false,
+  "inputs": [
+    {
+      "id": "DEV-01",
+      "input_type": "text",
+      "query": "Tôi muốn một món nước nóng, dạng sợi; ưu tiên vị thanh.",
+      "main": [
+        "noodle_soup",
+        "served_hot"
+      ],
+      "hard": [],
+      "soft": [
+        "delicate_flavor"
+      ],
+      "query_image": null,
+      "query_image_sha256": null,
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-02",
+      "input_type": "text",
+      "query": "Gợi ý món dạng cuốn cho bữa ăn nhẹ; ưu tiên ăn nguội.",
+      "main": [
+        "roll"
+      ],
+      "hard": [],
+      "soft": [
+        "light_meal_fit",
+        "served_cold_or_room"
+      ],
+      "query_image": null,
+      "query_image_sha256": null,
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-03",
+      "input_type": "image",
+      "query": null,
+      "main": [
+        "visual_recommendation"
+      ],
+      "hard": [],
+      "soft": [],
+      "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+      "query_image_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-04",
+      "input_type": "image",
+      "query": null,
+      "main": [
+        "visually_confusable_dish"
+      ],
+      "hard": [],
+      "soft": [],
+      "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+      "query_image_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-05",
+      "input_type": "combined",
+      "query": "Gợi ý món có hình thức gần với ảnh này; ưu tiên món nước.",
+      "main": [
+        "visual_similarity"
+      ],
+      "hard": [],
+      "soft": [
+        "noodle_soup"
+      ],
+      "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+      "query_image_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-06",
+      "input_type": "combined",
+      "query": "Tôi muốn một món khác món trong ảnh, nhưng vẫn là món dạng sợi.",
+      "main": [
+        "noodle_dish"
+      ],
+      "hard": [
+        "different_concept_from_query_image"
+      ],
+      "soft": [],
+      "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+      "query_image_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-07",
+      "input_type": "combined",
+      "query": "Gợi ý món có cách trình bày gần ảnh này, nhưng bắt buộc ăn nguội; ưu tiên dạng cuốn.",
+      "main": [
+        "visual_presentation_similarity"
+      ],
+      "hard": [
+        "served_cold_or_room"
+      ],
+      "soft": [
+        "roll"
+      ],
+      "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+      "query_image_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-08",
+      "input_type": "text",
+      "query": "Chỉ đề xuất món dạng cuốn và bắt buộc được phục vụ nguội.",
+      "main": [],
+      "hard": [
+        "roll",
+        "served_cold_or_room"
+      ],
+      "soft": [],
+      "query_image": null,
+      "query_image_sha256": null,
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-09",
+      "input_type": "text",
+      "query": "Tôi muốn món nước, bắt buộc được xác nhận là ít cay.",
+      "main": [
+        "noodle_soup"
+      ],
+      "hard": [
+        "low_spice_confirmed"
+      ],
+      "soft": [],
+      "query_image": null,
+      "query_image_sha256": null,
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-10",
+      "input_type": "text",
+      "query": "Tôi chỉ muốn sushi nigiri; không thay bằng món khác.",
+      "main": [
+        "sushi_nigiri"
+      ],
+      "hard": [
+        "sushi_nigiri"
+      ],
+      "soft": [],
+      "query_image": null,
+      "query_image_sha256": null,
+      "confirmed_image_concept": null
+    }
+  ],
+  "main_protocol": "Restrict candidates before Chroma ranking to the frozen 14 representatives for each case.",
+  "diagnostic_protocol": "Unchanged full 19-text/16-image gallery; unmatched variants remain unjudged."
+}

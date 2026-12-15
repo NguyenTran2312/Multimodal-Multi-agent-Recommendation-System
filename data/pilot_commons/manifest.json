@@ -1,0 +1,111 @@
+{
+  "retrieved_at_utc": "2026-12-13T10:07:03.325923+00:00",
+  "api_urls": [
+    "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3APho-Beef-Noodles-2008.jpg&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+    "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3ABeef+Pho+%28M%29+-+Milk+No+Sugar.jpg&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+    "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3A01+Baoguette+Pork+Banh+Mi.jpg&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+    "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3A2023-12-10+Coffee+and+b%C3%A1nh+m%C3%AC+in+Saigon.jpg&iiprop=url%7Cextmetadata%7Csize%7Csha1"
+  ],
+  "assets": [
+    {
+      "id": "commons:3516663",
+      "concept_id": "pho_bo",
+      "title": "File:Pho-Beef-Noodles-2008.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pho-Beef-Noodles-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "path": "data/pilot_commons/images/commons_3516663.jpg",
+      "bytes": 212765,
+      "sha1": "5d992d2039ac9bb26ab5fc81b1dc31787de7fd2b",
+      "sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+      "width": 800,
+      "height": 600,
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Kham Tran  -  www.khamtran.com",
+      "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Khamtran\" title=\"User:Khamtran\">Kham Tran</a> - <a rel=\"nofollow\" class=\"external text\" href=\"http://www.khamtran.com/\">www.khamtran.com</a>",
+      "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "description_html": "Vietnamese phở noodle soup with sliced rare beef and well done beef brisket.",
+      "evidence": {
+        "name_and_variant": "file title/description, plus visual inspection recorded separately",
+        "cuisine": "Vietnamese dish identity; not the location of the photographed restaurant",
+        "price_location_allergens_dietary_temperature": "unknown; no assertions"
+      },
+      "modifications": "None to downloaded photo; resize/crop only for in-memory CLIP inference"
+    },
+    {
+      "id": "commons:130623310",
+      "concept_id": "pho_bo",
+      "title": "File:Beef Pho (M) - Milk No Sugar.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "path": "data/pilot_commons/images/commons_130623310.jpg",
+      "bytes": 4152304,
+      "sha1": "254aea44fc1993b2e01b0f800360684582a64e56",
+      "sha256": "44f53268f4bbe32b07f7f728409991331024778751b13827f0de0944e4b474d4",
+      "width": 4032,
+      "height": 3024,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Andy Li",
+      "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Onthewings\" title=\"User:Onthewings\">Andy Li</a>",
+      "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "description_html": "Beef Pho (M) - Milk No Sugar",
+      "evidence": {
+        "name_and_variant": "file title/description, plus visual inspection recorded separately",
+        "cuisine": "Vietnamese dish identity; not the location of the photographed restaurant",
+        "price_location_allergens_dietary_temperature": "unknown; no assertions"
+      },
+      "modifications": "None to downloaded photo; resize/crop only for in-memory CLIP inference"
+    },
+    {
+      "id": "commons:86440425",
+      "concept_id": "banh_mi_kep",
+      "title": "File:01 Baoguette Pork Banh Mi.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/01_Baoguette_Pork_Banh_Mi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "path": "data/pilot_commons/images/commons_86440425.jpg",
+      "bytes": 71535,
+      "sha1": "a3bcd2ad0193a36acb92cb8a186f091764923f4c",
+      "sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+      "width": 640,
+      "height": 480,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "jasonlam",
+      "artist_html": "jasonlam",
+      "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/93512023@N00/4102778041/\">https://www.flickr.com/photos/93512023@N00/4102778041/</a>",
+      "description_html": "Me So Hungry food blog",
+      "evidence": {
+        "name_and_variant": "file title/description, plus visual inspection recorded separately",
+        "cuisine": "Vietnamese dish identity; not the location of the photographed restaurant",
+        "price_location_allergens_dietary_temperature": "unknown; no assertions"
+      },
+      "modifications": "None to downloaded photo; resize/crop only for in-memory CLIP inference"
+    },
+    {
+      "id": "commons:146364392",
+      "concept_id": "banh_mi_kep",
+      "title": "File:2023-12-10 Coffee and bánh mì in Saigon.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "path": "data/pilot_commons/images/commons_146364392.jpg",
+      "bytes": 2489365,
+      "sha1": "062707b4015d6ac25a59687f00244a8ff4689dee",
+      "sha256": "cbc4ca707cefc6bd94846dd17f807bc095fb4f8226c317f1cf56fbc6427c2303",
+      "width": 4096,
+      "height": 3072,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "源義信",
+      "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:%E6%BA%90%E7%BE%A9%E4%BF%A1\" title=\"User:源義信\">源義信</a>",
+      "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "description_html": "Coffee and bánh mì in Saigon, Vietnam",
+      "evidence": {
+        "name_and_variant": "file title/description, plus visual inspection recorded separately",
+        "cuisine": "Vietnamese dish identity; not the location of the photographed restaurant",
+        "price_location_allergens_dietary_temperature": "unknown; no assertions"
+      },
+      "modifications": "None to downloaded photo; resize/crop only for in-memory CLIP inference"
+    }
+  ]
+}

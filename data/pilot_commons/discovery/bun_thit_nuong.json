@@ -1,0 +1,496 @@
+{
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=bun+thit+nuong+pork&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+  "pages": [
+    {
+      "pageid": 150154274,
+      "ns": 6,
+      "title": "File:Bun. (Combo) - The Big Bowl 2024-07-08.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3835070,
+          "width": 4032,
+          "height": 3024,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bun._%28Combo%29_-_The_Big_Bowl_2024-07-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bun._(Combo)_-_The_Big_Bowl_2024-07-08.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150154274",
+          "sha1": "7c6901a179b7ed78d979e5599edd647a218b70fa",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-07-09 01:15:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Bun. (Combo) - The Big Bowl 2024-07-08",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Bún thịt nướng|Self-published work|Vietnamese cuisine in the United Kingdom|Files with coordinates missing SDC location of creation (50° N, 1° W)|The Big Bowl, Brighton",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.823987",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-0.150614",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Description on menu: \"BBQ Pork, chicken &amp; Ma's spring roll\"",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-07-08 19:32:20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Onthewings\" title=\"User:Onthewings\">Andy Li</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143979390,
+      "ns": 6,
+      "title": "File:Bun. BBQ Honey Pork - The Big Bowl 2024-01-14.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3560225,
+          "width": 4032,
+          "height": 3024,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/143979390",
+          "sha1": "26c3ff58226f2a70a8afd1c95406c400f969ee61",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-14 19:48:19",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Bun. BBQ Honey Pork - The Big Bowl 2024-01-14",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Bún thịt nướng|Self-published work|Vietnamese cuisine in the United Kingdom|Files with coordinates missing SDC location of creation (50° N, 1° W)|The Big Bowl, Brighton",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.824306",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-0.150621",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Description of \"Bun.\" in the menu: \"Vermicelli rice noodles (or rice for 50p) with fresh salad, herbs, pickles &amp; a traditional vinaigrette. Served at room temperature.\"",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-01-14 14:40:56",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Andy Li",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 17065497,
+      "ns": 6,
+      "title": "File:Saigon Bun thit nuong.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 221303,
+          "width": 1920,
+          "height": 1154,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Saigon_Bun_thit_nuong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17065497",
+          "sha1": "6b5fe129a922fb9b894f938778a97710c719640f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2011-10-21 20:11:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Saigon Bun thit nuong",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon D7000|Bún thịt nướng|Self-published work|Taken with Tamron SP AF 17-50mm F2.8|Bowls with food|Cuisine of Ho Chi Minh City|Files by Takeaway",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<b>Bún thịt nướng</b> is made by placing fresh but cold rice vermicelli on top of a salad made with chopped fresh vegetables and some ground red chillies. The whole is topped by sweet barbecued pork, ground peanuts and some finely chopped pickled vegetables. Image taken on a street in District 1 of Ho Chi Minh City.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-09-20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Takeaway\" title=\"User:Takeaway\">Takeaway</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 87521851,
+      "ns": 6,
+      "title": "File:Vietnamese bowl of grilled pork, bun thit nuong.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 207282,
+          "width": 600,
+          "height": 906,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Vietnamese_bowl_of_grilled_pork%2C_bun_thit_nuong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vietnamese_bowl_of_grilled_pork,_bun_thit_nuong.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/87521851",
+          "sha1": "8aff61faeb0b333f52505c5029caacf9e29759ca",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-02-28 06:46:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Vietnamese bowl of grilled pork, bun thit nuong",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Bún thịt nướng|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "You are free to:\n<p>Share — copy and redistribute the material on your website on the internet in any format.\n</p><p>Adapt — remix, transform, and build upon the material for any purpose on the internet, even commercially.\n</p>\nHowever, you must give appropriate credit and provide a link next to the image you use to www.hungryhuy.com and the original post, here: www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grille...",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-04-30",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/142284085@N06/47693230822/\">https://www.flickr.com/photos/142284085@N06/47693230822/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "HungryHuy",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 87521852,
+      "ns": 6,
+      "title": "File:Vietnamese grilled pork with rice noodles and fish sauce.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 259852,
+          "width": 1800,
+          "height": 1192,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Vietnamese_grilled_pork_with_rice_noodles_and_fish_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vietnamese_grilled_pork_with_rice_noodles_and_fish_sauce.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/87521852",
+          "sha1": "6c196758e36cb2f2387ddc45d92e50f055d25996",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-02-28 06:46:29",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Vietnamese grilled pork with rice noodles and fish sauce",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Bún thịt nướng|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "You are free to:\n<p>Share — copy and redistribute the material on your website on the internet in any format.\n</p><p>Adapt — remix, transform, and build upon the material for any purpose on the internet, even commercially.\n</p>\nHowever, you must give appropriate credit and provide a link next to the image you use to www.hungryhuy.com and the original post, here: www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grille...",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-04-30",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/142284085@N06/40779387273/\">https://www.flickr.com/photos/142284085@N06/40779387273/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "HungryHuy",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

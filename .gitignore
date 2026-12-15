@@ -1,2 +1,11 @@
 .worktrees/
 data/external/
+.venv/
+.venv-local/
+.cache/
+data/chroma/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example

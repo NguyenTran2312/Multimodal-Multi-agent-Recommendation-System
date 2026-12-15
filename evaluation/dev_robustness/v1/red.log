@@ -1,0 +1,355 @@
+FFFFFFFFFFFFFFFFFFFF....FFFFFFFFFF....FFFFFFFFFFFF.......                [100%]
+================================== FAILURES ===================================
+____________ test_new_dev_requests_follow_expected_policy[DEV-R01] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R02] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R03] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R04] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R05] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R06] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R07] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R08] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R09] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R10] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R11] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R12] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R13] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R14] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R15] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R16] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R17] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R18] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R19] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+____________ test_new_dev_requests_follow_expected_policy[DEV-R20] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+_____ test_clarification_precedes_extraction_retrieval_and_agents[False] ______
+tests\test_dev_robustness.py:54: in forbidden
+    def forbidden(q): raise AssertionError('Cannot use a paid parser before resolving missing image')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Cannot use a paid parser before resolving missing image
+
+The above exception was the direct cause of the following exception:
+tests\test_dev_robustness.py:55: in test_clarification_precedes_extraction_retrieval_and_agents
+    result = runtime(store,compiled,extractor=forbidden).recommend('Match a dish to the attached photograph.')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\workflow\recommendation.py:106: in recommend
+    raise WorkflowError(f"Recommendation workflow failed: {exc}") from exc
+E   src.workflow.recommendation.WorkflowError: Recommendation workflow failed: Cannot use a paid parser before resolving missing image
+______ test_clarification_precedes_extraction_retrieval_and_agents[True] ______
+tests\test_dev_robustness.py:54: in forbidden
+    def forbidden(q): raise AssertionError('Cannot use a paid parser before resolving missing image')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Cannot use a paid parser before resolving missing image
+E   During task with name 'extract' and id '83fad22a-2630-aa41-7365-46162fa74caf'
+
+The above exception was the direct cause of the following exception:
+tests\test_dev_robustness.py:55: in test_clarification_precedes_extraction_retrieval_and_agents
+    result = runtime(store,compiled,extractor=forbidden).recommend('Match a dish to the attached photograph.')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\workflow\recommendation.py:131: in recommend
+    raise WorkflowError(f"Recommendation workflow failed: {exc}") from exc
+E   src.workflow.recommendation.WorkflowError: Recommendation workflow failed: Cannot use a paid parser before resolving missing image
+_______ test_missing_evidence_stops_both_workflows_before_agents[False] _______
+tests\test_dev_robustness.py:31: in forbidden
+    def forbidden(*args, **kwargs): raise AssertionError('No agents permitted on a blocked request')
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: No agents permitted on a blocked request
+
+The above exception was the direct cause of the following exception:
+tests\test_dev_robustness.py:63: in test_missing_evidence_stops_both_workflows_before_agents
+    result = runtime(Store(),compiled).recommend('A dish must provide at least 29 g protein per serving.')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\workflow\recommendation.py:106: in recommend
+    raise WorkflowError(f"Recommendation workflow failed: {exc}") from exc
+E   src.workflow.recommendation.WorkflowError: Recommendation workflow failed: No agents permitted on a blocked request
+_______ test_missing_evidence_stops_both_workflows_before_agents[True] ________
+tests\test_dev_robustness.py:64: in test_missing_evidence_stops_both_workflows_before_agents
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_generic_new_requirements_are_structured_without_case_ids[A dish with at least 36 g protein per serving.-min_protein_g_per_serving-36.0] _
+tests\test_dev_robustness.py:78: in test_generic_new_requirements_are_structured_without_case_ids
+    assert getattr(prefs.strict_constraints,field,None)==value
+E   AssertionError: assert None == 36.0
+E    +  where None = getattr(StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None), 'min_protein_g_per_serving', None)
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...e, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None)).strict_constraints
+_ test_generic_new_requirements_are_structured_without_case_ids[M\xf3n c\xf3 protein \xedt nh\u1ea5t 27 gram m\u1ed7i ph\u1ea7n.-min_protein_g_per_serving-27.0] _
+tests\test_dev_robustness.py:78: in test_generic_new_requirements_are_structured_without_case_ids
+    assert getattr(prefs.strict_constraints,field,None)==value
+E   AssertionError: assert None == 27.0
+E    +  where None = getattr(StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None), 'min_protein_g_per_serving', None)
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...e, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None)).strict_constraints
+_ test_generic_new_requirements_are_structured_without_case_ids[A meal under 81,000 VND per portion.-max_price_vnd_per_serving-81000.0] _
+tests\test_dev_robustness.py:78: in test_generic_new_requirements_are_structured_without_case_ids
+    assert getattr(prefs.strict_constraints,field,None)==value
+E   AssertionError: assert None == 81000.0
+E    +  where None = getattr(StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None), 'max_price_vnd_per_serving', None)
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...e, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None)).strict_constraints
+_ test_generic_new_requirements_are_structured_without_case_ids[M\xf3n gi\xe1 t\u1ed1i \u0111a 63.000 \u0111\u1ed3ng m\u1ed9t su\u1ea5t.-max_price_vnd_per_serving-63000.0] _
+tests\test_dev_robustness.py:78: in test_generic_new_requirements_are_structured_without_case_ids
+    assert getattr(prefs.strict_constraints,field,None)==value
+E   AssertionError: assert None == 63000.0
+E    +  where None = getattr(StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None), 'max_price_vnd_per_serving', None)
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...e, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None)).strict_constraints
+_ test_generic_new_requirements_are_structured_without_case_ids[A verified almond-free dish.-allergen_free-value4] _
+tests\test_dev_robustness.py:78: in test_generic_new_requirements_are_structured_without_case_ids
+    assert getattr(prefs.strict_constraints,field,None)==value
+E   AssertionError: assert None == ['almond']
+E    +  where None = getattr(StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None), 'allergen_free', None)
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...e, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None)).strict_constraints
+_ test_generic_new_requirements_are_structured_without_case_ids[M\xf3n kh\xf4ng ch\u1ee9a \u0111\u1eadu n\xe0nh \u0111\xe3 x\xe1c minh.-allergen_free-value5] _
+tests\test_dev_robustness.py:78: in test_generic_new_requirements_are_structured_without_case_ids
+    assert getattr(prefs.strict_constraints,field,None)==value
+E   AssertionError: assert None == ['soy']
+E    +  where None = getattr(StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None), 'allergen_free', None)
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...e, dish_form=None, serving_temperature=None, low_spice_confirmed=None, requested_dish=None, different_from_image=None)).strict_constraints
+_______ test_verified_protein_passes_but_unknown_and_wrong_units_do_not _______
+tests\test_dev_robustness.py:102: in test_verified_protein_passes_but_unknown_and_wrong_units_do_not
+    assert [r['id'] for r in out]==['verified']
+E   AssertionError: assert ['dev-food', 'bad'] == ['verified']
+E     
+E     At index 0 diff: 'dev-food' != 'verified'
+E     Left contains one more item: 'bad'
+E     Use -v to get more diff
+______ test_invalid_or_other_record_evidence_is_never_admitted[change0] _______
+tests\test_dev_robustness.py:113: in test_invalid_or_other_record_evidence_is_never_admitted
+    assert result['status']=='insufficient_evidence' and not result['candidates']
+E   AssertionError: assert ('retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only)
+______ test_invalid_or_other_record_evidence_is_never_admitted[change1] _______
+tests\test_dev_robustness.py:113: in test_invalid_or_other_record_evidence_is_never_admitted
+    assert result['status']=='insufficient_evidence' and not result['candidates']
+E   AssertionError: assert ('retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only)
+______ test_invalid_or_other_record_evidence_is_never_admitted[change2] _______
+tests\test_dev_robustness.py:113: in test_invalid_or_other_record_evidence_is_never_admitted
+    assert result['status']=='insufficient_evidence' and not result['candidates']
+E   AssertionError: assert ('retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only)
+______ test_invalid_or_other_record_evidence_is_never_admitted[change3] _______
+tests\test_dev_robustness.py:113: in test_invalid_or_other_record_evidence_is_never_admitted
+    assert result['status']=='insufficient_evidence' and not result['candidates']
+E   AssertionError: assert ('retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only)
+______ test_invalid_or_other_record_evidence_is_never_admitted[change4] _______
+tests\test_dev_robustness.py:113: in test_invalid_or_other_record_evidence_is_never_admitted
+    assert result['status']=='insufficient_evidence' and not result['candidates']
+E   AssertionError: assert ('retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only)
+______ test_invalid_or_other_record_evidence_is_never_admitted[change5] _______
+tests\test_dev_robustness.py:113: in test_invalid_or_other_record_evidence_is_never_admitted
+    assert result['status']=='insufficient_evidence' and not result['candidates']
+E   AssertionError: assert ('retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only)
+_______ test_verified_but_insufficient_protein_is_no_match_not_unknown ________
+tests\test_dev_robustness.py:118: in test_verified_but_insufficient_protein_is_no_match_not_unknown
+    assert runtime(Store([low])).recommend('At least 37 g protein per serving in a meal.')['status']=='no_match'
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+___ test_complete_allergen_declaration_is_required_not_ingredient_omission ____
+tests\test_dev_robustness.py:124: in test_complete_allergen_declaration_is_required_not_ingredient_omission
+    assert out['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+____ test_numeric_price_requires_currency_basis_and_same_record_provenance ____
+tests\test_dev_robustness.py:132: in test_numeric_price_requires_currency_basis_and_same_record_provenance
+    assert runtime(Store([wrong])).recommend('A meal under 74000 VND per serving.')['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_____ test_pickup_address_requires_verified_location_not_name_or_caption ______
+tests\test_dev_robustness.py:141: in test_pickup_address_requires_verified_location_not_name_or_caption
+    assert runtime(Store([wrong])).recommend('A dish with a verified pickup address in District 8.')['status']=='no_match'
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+_________ test_evidence_filter_happens_before_top3_and_concept_dedup __________
+tests\test_dev_robustness.py:148: in test_evidence_filter_happens_before_top3_and_concept_dedup
+    assert [r['id'] for r in retrieve_candidates(Store(candidates),'A dish with at least 35 g protein per serving.',UserPreferences())]==['verified']
+E   AssertionError: assert ['unverified'..., 'unknown-1'] == ['verified']
+E     
+E     At index 0 diff: 'unverified' != 'verified'
+E     Left contains 2 more items, first extra item: 'unknown-0'
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R01]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R02]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R03]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R04]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R05]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R06]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R07]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R08]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R09]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R10]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R11]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R12]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R13]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R14]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R15]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R16]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R17]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R18]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R19]
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R20]
+FAILED tests/test_dev_robustness.py::test_clarification_precedes_extraction_retrieval_and_agents[False]
+FAILED tests/test_dev_robustness.py::test_clarification_precedes_extraction_retrieval_and_agents[True]
+FAILED tests/test_dev_robustness.py::test_missing_evidence_stops_both_workflows_before_agents[False]
+FAILED tests/test_dev_robustness.py::test_missing_evidence_stops_both_workflows_before_agents[True]
+FAILED tests/test_dev_robustness.py::test_generic_new_requirements_are_structured_without_case_ids[A dish with at least 36 g protein per serving.-min_protein_g_per_serving-36.0]
+FAILED tests/test_dev_robustness.py::test_generic_new_requirements_are_structured_without_case_ids[M\xf3n c\xf3 protein \xedt nh\u1ea5t 27 gram m\u1ed7i ph\u1ea7n.-min_protein_g_per_serving-27.0]
+FAILED tests/test_dev_robustness.py::test_generic_new_requirements_are_structured_without_case_ids[A meal under 81,000 VND per portion.-max_price_vnd_per_serving-81000.0]
+FAILED tests/test_dev_robustness.py::test_generic_new_requirements_are_structured_without_case_ids[M\xf3n gi\xe1 t\u1ed1i \u0111a 63.000 \u0111\u1ed3ng m\u1ed9t su\u1ea5t.-max_price_vnd_per_serving-63000.0]
+FAILED tests/test_dev_robustness.py::test_generic_new_requirements_are_structured_without_case_ids[A verified almond-free dish.-allergen_free-value4]
+FAILED tests/test_dev_robustness.py::test_generic_new_requirements_are_structured_without_case_ids[M\xf3n kh\xf4ng ch\u1ee9a \u0111\u1eadu n\xe0nh \u0111\xe3 x\xe1c minh.-allergen_free-value5]
+FAILED tests/test_dev_robustness.py::test_verified_protein_passes_but_unknown_and_wrong_units_do_not
+FAILED tests/test_dev_robustness.py::test_invalid_or_other_record_evidence_is_never_admitted[change0]
+FAILED tests/test_dev_robustness.py::test_invalid_or_other_record_evidence_is_never_admitted[change1]
+FAILED tests/test_dev_robustness.py::test_invalid_or_other_record_evidence_is_never_admitted[change2]
+FAILED tests/test_dev_robustness.py::test_invalid_or_other_record_evidence_is_never_admitted[change3]
+FAILED tests/test_dev_robustness.py::test_invalid_or_other_record_evidence_is_never_admitted[change4]
+FAILED tests/test_dev_robustness.py::test_invalid_or_other_record_evidence_is_never_admitted[change5]
+FAILED tests/test_dev_robustness.py::test_verified_but_insufficient_protein_is_no_match_not_unknown
+FAILED tests/test_dev_robustness.py::test_complete_allergen_declaration_is_required_not_ingredient_omission
+FAILED tests/test_dev_robustness.py::test_numeric_price_requires_currency_basis_and_same_record_provenance
+FAILED tests/test_dev_robustness.py::test_pickup_address_requires_verified_location_not_name_or_caption
+FAILED tests/test_dev_robustness.py::test_evidence_filter_happens_before_top3_and_concept_dedup
+42 failed, 15 passed in 1.71s

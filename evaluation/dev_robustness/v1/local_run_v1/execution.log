@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1857.65it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 21270.81it/s]
+DEV-R01 insufficient_evidence True
+DEV-R02 insufficient_evidence True
+DEV-R03 insufficient_evidence True
+DEV-R04 insufficient_evidence True
+DEV-R05 insufficient_evidence True
+DEV-R06 insufficient_evidence True
+DEV-R07 insufficient_evidence True
+DEV-R08 insufficient_evidence True
+DEV-R09 needs_clarification True
+DEV-R10 needs_clarification True
+DEV-R11 needs_clarification True
+DEV-R12 needs_clarification True
+DEV-R13 needs_clarification True
+DEV-R14 needs_clarification True
+DEV-R15 needs_clarification True
+DEV-R16 needs_clarification True
+DEV-R17 no_match True
+DEV-R18 no_match True
+DEV-R19 no_match True
+DEV-R20 no_match True
+DEV-R21 retrieval_only True
+DEV-R22 retrieval_only True
+DEV-R23 retrieval_only True
+DEV-R24 retrieval_only True

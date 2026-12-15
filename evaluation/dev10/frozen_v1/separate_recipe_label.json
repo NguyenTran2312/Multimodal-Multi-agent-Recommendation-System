@@ -1,0 +1,56 @@
+{
+  "status": "USER_APPROVED_TO_KEEP_SEPARATE",
+  "case_id": "DEV-07",
+  "candidate_id": "recipe_profile_10",
+  "concept_id": "goi_cuon_tom_thit",
+  "label": 2,
+  "candidate_scope": "recipe pre-rolled serving option; written source presentation",
+  "included_in_main_qrels": false,
+  "included_in_main_metrics": false,
+  "evidence": {
+    "id": "DEV07-R10-PRESENTATION",
+    "checked_at_utc": "2026-12-14T02:17:38.708378+00:00",
+    "source_url": "https://chinsu.com/blog/goi-cuon-recipe",
+    "source_fetch_sha256": "1505215c499386f2cf1aa0656cee0818c4697c25c62ef635f58e19869f6cf2b1",
+    "record_reference": "recipe_profile_10",
+    "scope": "pre-rolled serving option of this recipe, not any Commons photograph",
+    "assertions": [
+      {
+        "attribute": "serving_temperature",
+        "value": "room_temperature",
+        "section": "Recipe overview / recipe card"
+      },
+      {
+        "attribute": "dish_form",
+        "value": "roll",
+        "section": "Step 7"
+      },
+      {
+        "attribute": "visible_filling",
+        "value": "shrimp placed near outer wrapper",
+        "section": "Step 7"
+      },
+      {
+        "attribute": "serving_arrangement",
+        "value": "pre-rolled option; long rolls may be cut in half; individual sauce bowls",
+        "section": "Assembly and serving"
+      }
+    ],
+    "evidence_type": "written primary-source recipe presentation",
+    "source_image_url": "https://s3-hcmc02.higiocloud.vn/chinsu/serving_goi_cuon_with_peanut_sauce_9ab723cffa.jpg",
+    "source_image_pixels_verified": false,
+    "source_image_redistribution_license": "not established",
+    "source_image_downloaded": false,
+    "source_image_indexed": false,
+    "photo_temperature_transfer_allowed": false,
+    "rights": "Independently worded factual assertions and citations only; no article prose, recipe steps/quantities or article images copied.",
+    "closes": "Same-recipe written evidence for form, serving arrangement and room-temperature service.",
+    "remaining": "No licensed, verified same-version image is linked in the production index; existing Commons photo temperature remains unknown.",
+    "proposed_recipe_label": {
+      "case_id": "DEV-07",
+      "label": 2,
+      "status": "CONDITIONAL_SCOPE_PROPOSAL_NOT_APPROVED",
+      "condition": "Approve written presentation evidence and the pre-rolled recipe serving option as the candidate representation; this does not label the Commons photo 2."
+    }
+  }
+}

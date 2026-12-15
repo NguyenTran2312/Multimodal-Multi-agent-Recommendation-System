@@ -1,0 +1,872 @@
+{
+  "baseline_file": "evaluation/dev10/frozen_run_v1/results.json",
+  "baseline_sha256": "15a0164267ebc90346b246b6a9e39901b14eab3d18f12e39b1f4fe2d1d7239ec",
+  "frozen_manifest_sha256": "24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4",
+  "comparisons": {
+    "frozen_representatives": [
+      {
+        "id": "DEV-01",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_01",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "recipe_profile_03",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_01",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "recipe_profile_03",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-02",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 0.8262346571285599,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 0.5,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 0.8262346571285599,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 0.5,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-03",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:149678602",
+              "concept_id": "banh_xeo",
+              "name": "Bánh xèo",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:35190579",
+              "concept_id": "banh_cuon_nhan_thit",
+              "name": "Bánh cuốn nhân thịt",
+              "label": 0,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:4277475",
+              "concept_id": "com_tam_suon",
+              "name": "Cơm tấm sườn",
+              "label": 0,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 2
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:149678602",
+              "concept_id": "banh_xeo",
+              "name": "Bánh xèo",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": true
+      },
+      {
+        "id": "DEV-04",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:76066247",
+              "concept_id": "pho_ga",
+              "name": "Phở gà",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:76066247",
+              "concept_id": "pho_ga",
+              "name": "Phở gà",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-05",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:3516663",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:3516663",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-06",
+        "before": {
+          "status": "needs_clarification",
+          "outcome": "NEEDS_CONFIRMATION",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NEEDS_CONFIRMATION_NOT_A_COMPLETED_RANKING",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "needs_clarification",
+          "outcome": "NEEDS_CONFIRMATION",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NEEDS_CONFIRMATION_NOT_A_COMPLETED_RANKING",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-07",
+        "before": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-08",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-09",
+        "before": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-10",
+        "before": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NO_POSITIVE_QREL_EVALUATE_ABSTENTION_SEPARATELY",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NO_POSITIVE_QREL_EVALUATE_ABSTENTION_SEPARATELY",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      }
+    ],
+    "full_gallery_diagnostic": [
+      {
+        "id": "DEV-01",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_01",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "recipe_profile_03",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_01",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "recipe_profile_03",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 1,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-02",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 0.8262346571285599,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 0.5,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 0.8262346571285599,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 0.5,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-03",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:149678602",
+              "concept_id": "banh_xeo",
+              "name": "Bánh xèo",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:35190579",
+              "concept_id": "banh_cuon_nhan_thit",
+              "name": "Bánh cuốn nhân thịt",
+              "label": 0,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:4277475",
+              "concept_id": "com_tam_suon",
+              "name": "Cơm tấm sườn",
+              "label": 0,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 2
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:149678602",
+              "concept_id": "banh_xeo",
+              "name": "Bánh xèo",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": {
+            "ndcg_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          },
+          "metric_status": "COMPLETE_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": true
+      },
+      {
+        "id": "DEV-04",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:76066247",
+              "concept_id": "pho_ga",
+              "name": "Phở gà",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:76066247",
+              "concept_id": "pho_ga",
+              "name": "Phở gà",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-05",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:130623310",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": null,
+              "judgment_status": "UNJUDGED_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "UNJUDGED_RETURNED_VARIANT",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "commons:89820376",
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:95980795",
+              "concept_id": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            },
+            {
+              "id": "commons:130623310",
+              "concept_id": "pho_bo",
+              "name": "Phở bò",
+              "label": null,
+              "judgment_status": "UNJUDGED_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "UNJUDGED_RETURNED_VARIANT",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-06",
+        "before": {
+          "status": "needs_clarification",
+          "outcome": "NEEDS_CONFIRMATION",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NEEDS_CONFIRMATION_NOT_A_COMPLETED_RANKING",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "needs_clarification",
+          "outcome": "NEEDS_CONFIRMATION",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NEEDS_CONFIRMATION_NOT_A_COMPLETED_RANKING",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-07",
+        "before": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-08",
+        "before": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "retrieval_only",
+          "outcome": "RETURNED_RANKING",
+          "ranking": [
+            {
+              "id": "recipe_profile_10",
+              "concept_id": "goi_cuon_tom_thit",
+              "name": "Gỏi cuốn tôm thịt",
+              "label": 2,
+              "judgment_status": "FROZEN_VARIANT"
+            }
+          ],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-09",
+        "before": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "U_IN_FROZEN_QRELS",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      },
+      {
+        "id": "DEV-10",
+        "before": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NO_POSITIVE_QREL_EVALUATE_ABSTENTION_SEPARATELY",
+          "known_zero_returned": 0
+        },
+        "after": {
+          "status": "no_match",
+          "outcome": "ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH",
+          "ranking": [],
+          "metrics": null,
+          "metric_status": "NO_POSITIVE_QREL_EVALUATE_ABSTENTION_SEPARATELY",
+          "known_zero_returned": 0
+        },
+        "changed": false
+      }
+    ]
+  },
+  "summary_before": {
+    "cases_attempted": 10,
+    "returned_ranking_cases": 6,
+    "needs_confirmation": [
+      "DEV-06"
+    ],
+    "evidence_abstentions": [
+      "DEV-07",
+      "DEV-09"
+    ],
+    "verified_no_match": [
+      "DEV-10"
+    ],
+    "all_qrel_counts": {
+      "0": 96,
+      "2": 20,
+      "1": 6,
+      "U": 18
+    },
+    "returned_label_counts": {
+      "1": 2,
+      "2": 9,
+      "0": 2
+    },
+    "full_ranking_metrics_available_for": [
+      "DEV-02",
+      "DEV-03"
+    ],
+    "aggregate_metric": null,
+    "aggregate_exclusion": "U in frozen qrels and DEV-06 clarification; no average pretending all ten have complete ranked outcomes."
+  },
+  "summary_after": {
+    "cases_attempted": 10,
+    "returned_ranking_cases": 6,
+    "needs_confirmation": [
+      "DEV-06"
+    ],
+    "evidence_abstentions": [
+      "DEV-07",
+      "DEV-09"
+    ],
+    "verified_no_match": [
+      "DEV-10"
+    ],
+    "all_qrel_counts": {
+      "0": 96,
+      "2": 20,
+      "1": 6,
+      "U": 18
+    },
+    "returned_label_counts": {
+      "1": 2,
+      "2": 9
+    },
+    "full_ranking_metrics_available_for": [
+      "DEV-02",
+      "DEV-03"
+    ],
+    "aggregate_metric": null,
+    "aggregate_exclusion": "U in frozen qrels and DEV-06 clarification; no average pretending all ten have complete ranked outcomes."
+  }
+}

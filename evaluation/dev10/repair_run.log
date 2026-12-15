@@ -1,0 +1,13 @@
+Reusing the updated local index; checking records and recipe assertions...
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1872.53it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 22306.25it/s]
+DEV-01: Phở bò [recipe_profile_01]=1, Bún bò Huế [recipe_profile_03]=1
+DEV-02: Gỏi cuốn tôm thịt [recipe_profile_10]=2
+DEV-08: Gỏi cuốn tôm thịt [recipe_profile_10]=2
+DEV-09: ABSTAIN
+DEV-10: ABSTAIN
+{"build_seconds": null, "counts": {"restaurants_text": 8, "restaurants_image": 8, "recipes_text": 8, "recipes_image": 8, "dish_text": 19, "dish_image": 16, "review_text": 0}, "name_lookup_matches": 28, "paid_api_calls": 0}

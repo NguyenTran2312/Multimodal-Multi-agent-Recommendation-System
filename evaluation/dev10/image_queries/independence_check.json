@@ -1,0 +1,463 @@
+{
+  "method": "63-bit DCT perceptual hash; full image and central 90/75/50-percent crops, each with horizontal mirror; all 8x8 comparisons per pair.",
+  "review_flag_threshold": 6,
+  "automated_screen_not_proof": true,
+  "query_gallery_pairs": [
+    {
+      "query": "DEV-03",
+      "gallery": "commons:3516663",
+      "minimum_phash_hamming": 26
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:130623310",
+      "minimum_phash_hamming": 18
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:86440425",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:146364392",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:76066247",
+      "minimum_phash_hamming": 14
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:95980795",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:10730598",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:89820376",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:119843025",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:10823964",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:10730767",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:17065497",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:26890179",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:35190579",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:149678602",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-03",
+      "gallery": "commons:4277475",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:3516663",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:130623310",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:86440425",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:146364392",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:76066247",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:95980795",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:10730598",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:89820376",
+      "minimum_phash_hamming": 18
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:119843025",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:10823964",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:10730767",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:17065497",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:26890179",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:35190579",
+      "minimum_phash_hamming": 28
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:149678602",
+      "minimum_phash_hamming": 16
+    },
+    {
+      "query": "DEV-04",
+      "gallery": "commons:4277475",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:3516663",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:130623310",
+      "minimum_phash_hamming": 16
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:86440425",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:146364392",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:76066247",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:95980795",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:10730598",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:89820376",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:119843025",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:10823964",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:10730767",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:17065497",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:26890179",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:35190579",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:149678602",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-05",
+      "gallery": "commons:4277475",
+      "minimum_phash_hamming": 16
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:3516663",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:130623310",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:86440425",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:146364392",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:76066247",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:95980795",
+      "minimum_phash_hamming": 18
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:10730598",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:89820376",
+      "minimum_phash_hamming": 26
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:119843025",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:10823964",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:10730767",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:17065497",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:26890179",
+      "minimum_phash_hamming": 26
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:35190579",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:149678602",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-06",
+      "gallery": "commons:4277475",
+      "minimum_phash_hamming": 16
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:3516663",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:130623310",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:86440425",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:146364392",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:76066247",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:95980795",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:10730598",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:89820376",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:119843025",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:10823964",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:10730767",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:17065497",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:26890179",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:35190579",
+      "minimum_phash_hamming": 26
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:149678602",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "query": "DEV-07",
+      "gallery": "commons:4277475",
+      "minimum_phash_hamming": 20
+    }
+  ],
+  "query_query_pairs": [
+    {
+      "left": "DEV-03",
+      "right": "DEV-04",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "left": "DEV-03",
+      "right": "DEV-05",
+      "minimum_phash_hamming": 20
+    },
+    {
+      "left": "DEV-03",
+      "right": "DEV-06",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "left": "DEV-03",
+      "right": "DEV-07",
+      "minimum_phash_hamming": 28
+    },
+    {
+      "left": "DEV-04",
+      "right": "DEV-05",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "left": "DEV-04",
+      "right": "DEV-06",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "left": "DEV-04",
+      "right": "DEV-07",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "left": "DEV-05",
+      "right": "DEV-06",
+      "minimum_phash_hamming": 22
+    },
+    {
+      "left": "DEV-05",
+      "right": "DEV-07",
+      "minimum_phash_hamming": 24
+    },
+    {
+      "left": "DEV-06",
+      "right": "DEV-07",
+      "minimum_phash_hamming": 20
+    }
+  ],
+  "flagged_pairs": [],
+  "minimum_query_gallery_hamming": 14,
+  "minimum_query_query_hamming": 20,
+  "provenance_and_visual_review": "visual_review.json and commons_metadata.json; separate originals, authors/dates/scenes compared."
+}

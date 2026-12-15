@@ -1,0 +1,843 @@
+{
+  "timestamp_utc": "2026-12-13T10:16:41.476615+00:00",
+  "git_commit": "a16c6794ba306538aab2a6d97fb1d082ebb6b4b6",
+  "cost_paid_api_calls": 0,
+  "llm_generation_run": false,
+  "preference_inputs": "manual structured smoke fixtures; no LLM extraction",
+  "unchanged_builder": "scripts/build_index.py:build_index",
+  "index_path": "data\\chroma",
+  "build_seconds": 56.233604699984426,
+  "collection_counts": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 4,
+    "dish_image": 4,
+    "review_text": 0
+  },
+  "reopened_counts": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 4,
+    "dish_image": 4,
+    "review_text": 0
+  },
+  "embedding_dimensions": {
+    "dish_text": 384,
+    "dish_image": 512
+  },
+  "smoke_cases": [
+    {
+      "id": "SMOKE-VI-PHO",
+      "query": "Món phở bò",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": "pho_bo",
+      "top_concept": "pho_bo",
+      "check_passed": true,
+      "seconds": 0.44084329999168403,
+      "candidates": [
+        {
+          "id": "commons:130623310",
+          "record": {
+            "language": "vi",
+            "entity_type": "dish",
+            "name": "Phở bò",
+            "source_dataset": "Wikimedia Commons",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+            "description": "Vietnamese beef noodle soup. Source title identifies beef pho.",
+            "concept_id": "pho_bo",
+            "name_en": "Beef pho",
+            "id": "commons:130623310",
+            "author": "Andy Li",
+            "image_path": "data/pilot_commons/images/commons_130623310.jpg",
+            "license": "CC0",
+            "source_id": "File:Beef Pho (M) - Milk No Sugar.jpg",
+            "split": "unknown",
+            "name_vi": "Phở bò",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "cuisine": "Vietnamese"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title identifies beef pho.",
+          "distance": 0.9656286835670471,
+          "modality": "text",
+          "fusion_score": 2.0,
+          "modality_scores": {
+            "text": 1.0,
+            "image": 1.0
+          },
+          "ranking_components": {
+            "semantic": 1.0,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.5,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:3516663",
+          "record": {
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+            "name_vi": "Phở bò",
+            "cuisine": "Vietnamese",
+            "description": "Vietnamese beef noodle soup. Source title and description identify beef pho.",
+            "license": "CC BY 3.0",
+            "name": "Phở bò",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "concept_id": "pho_bo",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pho-Beef-Noodles-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "entity_type": "dish",
+            "id": "commons:3516663",
+            "image_path": "data/pilot_commons/images/commons_3516663.jpg",
+            "name_en": "Beef pho",
+            "language": "vi",
+            "source_id": "File:Pho-Beef-Noodles-2008.jpg",
+            "source_dataset": "Wikimedia Commons",
+            "split": "unknown",
+            "author": "Kham Tran  -  www.khamtran.com"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title and description identify beef pho.",
+          "distance": 0.9831467866897583,
+          "modality": "text",
+          "fusion_score": 1.8257282256308336,
+          "modality_scores": {
+            "text": 0.9777614642468464,
+            "image": 0.8479667613839872
+          },
+          "ranking_components": {
+            "semantic": 0.9128641128154168,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.4564320564077084,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:86440425",
+          "record": {
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/01_Baoguette_Pork_Banh_Mi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source_dataset": "Wikimedia Commons",
+            "source_id": "File:01 Baoguette Pork Banh Mi.jpg",
+            "id": "commons:86440425",
+            "name_en": "Pork banh mi sandwich",
+            "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+            "description": "Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+            "image_path": "data/pilot_commons/images/commons_86440425.jpg",
+            "cuisine": "Vietnamese",
+            "name": "Bánh mì kẹp thịt heo",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "concept_id": "banh_mi_kep",
+            "name_vi": "Bánh mì kẹp thịt heo",
+            "author": "jasonlam",
+            "entity_type": "dish",
+            "language": "vi",
+            "license": "CC BY-SA 2.0",
+            "split": "unknown"
+          },
+          "document": "Bánh mì kẹp thịt heo | Bánh mì kẹp thịt heo | Pork banh mi sandwich | Vietnamese | banh_mi_kep | Pork banh mi sandwich | Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+          "distance": 1.5145937204360962,
+          "modality": "text",
+          "fusion_score": 0.9506301422345547,
+          "modality_scores": {
+            "text": 0.3031107013055289,
+            "image": 0.6475194409290257
+          },
+          "ranking_components": {
+            "semantic": 0.47531507111727733,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.23765753555863867,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      ]
+    },
+    {
+      "id": "SMOKE-EN-PHO",
+      "query": "Beef pho noodle soup dish",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": "pho_bo",
+      "top_concept": "pho_bo",
+      "check_passed": true,
+      "seconds": 0.12528079998446628,
+      "candidates": [
+        {
+          "id": "commons:3516663",
+          "record": {
+            "id": "commons:3516663",
+            "entity_type": "dish",
+            "split": "unknown",
+            "name_en": "Beef pho",
+            "source_dataset": "Wikimedia Commons",
+            "name_vi": "Phở bò",
+            "license": "CC BY 3.0",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pho-Beef-Noodles-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "description": "Vietnamese beef noodle soup. Source title and description identify beef pho.",
+            "image_path": "data/pilot_commons/images/commons_3516663.jpg",
+            "concept_id": "pho_bo",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "language": "vi",
+            "name": "Phở bò",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+            "source_id": "File:Pho-Beef-Noodles-2008.jpg",
+            "author": "Kham Tran  -  www.khamtran.com",
+            "cuisine": "Vietnamese"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title and description identify beef pho.",
+          "distance": 0.6442599296569824,
+          "modality": "text",
+          "fusion_score": 2.0,
+          "modality_scores": {
+            "text": 1.0,
+            "image": 1.0
+          },
+          "ranking_components": {
+            "semantic": 1.0,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.5,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:130623310",
+          "record": {
+            "name_vi": "Phở bò",
+            "split": "unknown",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "author": "Andy Li",
+            "description": "Vietnamese beef noodle soup. Source title identifies beef pho.",
+            "license": "CC0",
+            "id": "commons:130623310",
+            "language": "vi",
+            "concept_id": "pho_bo",
+            "entity_type": "dish",
+            "image_path": "data/pilot_commons/images/commons_130623310.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "name": "Phở bò",
+            "name_en": "Beef pho",
+            "source_dataset": "Wikimedia Commons",
+            "source_id": "File:Beef Pho (M) - Milk No Sugar.jpg",
+            "cuisine": "Vietnamese"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title identifies beef pho.",
+          "distance": 0.663428783416748,
+          "modality": "text",
+          "fusion_score": 1.868855306777181,
+          "modality_scores": {
+            "text": 0.9785884972826833,
+            "image": 0.8902668094944977
+          },
+          "ranking_components": {
+            "semantic": 0.9344276533885905,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.46721382669429523,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:86440425",
+          "record": {
+            "concept_id": "banh_mi_kep",
+            "name": "Bánh mì kẹp thịt heo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+            "entity_type": "dish",
+            "split": "unknown",
+            "description": "Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+            "name_vi": "Bánh mì kẹp thịt heo",
+            "source_id": "File:01 Baoguette Pork Banh Mi.jpg",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "id": "commons:86440425",
+            "name_en": "Pork banh mi sandwich",
+            "cuisine": "Vietnamese",
+            "author": "jasonlam",
+            "image_path": "data/pilot_commons/images/commons_86440425.jpg",
+            "source_dataset": "Wikimedia Commons",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/01_Baoguette_Pork_Banh_Mi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "language": "vi",
+            "license": "CC BY-SA 2.0"
+          },
+          "document": "Bánh mì kẹp thịt heo | Bánh mì kẹp thịt heo | Pork banh mi sandwich | Vietnamese | banh_mi_kep | Pork banh mi sandwich | Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+          "distance": 1.5395195484161377,
+          "modality": "text",
+          "fusion_score": 0.24377748964491444,
+          "modality_scores": {
+            "text": 0.0,
+            "image": 0.24377748964491444
+          },
+          "ranking_components": {
+            "semantic": 0.12188874482245722,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.06094437241122861,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      ]
+    },
+    {
+      "id": "SMOKE-VI-BANHMI",
+      "query": "Món bánh mì kẹp thịt heo",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": "banh_mi_kep",
+      "top_concept": "banh_mi_kep",
+      "check_passed": true,
+      "seconds": 0.150643900007708,
+      "candidates": [
+        {
+          "id": "commons:86440425",
+          "record": {
+            "entity_type": "dish",
+            "cuisine": "Vietnamese",
+            "source_dataset": "Wikimedia Commons",
+            "name": "Bánh mì kẹp thịt heo",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/01_Baoguette_Pork_Banh_Mi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "image_path": "data/pilot_commons/images/commons_86440425.jpg",
+            "name_en": "Pork banh mi sandwich",
+            "concept_id": "banh_mi_kep",
+            "id": "commons:86440425",
+            "description": "Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+            "source_id": "File:01 Baoguette Pork Banh Mi.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+            "author": "jasonlam",
+            "language": "vi",
+            "license": "CC BY-SA 2.0",
+            "name_vi": "Bánh mì kẹp thịt heo",
+            "split": "unknown"
+          },
+          "document": "Bánh mì kẹp thịt heo | Bánh mì kẹp thịt heo | Pork banh mi sandwich | Vietnamese | banh_mi_kep | Pork banh mi sandwich | Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+          "distance": 0.6984779834747314,
+          "modality": "text",
+          "fusion_score": 2.0,
+          "modality_scores": {
+            "text": 1.0,
+            "image": 1.0
+          },
+          "ranking_components": {
+            "semantic": 1.0,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.5,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:146364392",
+          "record": {
+            "license": "CC BY 4.0",
+            "entity_type": "dish",
+            "source_dataset": "Wikimedia Commons",
+            "name_en": "Banh mi sandwich",
+            "author": "源義信",
+            "split": "unknown",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "concept_id": "banh_mi_kep",
+            "name": "Bánh mì kẹp",
+            "id": "commons:146364392",
+            "source_id": "File:2023-12-10 Coffee and bánh mì in Saigon.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "description": "Banh mi sandwich photographed alongside coffee. Source description identifies banh mi; fillings are unknown.",
+            "cuisine": "Vietnamese",
+            "image_path": "data/pilot_commons/images/commons_146364392.jpg",
+            "language": "vi",
+            "name_vi": "Bánh mì kẹp"
+          },
+          "document": "Bánh mì kẹp | Bánh mì kẹp | Banh mi sandwich | Vietnamese | banh_mi_kep | Banh mi sandwich | Banh mi sandwich photographed alongside coffee. Source description identifies banh mi; fillings are unknown.",
+          "distance": 0.9721112251281738,
+          "modality": "text",
+          "fusion_score": 1.036851676771273,
+          "modality_scores": {
+            "text": 0.6825530161171208,
+            "image": 0.35429866065415216
+          },
+          "ranking_components": {
+            "semantic": 0.5184258383856365,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.25921291919281825,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:130623310",
+          "record": {
+            "description": "Vietnamese beef noodle soup. Source title identifies beef pho.",
+            "cuisine": "Vietnamese",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+            "author": "Andy Li",
+            "split": "unknown",
+            "source_id": "File:Beef Pho (M) - Milk No Sugar.jpg",
+            "concept_id": "pho_bo",
+            "id": "commons:130623310",
+            "license": "CC0",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source_dataset": "Wikimedia Commons",
+            "name_vi": "Phở bò",
+            "language": "vi",
+            "entity_type": "dish",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "image_path": "data/pilot_commons/images/commons_130623310.jpg",
+            "name_en": "Beef pho",
+            "name": "Phở bò"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title identifies beef pho.",
+          "distance": 1.5604588985443115,
+          "modality": "text",
+          "fusion_score": 0.4057719168166357,
+          "modality_scores": {
+            "text": 0.0,
+            "image": 0.4057719168166357
+          },
+          "ranking_components": {
+            "semantic": 0.20288595840831786,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.10144297920415893,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      ]
+    },
+    {
+      "id": "SMOKE-EN-BANHMI",
+      "query": "Vietnamese pork banh mi sandwich dish",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": "banh_mi_kep",
+      "top_concept": "banh_mi_kep",
+      "check_passed": true,
+      "seconds": 0.12735840000095777,
+      "candidates": [
+        {
+          "id": "commons:86440425",
+          "record": {
+            "author": "jasonlam",
+            "source_id": "File:01 Baoguette Pork Banh Mi.jpg",
+            "concept_id": "banh_mi_kep",
+            "license": "CC BY-SA 2.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+            "image_path": "data/pilot_commons/images/commons_86440425.jpg",
+            "name_en": "Pork banh mi sandwich",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/01_Baoguette_Pork_Banh_Mi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "split": "unknown",
+            "cuisine": "Vietnamese",
+            "description": "Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+            "entity_type": "dish",
+            "language": "vi",
+            "id": "commons:86440425",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "name": "Bánh mì kẹp thịt heo",
+            "source_dataset": "Wikimedia Commons",
+            "name_vi": "Bánh mì kẹp thịt heo"
+          },
+          "document": "Bánh mì kẹp thịt heo | Bánh mì kẹp thịt heo | Pork banh mi sandwich | Vietnamese | banh_mi_kep | Pork banh mi sandwich | Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+          "distance": 0.7545930743217468,
+          "modality": "text",
+          "fusion_score": 2.0,
+          "modality_scores": {
+            "text": 1.0,
+            "image": 1.0
+          },
+          "ranking_components": {
+            "semantic": 1.0,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.5,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:146364392",
+          "record": {
+            "source_id": "File:2023-12-10 Coffee and bánh mì in Saigon.jpg",
+            "name_en": "Banh mi sandwich",
+            "entity_type": "dish",
+            "name": "Bánh mì kẹp",
+            "source_dataset": "Wikimedia Commons",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "concept_id": "banh_mi_kep",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "author": "源義信",
+            "id": "commons:146364392",
+            "image_path": "data/pilot_commons/images/commons_146364392.jpg",
+            "cuisine": "Vietnamese",
+            "split": "unknown",
+            "language": "vi",
+            "license": "CC BY 4.0",
+            "description": "Banh mi sandwich photographed alongside coffee. Source description identifies banh mi; fillings are unknown.",
+            "name_vi": "Bánh mì kẹp",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+          },
+          "document": "Bánh mì kẹp | Bánh mì kẹp | Banh mi sandwich | Vietnamese | banh_mi_kep | Banh mi sandwich | Banh mi sandwich photographed alongside coffee. Source description identifies banh mi; fillings are unknown.",
+          "distance": 0.8377606868743896,
+          "modality": "text",
+          "fusion_score": 1.335673149395376,
+          "modality_scores": {
+            "text": 0.8405624212208189,
+            "image": 0.495110728174557
+          },
+          "ranking_components": {
+            "semantic": 0.667836574697688,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.333918287348844,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:130623310",
+          "record": {
+            "name_en": "Beef pho",
+            "image_path": "data/pilot_commons/images/commons_130623310.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+            "language": "vi",
+            "license": "CC0",
+            "source_dataset": "Wikimedia Commons",
+            "name": "Phở bò",
+            "id": "commons:130623310",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "concept_id": "pho_bo",
+            "entity_type": "dish",
+            "name_vi": "Phở bò",
+            "cuisine": "Vietnamese",
+            "author": "Andy Li",
+            "source_id": "File:Beef Pho (M) - Milk No Sugar.jpg",
+            "description": "Vietnamese beef noodle soup. Source title identifies beef pho.",
+            "split": "unknown",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title identifies beef pho.",
+          "distance": 1.2762242555618286,
+          "modality": "text",
+          "fusion_score": 0.519692615793028,
+          "modality_scores": {
+            "text": 0.0,
+            "image": 0.519692615793028
+          },
+          "ranking_components": {
+            "semantic": 0.259846307896514,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.129923153948257,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      ]
+    },
+    {
+      "id": "SMOKE-HARD-CUISINE",
+      "query": "Món phở, chỉ ẩm thực Nhật",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": [
+            "Japanese"
+          ],
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": null,
+      "top_concept": null,
+      "check_passed": true,
+      "seconds": 0.1509107000019867,
+      "candidates": []
+    },
+    {
+      "id": "SMOKE-HARD-LOCATION",
+      "query": "Món phở, bắt buộc tại Hà Nội",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": "Hà Nội",
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": null,
+      "top_concept": null,
+      "check_passed": true,
+      "seconds": 0.13224289999925531,
+      "candidates": []
+    },
+    {
+      "id": "PROBE-SOFT-DIET",
+      "query": "Món chay, ưu tiên vegetarian food",
+      "intent": "dish",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [
+          "vegetarian"
+        ],
+        "location": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null
+        }
+      },
+      "expected_smoke_concept": "diagnostic-only",
+      "top_concept": "pho_bo",
+      "check_passed": null,
+      "seconds": 0.10945060002268292,
+      "candidates": [
+        {
+          "id": "commons:130623310",
+          "record": {
+            "source_dataset": "Wikimedia Commons",
+            "language": "vi",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "name_en": "Beef pho",
+            "source_id": "File:Beef Pho (M) - Milk No Sugar.jpg",
+            "image_path": "data/pilot_commons/images/commons_130623310.jpg",
+            "author": "Andy Li",
+            "description": "Vietnamese beef noodle soup. Source title identifies beef pho.",
+            "name": "Phở bò",
+            "concept_id": "pho_bo",
+            "name_vi": "Phở bò",
+            "split": "unknown",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "license": "CC0",
+            "id": "commons:130623310",
+            "entity_type": "dish",
+            "cuisine": "Vietnamese"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title identifies beef pho.",
+          "distance": 1.322721242904663,
+          "modality": "text",
+          "fusion_score": 2.0,
+          "modality_scores": {
+            "text": 1.0,
+            "image": 1.0
+          },
+          "ranking_components": {
+            "semantic": 1.0,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.5,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:86440425",
+          "record": {
+            "language": "vi",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "concept_id": "banh_mi_kep",
+            "license": "CC BY-SA 2.0",
+            "source_id": "File:01 Baoguette Pork Banh Mi.jpg",
+            "split": "unknown",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/01_Baoguette_Pork_Banh_Mi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "description": "Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+            "name_en": "Pork banh mi sandwich",
+            "cuisine": "Vietnamese",
+            "entity_type": "dish",
+            "name_vi": "Bánh mì kẹp thịt heo",
+            "name": "Bánh mì kẹp thịt heo",
+            "author": "jasonlam",
+            "id": "commons:86440425",
+            "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+            "image_path": "data/pilot_commons/images/commons_86440425.jpg",
+            "source_dataset": "Wikimedia Commons"
+          },
+          "document": "Bánh mì kẹp thịt heo | Bánh mì kẹp thịt heo | Pork banh mi sandwich | Vietnamese | banh_mi_kep | Pork banh mi sandwich | Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+          "distance": 1.4744865894317627,
+          "modality": "text",
+          "fusion_score": 0.9658136883399051,
+          "modality_scores": {
+            "text": 0.4147218308159461,
+            "image": 0.551091857523959
+          },
+          "ranking_components": {
+            "semantic": 0.48290684416995255,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.24145342208497628,
+          "match_type": "exact",
+          "preference_mismatches": []
+        },
+        {
+          "id": "commons:3516663",
+          "record": {
+            "image_path": "data/pilot_commons/images/commons_3516663.jpg",
+            "description": "Vietnamese beef noodle soup. Source title and description identify beef pho.",
+            "author": "Kham Tran  -  www.khamtran.com",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pho-Beef-Noodles-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "entity_type": "dish",
+            "license": "CC BY 3.0",
+            "cuisine": "Vietnamese",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+            "source_id": "File:Pho-Beef-Noodles-2008.jpg",
+            "source_dataset": "Wikimedia Commons",
+            "name_en": "Beef pho",
+            "name": "Phở bò",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "split": "unknown",
+            "language": "vi",
+            "name_vi": "Phở bò"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | Vietnamese beef noodle soup. Source title and description identify beef pho.",
+          "distance": 1.3382059335708618,
+          "modality": "text",
+          "fusion_score": 0.9402837893439928,
+          "modality_scores": {
+            "text": 0.9402837893439928,
+            "image": 0.0
+          },
+          "ranking_components": {
+            "semantic": 0.4701418946719964,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.2350709473359982,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      ]
+    }
+  ],
+  "image_self_retrieval": [
+    {
+      "id": "commons:3516663",
+      "retrieved": "commons:3516663",
+      "distance": 4.666553059771983e-13,
+      "passed": true
+    },
+    {
+      "id": "commons:130623310",
+      "retrieved": "commons:130623310",
+      "distance": 7.765842548017321e-13,
+      "passed": true
+    },
+    {
+      "id": "commons:86440425",
+      "retrieved": "commons:86440425",
+      "distance": 6.259126788914215e-13,
+      "passed": true
+    },
+    {
+      "id": "commons:146364392",
+      "retrieved": "commons:146364392",
+      "distance": 9.48637869646607e-13,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Smoke checks are not the approved 40-case evaluation and contain no relevance grades.",
+    "Image self-retrieval uses indexed images; it is not held-out accuracy.",
+    "Existing restaurant/recipe demo records are indexed separately; their rights/provenance were not established by this pilot.",
+    "No paid preference extraction, multi-agent generation or UI conversation was invoked."
+  ]
+}

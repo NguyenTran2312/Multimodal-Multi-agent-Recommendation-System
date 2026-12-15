@@ -1,0 +1,41 @@
+{
+  "frozen_at_utc": "2026-12-14T01:33:59.807911+00:00",
+  "identity_labels_supplied": false,
+  "inputs": [
+    {
+      "id": "DEV-03",
+      "query": "",
+      "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+      "image_sha256": "977edbefd5cd6d5341ff20d05ff83dcf5a8ea28d4c494631f39d16974fa9eb5b",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-04",
+      "query": "",
+      "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+      "image_sha256": "10596e92b87c4ccf97fb37471a9b1505c30b4306b1a04f6a2854b2d043dc7b41",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-05",
+      "query": "Gợi ý món có hình thức gần với ảnh này; ưu tiên món nước.",
+      "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+      "image_sha256": "8ffedb8d35b0bcd8a29df7356723392eac33a5638854a1d10720f372af9c46d0",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-06",
+      "query": "Tôi muốn một món khác món trong ảnh, nhưng vẫn là món dạng sợi.",
+      "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+      "image_sha256": "f7f9746e869b37f9dd88c1391d99f678c37bd43be7b6bfe54f3d0b5dbfb934e5",
+      "confirmed_image_concept": null
+    },
+    {
+      "id": "DEV-07",
+      "query": "Gợi ý món có cách trình bày gần ảnh này, nhưng bắt buộc ăn nguội; ưu tiên dạng cuốn.",
+      "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+      "image_sha256": "a287f3d5cce6362062a1d92a61ce10b0c27143c57fe25ca734bf4e3413af0175",
+      "confirmed_image_concept": null
+    }
+  ]
+}

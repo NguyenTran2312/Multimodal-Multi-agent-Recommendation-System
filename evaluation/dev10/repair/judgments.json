@@ -1,0 +1,92 @@
+{
+  "annotator": "assistant dev judgments; not independent human ground truth",
+  "frozen_before_ranking": true,
+  "candidate_unit": "One designated representative per concept; recipe profiles for pho_bo/bun_bo_hue/goi_cuon_tom_thit. Returned variants are graded from their OWN metadata.",
+  "recipe_profiles": [
+    "recipe_profile_01",
+    "recipe_profile_03",
+    "recipe_profile_10"
+  ],
+  "labels": {
+    "DEV-01": {
+      "pho_bo": 1,
+      "banh_mi_kep": 0,
+      "pho_ga": "U",
+      "bun_bo_hue": 1,
+      "bun_rieu_cua": "U",
+      "hu_tieu_nam_vang_nuoc": "U",
+      "mi_quang": "U",
+      "cao_lau": "U",
+      "bun_cha": 0,
+      "bun_thit_nuong": 0,
+      "goi_cuon_tom_thit": 0,
+      "banh_cuon_nhan_thit": 0,
+      "banh_xeo": 0,
+      "com_tam_suon": 0
+    },
+    "DEV-02": {
+      "pho_bo": 0,
+      "banh_mi_kep": 0,
+      "pho_ga": 0,
+      "bun_bo_hue": 0,
+      "bun_rieu_cua": 0,
+      "hu_tieu_nam_vang_nuoc": 0,
+      "mi_quang": 0,
+      "cao_lau": 0,
+      "bun_cha": 0,
+      "bun_thit_nuong": 0,
+      "goi_cuon_tom_thit": 2,
+      "banh_cuon_nhan_thit": 1,
+      "banh_xeo": 0,
+      "com_tam_suon": 0
+    },
+    "DEV-08": {
+      "pho_bo": 0,
+      "banh_mi_kep": 0,
+      "pho_ga": 0,
+      "bun_bo_hue": 0,
+      "bun_rieu_cua": 0,
+      "hu_tieu_nam_vang_nuoc": 0,
+      "mi_quang": 0,
+      "cao_lau": 0,
+      "bun_cha": 0,
+      "bun_thit_nuong": 0,
+      "goi_cuon_tom_thit": 2,
+      "banh_cuon_nhan_thit": "U",
+      "banh_xeo": 0,
+      "com_tam_suon": 0
+    },
+    "DEV-09": {
+      "pho_bo": "U",
+      "banh_mi_kep": 0,
+      "pho_ga": "U",
+      "bun_bo_hue": "U",
+      "bun_rieu_cua": "U",
+      "hu_tieu_nam_vang_nuoc": "U",
+      "mi_quang": "U",
+      "cao_lau": "U",
+      "bun_cha": 0,
+      "bun_thit_nuong": 0,
+      "goi_cuon_tom_thit": 0,
+      "banh_cuon_nhan_thit": 0,
+      "banh_xeo": 0,
+      "com_tam_suon": 0
+    },
+    "DEV-10": {
+      "pho_bo": 0,
+      "banh_mi_kep": 0,
+      "pho_ga": 0,
+      "bun_bo_hue": 0,
+      "bun_rieu_cua": 0,
+      "hu_tieu_nam_vang_nuoc": 0,
+      "mi_quang": 0,
+      "cao_lau": 0,
+      "bun_cha": 0,
+      "bun_thit_nuong": 0,
+      "goi_cuon_tom_thit": 0,
+      "banh_cuon_nhan_thit": 0,
+      "banh_xeo": 0,
+      "com_tam_suon": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "elapsed_parent_seconds": 36.142507200012915,
+  "temporary_index_removed": true,
+  "original_inputs_verified": 292,
+  "completed_utc": "2026-12-14T17:13:21.745947+00:00",
+  "artifacts_sha256": {
+    "ATTEMPT.json": "aca07b2f6682f38eece81115541a702d2242642ea3f4a7abbc0cf7dd3b5fabd4",
+    "execution.log": "07c9f3ef224c161d619d4964bb575b25dd4a7b474b73e29068ae398497fe49f2",
+    "observations.jsonl": "a6f49bbf1bb970989e7ad2b2ae6e29fe02ed75c8fb15f270f3caa724b9f9a104",
+    "representations.json": "9406224008d9d397baa1e6c880dd1e0329579e12adec11a7e82251d3c99a4af1",
+    "results.json": "eef13e98ee34f5f41047ed8cbd17d313e24f9543ac6686dab6dcaa9e0c6a0b56",
+    "setup.json": "3c923b75ea310e5410f8a526111f804641d7cf9135b88c12ac8c4ffc712c7e05"
+  }
+}

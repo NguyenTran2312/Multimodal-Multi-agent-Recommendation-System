@@ -1,0 +1,117 @@
+{
+  "reviewer": "assistant visual inspection; all four initial images and twelve additions viewed",
+  "assets": [
+    {
+      "id": "commons:3516663",
+      "concept_id": "pho_bo",
+      "visible_content": "Bowl of noodle soup with sliced meat and herbs; source specifies beef.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+    },
+    {
+      "id": "commons:130623310",
+      "concept_id": "pho_bo",
+      "visible_content": "Bowl of noodle soup with sliced meat and herbs; separate bowl and drink also visible. Source specifies beef pho.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+    },
+    {
+      "id": "commons:86440425",
+      "concept_id": "banh_mi_kep",
+      "visible_content": "Filled baguette with visible sliced filling and herbs; source title specifies pork banh mi.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+    },
+    {
+      "id": "commons:146364392",
+      "concept_id": "banh_mi_kep",
+      "visible_content": "Two filled baguette portions and a drink; broader scene, filling recipe not established.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+    },
+    {
+      "id": "commons:76066247",
+      "concept_id": "pho_ga",
+      "visible_content": "Bowl of noodle soup with chicken pieces and skin; matches source chicken pho identity.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+    },
+    {
+      "id": "commons:95980795",
+      "concept_id": "bun_bo_hue",
+      "visible_content": "Broth noodle bowl with meatballs and meat pieces; source identifies Bun bo Hue with beef balls and tendons.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+    },
+    {
+      "id": "commons:10730598",
+      "concept_id": "bun_rieu_cua",
+      "visible_content": "Broth noodle bowl with crab mixture and other accompaniments; source explicitly identifies crab bun rieu.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+    },
+    {
+      "id": "commons:89820376",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "visible_content": "Broth visible around noodles/herbs, bone-in meat and sliced meat. Confirms soup form rather than dry hu tieu; source names Nam Vang gio. Some noodles are obscured and photo is soft.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+    },
+    {
+      "id": "commons:119843025",
+      "concept_id": "mi_quang",
+      "visible_content": "Broad noodles with pork/shrimp and toppings in a shallow amount of sauce; agrees with source Mi Quang tom thit identity.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+    },
+    {
+      "id": "commons:10823964",
+      "concept_id": "cao_lau",
+      "visible_content": "Thick noodles under sliced pork, greens and crisp toppings; agrees with source Cao lau identity.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+    },
+    {
+      "id": "commons:10730767",
+      "concept_id": "bun_cha",
+      "visible_content": "Grilled meat in dipping broth. Component-focused Bun cha view; vermicelli is outside the crop. Source explicitly identifies grilled meat from Bun cha.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+    },
+    {
+      "id": "commons:17065497",
+      "concept_id": "bun_thit_nuong",
+      "visible_content": "Rice vermicelli and grilled meat with vegetable toppings; agrees with source Bun thit nuong identity.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+    },
+    {
+      "id": "commons:26890179",
+      "concept_id": "goi_cuon_tom_thit",
+      "visible_content": "Fresh translucent rolls with visible shrimp and herbs; source explicitly confirms both shrimp and pork, although the pork is not independently identified visually.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+    },
+    {
+      "id": "commons:35190579",
+      "concept_id": "banh_cuon_nhan_thit",
+      "visible_content": "Thin steamed rice sheets enclosing filling; source explicitly identifies minced-pork rice rolls.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+    },
+    {
+      "id": "commons:149678602",
+      "concept_id": "banh_xeo",
+      "visible_content": "Folded yellow pancake with garnishes; source title identifies pork sausage and shrimp. Standard Wikimedia 960px thumbnail.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+    },
+    {
+      "id": "commons:4277475",
+      "concept_id": "com_tam_suon",
+      "visible_content": "Rice plate with pork chop, egg and other accompaniments; source identifies broken rice with pork chop. Standard Wikimedia 960px thumbnail.",
+      "accepted_for": "small integration pilot; not recipe completeness or held-out image evaluation",
+      "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+    }
+  ]
+}

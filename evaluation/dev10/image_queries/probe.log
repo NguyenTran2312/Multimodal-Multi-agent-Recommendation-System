@@ -1,0 +1,9 @@
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5796.27it/s]
+DEV-03: image component top3 = Bánh xèo, Bánh cuốn nhân thịt, Cơm tấm sườn
+DEV-04: image component top3 = Phở gà, Bún bò Huế, Hủ tiếu Nam Vang nước
+DEV-05: image component top3 = Phở bò, Bún bò Huế, Hủ tiếu Nam Vang nước
+DEV-06: image component top3 = Hủ tiếu Nam Vang nước, Phở gà, Cao lầu
+DEV-07: image component top3 = Gỏi cuốn tôm thịt, Bánh cuốn nhân thịt, Cơm tấm sườn
+{"counts": {"restaurants_text": 8, "restaurants_image": 8, "recipes_text": 8, "recipes_image": 8, "dish_text": 19, "dish_image": 16, "review_text": 0}, "query_count": 5, "index_unchanged": true, "flagged_duplicates": 0, "runtime_supported_cases": 0, "paid_api_calls": 0}

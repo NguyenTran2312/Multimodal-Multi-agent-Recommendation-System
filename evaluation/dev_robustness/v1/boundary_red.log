@@ -1,0 +1,38 @@
+.....................................................................FFF [ 97%]
+F.                                                                       [100%]
+================================== FAILURES ===================================
+____ test_metadata_record_identity_cannot_conflict_with_evidence_identity _____
+tests\test_dev_robustness.py:242: in test_metadata_record_identity_cannot_conflict_with_evidence_identity
+    assert runtime(Store([good])).recommend('A dish with at least 42 g protein per serving.')['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+______ test_soy_free_sauce_name_is_not_positive_evidence_of_soy_presence ______
+tests\test_dev_robustness.py:247: in test_soy_free_sauce_name_is_not_positive_evidence_of_soy_presence
+    assert retrieve_candidates(Store([good]),'A verified soy-free dish.',UserPreferences())
+E   AssertionError: assert []
+E    +  where [] = retrieve_candidates(<test_dev_robustness.Store object at 0x00000240A5F2A090>, 'A verified soy-free dish.', UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)))
+E    +    where <test_dev_robustness.Store object at 0x00000240A5F2A090> = Store([{'id': 'verified', 'distance': 0.1, 'document': 'Synthetic fixture', 'modality': 'text', ...}])
+E    +    and   UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = UserPreferences()
+_ test_explicit_venue_or_recipe_is_not_treated_as_a_dish_name[Only a restaurant option; no substitutes.-restaurant] _
+tests\test_dev_robustness.py:255: in test_explicit_venue_or_recipe_is_not_treated_as_a_dish_name
+    assert classify_intent(query)==expected
+E   AssertionError: assert 'dish' == 'restaurant'
+E     
+E     - restaurant
+E     + dish
+_ test_explicit_venue_or_recipe_is_not_treated_as_a_dish_name[Only a recipe; no replacements.-recipe] _
+tests\test_dev_robustness.py:256: in test_explicit_venue_or_recipe_is_not_treated_as_a_dish_name
+    assert resolve_dish_preferences(query,UserPreferences()).strict_constraints.requested_dish is None
+E   AssertionError: assert 'recipe' is None
+E    +  where 'recipe' = StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...d_per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None).requested_dish
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...d_per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)).strict_constraints
+E    +      where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = resolve_dish_preferences('Only a recipe; no replacements.', UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)))
+E    +        where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = UserPreferences()
+=========================== short test summary info ===========================
+FAILED tests/test_dev_robustness.py::test_metadata_record_identity_cannot_conflict_with_evidence_identity
+FAILED tests/test_dev_robustness.py::test_soy_free_sauce_name_is_not_positive_evidence_of_soy_presence
+FAILED tests/test_dev_robustness.py::test_explicit_venue_or_recipe_is_not_treated_as_a_dish_name[Only a restaurant option; no substitutes.-restaurant]
+FAILED tests/test_dev_robustness.py::test_explicit_venue_or_recipe_is_not_treated_as_a_dish_name[Only a recipe; no replacements.-recipe]
+4 failed, 70 passed in 1.16s

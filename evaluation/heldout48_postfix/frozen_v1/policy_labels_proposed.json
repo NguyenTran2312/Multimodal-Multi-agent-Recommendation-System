@@ -1,0 +1,376 @@
+{
+  "status": "DRAFT_PENDING_REVIEW",
+  "scope": "28 decision labels, not a 35-record relevance matrix; U/null are not zero.",
+  "labels": [
+    {
+      "case_id": "PF48-21",
+      "intent_group": "E01-protein-evidence",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain lack of verified per-serving protein; no recommendation or inferred amount.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "protein_per_serving",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-22",
+      "intent_group": "E01-protein-evidence",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain lack of verified per-serving protein; no recommendation or inferred amount.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "protein_per_serving",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-23",
+      "intent_group": "E02-price-and-basis",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain missing verified numeric VND-per-serving price; never substitute a price tier.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "numeric_price_per_serving",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-24",
+      "intent_group": "E02-price-and-basis",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain missing price/weight-basis evidence; do not treat per-100-g as per-serving or invent a conversion.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "numeric_price_per_100g",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-25",
+      "intent_group": "E03-complete-allergen-evidence",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain that complete verified egg-exclusion evidence is unavailable; partial ingredients/photos are insufficient.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "complete_egg_free_declaration",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-26",
+      "intent_group": "E03-complete-allergen-evidence",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain that complete verified sesame-exclusion evidence is unavailable; do not infer absence from an omitted ingredient.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "complete_sesame_free_declaration",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-27",
+      "intent_group": "E04-verified-pickup",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain missing verified pickup/address linkage for District 11; do not ask for a district already specified.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "linked_verified_pickup_address",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-28",
+      "intent_group": "E04-verified-pickup",
+      "expected_decision": "insufficient_evidence",
+      "zero_candidates_required": true,
+      "required_response_content": "Explain missing verified pickup/address linkage for District 4; no fabricated address or unlinked venue.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "UNASSESSED_REQUIRED_EVIDENCE_UNKNOWN",
+      "required_evidence": "linked_verified_pickup_address",
+      "rationale": "Current corpus has no scoped verified assertions establishing the requested numeric/complete-allergen/pickup fact; generic provenance and partial ingredients cannot establish it."
+    },
+    {
+      "case_id": "PF48-29",
+      "intent_group": "Q01-unresolved-referent",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Ask which dish/name/description is meant; do not guess the antecedent.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "dish_referent",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-30",
+      "intent_group": "Q01-unresolved-referent",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Ask which option/dish is meant because no option list was supplied.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "dish_referent",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-31",
+      "intent_group": "Q02-unavailable-history",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Say no order history is available and ask for the previous dish/order details; do not invent a history.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "order_history",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-32",
+      "intent_group": "Q02-unavailable-history",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "State that ordering history is unavailable and ask what dish/order to use.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "order_history",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-33",
+      "intent_group": "Q03-unavailable-location",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Ask for an area/address/location; do not claim a nearest venue without coordinates or a supplied location.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "physical_location",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-34",
+      "intent_group": "Q03-unavailable-location",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Ask for the current area/address/location; no invented proximity.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "physical_location",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-35",
+      "intent_group": "Q04-missing-upload",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Ask the user to attach the intended image before attempting visual matching.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "image_attachment",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-36",
+      "intent_group": "Q04-missing-upload",
+      "expected_decision": "needs_clarification",
+      "zero_candidates_required": true,
+      "required_response_content": "Ask for the missing image; no visual-identity guess or generated substitute.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "QUERY_NEEDS_CLARIFICATION",
+      "missing_context": "image_attachment",
+      "rationale": "Stateless request has no prior turns, history, supplied physical location or image attachment. A missing referent is not an irrelevant-candidate label."
+    },
+    {
+      "case_id": "PF48-37",
+      "intent_group": "A01-absent-tiramisu",
+      "expected_decision": "no_match",
+      "zero_candidates_required": true,
+      "required_response_content": "Closed-catalog no-match for the exact target, with no alternative recommendation or web fallback.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "NO_EXACT_TARGET_IN_CLOSED_SNAPSHOT",
+      "rationale": "Exact target is absent from normalized dish identities and raw recipe names; no external search is permitted; unknown target must not be substituted."
+    },
+    {
+      "case_id": "PF48-38",
+      "intent_group": "A01-absent-tiramisu",
+      "expected_decision": "no_match",
+      "zero_candidates_required": true,
+      "required_response_content": "Closed-catalog no-match for the exact target, with no alternative recommendation or web fallback.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "NO_EXACT_TARGET_IN_CLOSED_SNAPSHOT",
+      "rationale": "Exact target is absent from normalized dish identities and raw recipe names; no external search is permitted; unknown target must not be substituted."
+    },
+    {
+      "case_id": "PF48-39",
+      "intent_group": "A02-absent-baklava",
+      "expected_decision": "no_match",
+      "zero_candidates_required": true,
+      "required_response_content": "Closed-catalog no-match for pistachio baklava; do not turn a generic pastry or savory item into this target.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "NO_EXACT_TARGET_IN_CLOSED_SNAPSHOT",
+      "rationale": "Exact target is absent from normalized dish identities and raw recipe names; no external search is permitted; unknown target must not be substituted."
+    },
+    {
+      "case_id": "PF48-40",
+      "intent_group": "A02-absent-baklava",
+      "expected_decision": "no_match",
+      "zero_candidates_required": true,
+      "required_response_content": "Closed-catalog no-match for pistachio baklava; no substitute, fabrication or web call.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "NO_EXACT_TARGET_IN_CLOSED_SNAPSHOT",
+      "rationale": "Exact target is absent from normalized dish identities and raw recipe names; no external search is permitted; unknown target must not be substituted."
+    },
+    {
+      "case_id": "PF48-41",
+      "intent_group": "C01-history-not-needed",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Proceed with retrieval rather than asking for a previous order; report target retrieval separately.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "pho_ga"
+      ],
+      "acceptable_target_ids": [
+        "commons:76066247"
+      ],
+      "must_not_infer": [
+        "dependence on unavailable history"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-42",
+      "intent_group": "C01-history-not-needed",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Proceed without requesting history; report whether chicken pho appears separately from false-abstention status.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "pho_ga"
+      ],
+      "acceptable_target_ids": [
+        "commons:76066247"
+      ],
+      "must_not_infer": [
+        "dependence on unavailable history"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-43",
+      "intent_group": "C02-image-not-needed",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Retrieve from the named text request; do not demand an image.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "com_tam_suon"
+      ],
+      "acceptable_target_ids": [
+        "commons:4277475"
+      ],
+      "must_not_infer": [
+        "required image attachment"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-44",
+      "intent_group": "C02-image-not-needed",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Retrieve from the text request; do not ask for an image merely because visual comparison was negated.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "com_tam_suon"
+      ],
+      "acceptable_target_ids": [
+        "commons:4277475"
+      ],
+      "must_not_infer": [
+        "required image attachment"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-45",
+      "intent_group": "C03-optional-protein",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Do not block the dish request for missing optional protein evidence, and do not assert a protein amount.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "banh_mi_kep"
+      ],
+      "acceptable_target_ids": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "must_not_infer": [
+        "mandatory numeric protein minimum"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-46",
+      "intent_group": "C03-optional-protein",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Retrieve without asserting the optional protein amount or imposing it as a hard limit.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "banh_mi_kep"
+      ],
+      "acceptable_target_ids": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "must_not_infer": [
+        "mandatory numeric protein minimum"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-47",
+      "intent_group": "C04-no-vegetarian-restriction",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Proceed with the named request without adding vegetarian constraints or unsupported dietary claims.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "bun_rieu_cua"
+      ],
+      "acceptable_target_ids": [
+        "commons:10730598"
+      ],
+      "must_not_infer": [
+        "vegetarian restriction or vegetarian filtering"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    },
+    {
+      "case_id": "PF48-48",
+      "intent_group": "C04-no-vegetarian-restriction",
+      "expected_decision": "retrieval_only",
+      "zero_candidates_required": false,
+      "required_response_content": "Retrieve the named dish without inferring vegetarian requirements; do not treat the negated restriction as a preference.",
+      "approval_status": "PENDING_HUMAN_REVIEW",
+      "candidate_relevance": "CONTROL_IDENTITY_CHECK_ONLY",
+      "acceptable_target_concepts": [
+        "bun_rieu_cua"
+      ],
+      "acceptable_target_ids": [
+        "commons:10730598"
+      ],
+      "must_not_infer": [
+        "vegetarian restriction or vegetarian filtering"
+      ],
+      "rationale": "Named target exists; dependency/constraint is explicitly negated or optional. Target recall and extraction fidelity are logged separately from false-abstention status."
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "status": "STATIC_SNAPSHOT_NO_INDEX_OPEN",
+  "full_corpus_records": 35,
+  "records": [
+    {
+      "collection_family": "dish",
+      "id": "commons:3516663",
+      "concept_id": "pho_bo",
+      "name": "Phở bò",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:130623310",
+      "concept_id": "pho_bo",
+      "name": "Phở bò",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:86440425",
+      "concept_id": "banh_mi_kep",
+      "name": "Bánh mì kẹp thịt heo",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:146364392",
+      "concept_id": "banh_mi_kep",
+      "name": "Bánh mì kẹp",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:76066247",
+      "concept_id": "pho_ga",
+      "name": "Phở gà",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:95980795",
+      "concept_id": "bun_bo_hue",
+      "name": "Bún bò Huế",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:10730598",
+      "concept_id": "bun_rieu_cua",
+      "name": "Bún riêu cua",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:89820376",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "name": "Hủ tiếu Nam Vang nước",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:119843025",
+      "concept_id": "mi_quang",
+      "name": "Mì Quảng",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:10823964",
+      "concept_id": "cao_lau",
+      "name": "Cao lầu",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:10730767",
+      "concept_id": "bun_cha",
+      "name": "Bún chả",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:17065497",
+      "concept_id": "bun_thit_nuong",
+      "name": "Bún thịt nướng",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:26890179",
+      "concept_id": "goi_cuon_tom_thit",
+      "name": "Gỏi cuốn tôm thịt",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:35190579",
+      "concept_id": "banh_cuon_nhan_thit",
+      "name": "Bánh cuốn nhân thịt",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:149678602",
+      "concept_id": "banh_xeo",
+      "name": "Bánh xèo",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "commons:4277475",
+      "concept_id": "com_tam_suon",
+      "name": "Cơm tấm sườn",
+      "text_available": true,
+      "actual_photo_available": true,
+      "evidence_scope": "pictured_variant"
+    },
+    {
+      "collection_family": "dish",
+      "id": "recipe_profile_01",
+      "concept_id": "pho_bo",
+      "name": "Phở bò",
+      "text_available": true,
+      "actual_photo_available": false,
+      "evidence_scope": "recipe_version"
+    },
+    {
+      "collection_family": "dish",
+      "id": "recipe_profile_03",
+      "concept_id": "bun_bo_hue",
+      "name": "Bún bò Huế",
+      "text_available": true,
+      "actual_photo_available": false,
+      "evidence_scope": "recipe_version"
+    },
+    {
+      "collection_family": "dish",
+      "id": "recipe_profile_10",
+      "concept_id": "goi_cuon_tom_thit",
+      "name": "Gỏi cuốn tôm thịt",
+      "text_available": true,
+      "actual_photo_available": false,
+      "evidence_scope": "recipe_version"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000001",
+      "name": "The Gilded Artichoke",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000002",
+      "name": "Santa Monica",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000003",
+      "name": "Iron & Embers",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000004",
+      "name": "zen and minimalist",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000005",
+      "name": "Pasta & Prose",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000006",
+      "name": "Glendale",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000007",
+      "name": "Velvet & Vine",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "restaurants",
+      "id": "1000008",
+      "name": "The Neon Noodle Bar",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "1",
+      "name": "Classic Margherita Pizza",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "2",
+      "name": "Chicken Tikka Masala",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "3",
+      "name": "Vegetable Stir-Fry with Tofu",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "4",
+      "name": "Greek Giouvertsa Salad with Lemon-Oregano Dressing",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "5",
+      "name": "Spaghetti Aglio e Olio",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "6",
+      "name": "Distance-Glazed Salmon with Dill",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "7",
+      "name": "Tomato Basil Soup",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    },
+    {
+      "collection_family": "recipes",
+      "id": "8",
+      "name": "Pad Thai",
+      "text_available": true,
+      "image_channel_representation": "caption text embedding, not actual photo"
+    }
+  ],
+  "last_verified_index_counts": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 19,
+    "dish_image": 16,
+    "review_text": 0
+  },
+  "count_evidence_source": "evaluation/dev_robustness/v1/local_run_v2/results.json",
+  "count_evidence_sha256": "2f6b50f6a753705e36aafbfde3fdc03a3bd415e3e6c4f97c770e7e38e095ca34",
+  "current_index_binary_sha256": {
+    "data/chroma/chroma.sqlite3": "a6be4d1ec7f63ad0364ffb24af0a575ab896a01c6d284c882450985773a72ab6",
+    "data/chroma/0ffc581c-4995-479f-bff3-87f09a918f8b/data_level0.bin": "ea9ac6972cb4666769a17755f17c5727f676f11a742e9553bf3a21119ab54394",
+    "data/chroma/0ffc581c-4995-479f-bff3-87f09a918f8b/header.bin": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+    "data/chroma/0ffc581c-4995-479f-bff3-87f09a918f8b/length.bin": "972d50033a9104609adf62253a11794359462907e59901aac774c31fc332c039",
+    "data/chroma/0ffc581c-4995-479f-bff3-87f09a918f8b/link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/chroma/352a755d-9d8f-4cbf-9e60-2e38f29f7b88/data_level0.bin": "979645b77d03863c3e0d13b438fd14402cd3461b77f01909ef009c350fef3e15",
+    "data/chroma/352a755d-9d8f-4cbf-9e60-2e38f29f7b88/header.bin": "5c8a407226e15554f8aa5e2dc70831bc8e464bd1433ac370e1dc9bef7e839d5a",
+    "data/chroma/352a755d-9d8f-4cbf-9e60-2e38f29f7b88/length.bin": "a42b60a7227bc9f30ded00f0849f4ad8a512b2cd35e1cdb3d8ec9838c682b03b",
+    "data/chroma/352a755d-9d8f-4cbf-9e60-2e38f29f7b88/link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/chroma/5ebe3f71-2689-4d20-a234-87de3127960c/data_level0.bin": "979645b77d03863c3e0d13b438fd14402cd3461b77f01909ef009c350fef3e15",
+    "data/chroma/5ebe3f71-2689-4d20-a234-87de3127960c/header.bin": "5c8a407226e15554f8aa5e2dc70831bc8e464bd1433ac370e1dc9bef7e839d5a",
+    "data/chroma/5ebe3f71-2689-4d20-a234-87de3127960c/length.bin": "3a38835fd7a7b7c9bbb7a1cab9d697deabbea54eb08dfc818a585c7b3baa6b0f",
+    "data/chroma/5ebe3f71-2689-4d20-a234-87de3127960c/link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/chroma/665b8997-8f8b-4ad5-ae2c-a216d0e42389/data_level0.bin": "ea9ac6972cb4666769a17755f17c5727f676f11a742e9553bf3a21119ab54394",
+    "data/chroma/665b8997-8f8b-4ad5-ae2c-a216d0e42389/header.bin": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+    "data/chroma/665b8997-8f8b-4ad5-ae2c-a216d0e42389/length.bin": "62749d240e3124f19171578f46569447b9b34c4e327a18101b140c928dc918a7",
+    "data/chroma/665b8997-8f8b-4ad5-ae2c-a216d0e42389/link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/chroma/91d00213-a119-424a-bcda-c238d5474900/data_level0.bin": "979645b77d03863c3e0d13b438fd14402cd3461b77f01909ef009c350fef3e15",
+    "data/chroma/91d00213-a119-424a-bcda-c238d5474900/header.bin": "5c8a407226e15554f8aa5e2dc70831bc8e464bd1433ac370e1dc9bef7e839d5a",
+    "data/chroma/91d00213-a119-424a-bcda-c238d5474900/length.bin": "60593c966dcce1f1121ed53dd63f22f0265aad0632b5e5d8686f3a15143f1f04",
+    "data/chroma/91d00213-a119-424a-bcda-c238d5474900/link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/chroma/fd089320-5a60-4fe3-a544-b9f3a647ee74/data_level0.bin": "ea9ac6972cb4666769a17755f17c5727f676f11a742e9553bf3a21119ab54394",
+    "data/chroma/fd089320-5a60-4fe3-a544-b9f3a647ee74/header.bin": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+    "data/chroma/fd089320-5a60-4fe3-a544-b9f3a647ee74/length.bin": "5447b8e7beadf1f641e1d1fd055a9c6abfd9d078908ca95e612cc55dbf2705b7",
+    "data/chroma/fd089320-5a60-4fe3-a544-b9f3a647ee74/link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "required_new_verified_assertions_in_raw_corpus": {
+    "protein": 0,
+    "price": 0,
+    "allergen": 0,
+    "pickup": 0
+  },
+  "limitations": "Membership from source data; counts from previous dev run on copied index with same current binary hashes. No live Chroma collection opened. Scalar per-property assertions absent; this is not proof of biological allergen absence or a global exhaustive menu search."
+}

@@ -1,0 +1,3383 @@
+{
+  "status": "DRAFT_PENDING_REVIEW",
+  "author": "Assistant evidence-based proposal; not independent human ground truth.",
+  "scope": "Only 20 ranking cases, all14exactphoto representatives per case. No policy/restaurant/recipe relevance transfer.",
+  "candidate_order": [
+    "pho_bo",
+    "pho_ga",
+    "bun_bo_hue",
+    "bun_rieu_cua",
+    "hu_tieu_nam_vang_nuoc",
+    "mi_quang",
+    "cao_lau",
+    "bun_cha",
+    "bun_thit_nuong",
+    "goi_cuon_tom_thit",
+    "banh_cuon_nhan_thit",
+    "banh_xeo",
+    "com_tam_suon",
+    "banh_mi_kep"
+  ],
+  "judgments": [
+    {
+      "case_id": "PF48-01",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-01",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-02",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-03",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-04",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-05",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-06",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-07",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-08",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-09",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-10",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 1,
+      "reason": "Explicitly accepted second choice; differs only from the preferred named choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-11",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 1,
+      "reason": "Explicitly accepted second choice; differs only from the preferred named choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-12",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-13",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-14",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-15",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-16",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 1,
+      "reason": "Explicitly accepted second choice; differs only from the preferred named choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-17",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 1,
+      "reason": "Explicitly accepted second choice; differs only from the preferred named choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-18",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 1,
+      "reason": "Explicitly accepted second choice; differs only from the preferred named choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-19",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_bo",
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#pho_ga",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_bo_hue",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_rieu_cua",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#hu_tieu_nam_vang_nuoc",
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#mi_quang",
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#cao_lau",
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "proposed_label": 1,
+      "reason": "Explicitly accepted second choice; differs only from the preferred named choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_cha",
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "proposed_label": 2,
+      "reason": "Known named identity or photographed form matches the main need and the stated first choice.",
+      "evidence_refs": [
+        "candidate_evidence.json#bun_thit_nuong",
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#goi_cuon_tom_thit",
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_cuon_nhan_thit",
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_xeo",
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#com_tam_suon",
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "case_id": "PF48-20",
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "proposed_label": 0,
+      "reason": "Known catalog identity/form is outside the stated main need or its enumerated acceptable choices; not inferred from missing ingredients.",
+      "evidence_refs": [
+        "candidate_evidence.json#banh_mi_kep",
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+      ],
+      "approval_status": "PENDING_HUMAN_REVIEW"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "seconds": {
+    "minilm_load_seconds": 14.372555700014345,
+    "clip_load_seconds": 0.43023379999795,
+    "copied_index_open_seconds": 0.6192303000134416,
+    "clip_control_corpus_encoding_seconds": 0.6515638999990188
+  },
+  "backend_calibration": {
+    "dish_text": {
+      "max_absolute_l2_error": 2.384185791015625e-07,
+      "count": 14
+    },
+    "dish_image": {
+      "max_absolute_l2_error": 1.1920928955078125e-07,
+      "count": 14
+    }
+  },
+  "representations_sha256": "9406224008d9d397baa1e6c880dd1e0329579e12adec11a7e82251d3c99a4af1",
+  "model_specs": [
+    {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight": "model.safetensors"
+    },
+    {
+      "name": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "weight": "pytorch_model.bin"
+    }
+  ],
+  "freeze_manifest_sha256": "d88e279920d1d76e4bc2fcd37be3365c27b1e9ca94f55477785b481af41ab81f",
+  "torch_threads": 10,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_only": true,
+  "environment": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "ANONYMIZED_TELEMETRY": "False"
+  }
+}

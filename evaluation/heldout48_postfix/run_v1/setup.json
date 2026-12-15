@@ -1,0 +1,75 @@
+{
+  "seconds": {
+    "minilm_load_seconds": 13.248395199974766,
+    "clip_load_seconds": 0.40347900000051595,
+    "copied_index_open_seconds": 0.6261926000006497,
+    "clip_text_control16_encoding_seconds": 0.5881082000269089
+  },
+  "collection_counts": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 19,
+    "dish_image": 16,
+    "review_text": 0
+  },
+  "backend_calibration": {
+    "restaurants_text": {
+      "count": 8,
+      "max_absolute_l2_error": 1.1920928955078125e-07
+    },
+    "restaurants_image": {
+      "count": 8,
+      "max_absolute_l2_error": 1.1920928955078125e-07
+    },
+    "recipes_text": {
+      "count": 8,
+      "max_absolute_l2_error": 1.1920928955078125e-07
+    },
+    "recipes_image": {
+      "count": 8,
+      "max_absolute_l2_error": 1.1920928955078125e-07
+    },
+    "dish_text": {
+      "count": 19,
+      "max_absolute_l2_error": 2.384185791015625e-07
+    },
+    "dish_text_ranking14_filter": {
+      "count": 14,
+      "max_absolute_l2_error": 2.384185791015625e-07
+    },
+    "dish_image": {
+      "count": 16,
+      "max_absolute_l2_error": 5.960464477539063e-08
+    },
+    "dish_image_ranking14_filter": {
+      "count": 14,
+      "max_absolute_l2_error": 1.1920928955078125e-07
+    }
+  },
+  "freeze_manifest_sha256": "ce9a171602c00208f06082c585b50bf894ce5d3360c25932a783df4579bf8e51",
+  "representations_sha256": "1236bdc730a72a4fcd21817185f1b3e74a13089771470466ae3864d2e3fa76c5",
+  "torch_threads": 10,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_only": true,
+  "model_specs": [
+    {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight": "model.safetensors"
+    },
+    {
+      "name": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "weight": "pytorch_model.bin"
+    }
+  ],
+  "environment": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "ANONYMIZED_TELEMETRY": "False"
+  }
+}

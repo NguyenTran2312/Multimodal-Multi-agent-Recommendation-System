@@ -1,0 +1,1416 @@
+{
+  "checked_at_utc": "2026-12-14T01:12:25.201604+00:00",
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&pageids=2984849%7C56763783%7C12742382%7C143979390%7C35194041&prop=imageinfo%7Crevisions&iiprop=url%7Cextmetadata%7Csize%7Csha1%7Cmetadata&iiurlwidth=1280&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main",
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "2984849": {
+          "pageid": 2984849,
+          "ns": 6,
+          "title": "File:Bánh xèo 1.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 2157722,
+              "width": 2289,
+              "height": 1584,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg/1280px-B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 1280,
+              "thumbheight": 886,
+              "responsiveUrls": {
+                "2": "https://upload.wikimedia.org/wikipedia/commons/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg/1280px-B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 1280,
+                "height": 886,
+                "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_1.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2984849",
+              "sha1": "6cf1fbd5d8ed4b7266a951e1c1ddaaa231cfffe9",
+              "metadata": [
+                {
+                  "name": "Make",
+                  "value": "Panasonic"
+                },
+                {
+                  "name": "Model",
+                  "value": "DMC-FX01"
+                },
+                {
+                  "name": "Orientation",
+                  "value": 1
+                },
+                {
+                  "name": "XResolution",
+                  "value": "720000/10000"
+                },
+                {
+                  "name": "YResolution",
+                  "value": "720000/10000"
+                },
+                {
+                  "name": "ResolutionUnit",
+                  "value": 2
+                },
+                {
+                  "name": "Software",
+                  "value": "Adobe Photoshop CS2 Windows"
+                },
+                {
+                  "name": "DateTime",
+                  "value": "2006:07:27 23:23:13"
+                },
+                {
+                  "name": "YCbCrPositioning",
+                  "value": 2
+                },
+                {
+                  "name": "ExposureTime",
+                  "value": "10/1600"
+                },
+                {
+                  "name": "FNumber",
+                  "value": "56/10"
+                },
+                {
+                  "name": "ExposureProgram",
+                  "value": 2
+                },
+                {
+                  "name": "ISOSpeedRatings",
+                  "value": 80
+                },
+                {
+                  "name": "ExifVersion",
+                  "value": "0220"
+                },
+                {
+                  "name": "DateTimeOriginal",
+                  "value": "2006:07:15 13:32:58"
+                },
+                {
+                  "name": "DateTimeDigitized",
+                  "value": "2006:07:15 13:32:58"
+                },
+                {
+                  "name": "CompressedBitsPerPixel",
+                  "value": "4/1"
+                },
+                {
+                  "name": "ExposureBiasValue",
+                  "value": "0/100"
+                },
+                {
+                  "name": "MaxApertureValue",
+                  "value": "30/10"
+                },
+                {
+                  "name": "MeteringMode",
+                  "value": 5
+                },
+                {
+                  "name": "LightSource",
+                  "value": 0
+                },
+                {
+                  "name": "Flash",
+                  "value": 16
+                },
+                {
+                  "name": "FocalLength",
+                  "value": "46/10"
+                },
+                {
+                  "name": "ColorSpace",
+                  "value": 1
+                },
+                {
+                  "name": "SensingMethod",
+                  "value": 2
+                },
+                {
+                  "name": "CustomRendered",
+                  "value": 0
+                },
+                {
+                  "name": "ExposureMode",
+                  "value": 0
+                },
+                {
+                  "name": "WhiteBalance",
+                  "value": 0
+                },
+                {
+                  "name": "DigitalZoomRatio",
+                  "value": "0/10"
+                },
+                {
+                  "name": "FocalLengthIn35mmFilm",
+                  "value": 31
+                },
+                {
+                  "name": "SceneCaptureType",
+                  "value": 0
+                },
+                {
+                  "name": "Contrast",
+                  "value": 0
+                },
+                {
+                  "name": "Saturation",
+                  "value": 0
+                },
+                {
+                  "name": "Sharpness",
+                  "value": 0
+                },
+                {
+                  "name": "MEDIAWIKI_EXIF_VERSION",
+                  "value": 1
+                }
+              ],
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2007-10-28 11:07:09",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Bánh xèo 1",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Panasonic Lumix DMC-FX01|Bánh xèo|Flickr images reviewed by FlickreviewR|Files from Kent Wang Flickr stream",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "A <i>bánh xèo</i>.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2006-07-15 13:32",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/27454212@N00/200060666/\">Banh xeo</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/27454212@N00\">Kent Wang</a> from Austin, TX",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ],
+          "revisions": [
+            {
+              "revid": 1310097336,
+              "parentid": 1208492603,
+              "timestamp": "2026-12-03T17:28:23Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n{{Information\n|Description= A ''bánh xèo''.\n|Source=[https://www.flickr.com/photos/27454212@N00/200060666/ Banh xeo]\n|Date=2006-07-15 13:32\n|Author=[https://www.flickr.com/people/27454212@N00 Kent Wang] from Austin, TX\n|Permission=\n|other_versions=\n}}\n== {{int:license-header}} ==\n{{cc-by-sa-2.0}}\n{{User:FlickreviewR/reviewed-pass|Kent Wang|https://www.flickr.com/photos/27454212@N00/200060666|14:45, 28 October 2007 (UTC)|cc-by-sa-2.0}}\n\n[[Category:Bánh xèo]]\n[[Category:Files from Kent Wang Flickr stream]]\n[[Category:Taken with Panasonic Lumix DMC-FX01]]"
+                }
+              }
+            }
+          ]
+        },
+        "12742382": {
+          "pageid": 12742382,
+          "ns": 6,
+          "title": "File:Bun-Bo-Hue-from-Huong-Giang-2011.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 2131438,
+              "width": 2724,
+              "height": 1816,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bun-Bo-Hue-from-Huong-Giang-2011.jpg/1280px-Bun-Bo-Hue-from-Huong-Giang-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 1280,
+              "thumbheight": 853,
+              "responsiveUrls": {
+                "2": "https://upload.wikimedia.org/wikipedia/commons/0/00/Bun-Bo-Hue-from-Huong-Giang-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bun-Bo-Hue-from-Huong-Giang-2011.jpg/1280px-Bun-Bo-Hue-from-Huong-Giang-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 1280,
+                "height": 853,
+                "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/00/Bun-Bo-Hue-from-Huong-Giang-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Bun-Bo-Hue-from-Huong-Giang-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bun-Bo-Hue-from-Huong-Giang-2011.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12742382",
+              "sha1": "f6b9415fc2a56338ea53f99588d80228683b350d",
+              "metadata": [
+                {
+                  "name": "Make",
+                  "value": "Canon"
+                },
+                {
+                  "name": "Model",
+                  "value": "Canon EOS 5D Mark II"
+                },
+                {
+                  "name": "Orientation",
+                  "value": 1
+                },
+                {
+                  "name": "XResolution",
+                  "value": "3500000/10000"
+                },
+                {
+                  "name": "YResolution",
+                  "value": "3500000/10000"
+                },
+                {
+                  "name": "ResolutionUnit",
+                  "value": 2
+                },
+                {
+                  "name": "Software",
+                  "value": "Adobe Photoshop Elements 7.0 Windows"
+                },
+                {
+                  "name": "DateTime",
+                  "value": "2011:01:03 14:11:46"
+                },
+                {
+                  "name": "Artist",
+                  "value": "Kham Tran"
+                },
+                {
+                  "name": "YCbCrPositioning",
+                  "value": 1
+                },
+                {
+                  "name": "Copyright",
+                  "value": "Kham Tran"
+                },
+                {
+                  "name": "ExposureTime",
+                  "value": "1/20"
+                },
+                {
+                  "name": "FNumber",
+                  "value": "56/10"
+                },
+                {
+                  "name": "ISOSpeedRatings",
+                  "value": 1000
+                },
+                {
+                  "name": "ExifVersion",
+                  "value": "0221"
+                },
+                {
+                  "name": "DateTimeOriginal",
+                  "value": "2011:01:02 21:29:30"
+                },
+                {
+                  "name": "DateTimeDigitized",
+                  "value": "2011:01:02 21:29:30"
+                },
+                {
+                  "name": "ShutterSpeedValue",
+                  "value": "286720/65536"
+                },
+                {
+                  "name": "ApertureValue",
+                  "value": "327680/65536"
+                },
+                {
+                  "name": "ExposureBiasValue",
+                  "value": "0/1"
+                },
+                {
+                  "name": "Flash",
+                  "value": 16
+                },
+                {
+                  "name": "FocalLength",
+                  "value": "65/1"
+                },
+                {
+                  "name": "ColorSpace",
+                  "value": 1
+                },
+                {
+                  "name": "FocalPlaneXResolution",
+                  "value": "5616000/1459"
+                },
+                {
+                  "name": "FocalPlaneYResolution",
+                  "value": "3744000/958"
+                },
+                {
+                  "name": "FocalPlaneResolutionUnit",
+                  "value": 2
+                },
+                {
+                  "name": "CustomRendered",
+                  "value": 0
+                },
+                {
+                  "name": "ExposureMode",
+                  "value": 0
+                },
+                {
+                  "name": "WhiteBalance",
+                  "value": 0
+                },
+                {
+                  "name": "SceneCaptureType",
+                  "value": 0
+                },
+                {
+                  "name": "MEDIAWIKI_EXIF_VERSION",
+                  "value": 1
+                }
+              ],
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2011-01-19 02:04:46",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Bun-Bo-Hue-from-Huong-Giang-2011",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|Taken with Canon EOS 5D Mark II|License migration redundant|Bún bò Huế|Self-published work",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Vietnamese <i>bun bo hue</i> noodle soup from Huong Giang Vietnamese restaurant in Springvale, a suburb of Melbourne in Victoria, Australia.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2011-01-02",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.khamtran.com/2011/01/bun-bo-hue-from-huong-giang/\">http://www.khamtran.com/2011/01/bun-bo-hue-from-huong-giang/</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Khamtran\" title=\"User:Khamtran\">Kham Tran</a> - <a rel=\"nofollow\" class=\"external text\" href=\"http://www.khamtran.com/\">www.khamtran.com</a>",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "Attribution of this image author is required (including a link to <a rel=\"nofollow\" class=\"external text\" href=\"http://www.khamtran.com/\">www.khamtran.com</a>) when using outside of the Wikimedia projects",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ],
+          "revisions": [
+            {
+              "revid": 1123727155,
+              "parentid": 1101151029,
+              "timestamp": "2025-12-01T03:00:06Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Vietnamese ''bun bo hue'' noodle soup from Huong Giang Vietnamese restaurant in Springvale, a suburb of Melbourne in Victoria, Australia.}}\n|Source=http://www.khamtran.com/2011/01/bun-bo-hue-from-huong-giang/\n|Author=[[User:Khamtran|Kham Tran]] - [http://www.khamtran.com/ www.khamtran.com]\n|Date=2011-01-02\n|Permission=Attribution of this image author is required (including a link to [http://www.khamtran.com/ www.khamtran.com]) when using outside of the Wikimedia projects\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|GFDL|cc-by-3.0|migration=redundant}}\n\n[[Category:Bún bò Huế]]\n[[Category:Taken with Canon EOS 5D Mark II]]"
+                }
+              }
+            }
+          ]
+        },
+        "35194041": {
+          "pageid": 35194041,
+          "ns": 6,
+          "title": "File:Spring rolls with peanut sauce.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 2147839,
+              "width": 3264,
+              "height": 2448,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Spring_rolls_with_peanut_sauce.jpg/1280px-Spring_rolls_with_peanut_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 1280,
+              "thumbheight": 960,
+              "responsiveUrls": {
+                "2": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Spring_rolls_with_peanut_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Spring_rolls_with_peanut_sauce.jpg/1280px-Spring_rolls_with_peanut_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 1280,
+                "height": 960,
+                "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Spring_rolls_with_peanut_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Spring_rolls_with_peanut_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Spring_rolls_with_peanut_sauce.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35194041",
+              "sha1": "a75a095953f359876c33a926fc72368e8831185c",
+              "metadata": [
+                {
+                  "name": "Make",
+                  "value": "Apple"
+                },
+                {
+                  "name": "Model",
+                  "value": "iPhone 5"
+                },
+                {
+                  "name": "XResolution",
+                  "value": "72/1"
+                },
+                {
+                  "name": "YResolution",
+                  "value": "72/1"
+                },
+                {
+                  "name": "ResolutionUnit",
+                  "value": 2
+                },
+                {
+                  "name": "Software",
+                  "value": "Snapseed 1.6.1.0 "
+                },
+                {
+                  "name": "DateTime",
+                  "value": "2014:08:08 18:06:52"
+                },
+                {
+                  "name": "YCbCrPositioning",
+                  "value": 1
+                },
+                {
+                  "name": "ExposureTime",
+                  "value": "1/30"
+                },
+                {
+                  "name": "FNumber",
+                  "value": "12/5"
+                },
+                {
+                  "name": "ExposureProgram",
+                  "value": 2
+                },
+                {
+                  "name": "ISOSpeedRatings",
+                  "value": 50
+                },
+                {
+                  "name": "ExifVersion",
+                  "value": "0221"
+                },
+                {
+                  "name": "DateTimeOriginal",
+                  "value": "2014:08:08 18:06:52"
+                },
+                {
+                  "name": "DateTimeDigitized",
+                  "value": "2014:08:08 18:06:52"
+                },
+                {
+                  "name": "ComponentsConfiguration",
+                  "value": "\n#1\n#2\n#3\n#0"
+                },
+                {
+                  "name": "ShutterSpeedValue",
+                  "value": "6325/1289"
+                },
+                {
+                  "name": "ApertureValue",
+                  "value": "4845/1918"
+                },
+                {
+                  "name": "BrightnessValue",
+                  "value": "6076/1507"
+                },
+                {
+                  "name": "MeteringMode",
+                  "value": 5
+                },
+                {
+                  "name": "Flash",
+                  "value": 16
+                },
+                {
+                  "name": "FocalLength",
+                  "value": "103/25"
+                },
+                {
+                  "name": "SubSecTimeOriginal",
+                  "value": "318"
+                },
+                {
+                  "name": "SubSecTimeDigitized",
+                  "value": "318"
+                },
+                {
+                  "name": "FlashPixVersion",
+                  "value": "0100"
+                },
+                {
+                  "name": "ColorSpace",
+                  "value": 1
+                },
+                {
+                  "name": "SensingMethod",
+                  "value": 2
+                },
+                {
+                  "name": "SceneType",
+                  "value": 1
+                },
+                {
+                  "name": "ExposureMode",
+                  "value": 0
+                },
+                {
+                  "name": "WhiteBalance",
+                  "value": 0
+                },
+                {
+                  "name": "FocalLengthIn35mmFilm",
+                  "value": 33
+                },
+                {
+                  "name": "SceneCaptureType",
+                  "value": 0
+                },
+                {
+                  "name": "GPSLatitude",
+                  "value": 34.02765
+                },
+                {
+                  "name": "GPSLongitude",
+                  "value": -118.4135888888889
+                },
+                {
+                  "name": "GPSAltitude",
+                  "value": 31.760891590678824
+                },
+                {
+                  "name": "GPSTimeStamp",
+                  "value": "\n*1/1\n*6/1\n*51/1"
+                },
+                {
+                  "name": "GPSImgDirectionRef",
+                  "value": "T"
+                },
+                {
+                  "name": "GPSImgDirection",
+                  "value": "22223/245"
+                },
+                {
+                  "name": "GPSDateStamp",
+                  "value": "2014:08:08"
+                },
+                {
+                  "name": "MEDIAWIKI_EXIF_VERSION",
+                  "value": 1
+                }
+              ],
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2014-09-06 22:34:01",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Spring rolls with peanut sauce",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Gỏi cuốn|Taken with iPhone 5|Flickr images reviewed by FlickreviewR|Files uploaded by User:Northamerica1000|Vietnamese cuisine in the United States|Files with coordinates missing SDC location of creation",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "34.027650",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-118.413589",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Spring rolls with peanut sauce",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2014-08-08 18:06",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/68147320@N02/14870401256/\">Fresh spring roll, shrimp, bbq pork, rice noodle, lettuce, mint, mayo and peanut sauce</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/68147320@N02\">T.Tseng</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ],
+          "revisions": [
+            {
+              "revid": 1198991286,
+              "parentid": 1159918105,
+              "timestamp": "2026-04-17T14:29:05Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n{{Information\n| Description = Spring rolls with peanut sauce\n| Source      = [https://www.flickr.com/photos/68147320@N02/14870401256/ Fresh spring roll, shrimp, bbq pork, rice noodle, lettuce, mint, mayo and peanut sauce]\n| Date        = 2014-08-08 18:06\n| Author      = [https://www.flickr.com/people/68147320@N02 T.Tseng]\n| Permission  = \n| other_versions=\n}}\n{{Location|34|1|39.54|N|118|24|48.92|W|alt:31.760892_source:exif_heading:90.706122}}\n\n== {{int:license-header}} ==\n{{cc-by-2.0}}\n{{User:FlickreviewR/reviewed-pass|T.Tseng|https://www.flickr.com/photos/68147320@N02/14870401256|2014-09-06 22:56:13|cc-by-2.0|}}\n\n[[Category:Gỏi cuốn]]\n[[Category:Files uploaded by User:Northamerica1000]]\n[[Category:Vietnamese cuisine in the United States]]\n[[Category:Taken with iPhone 5]]"
+                }
+              }
+            }
+          ]
+        },
+        "56763783": {
+          "pageid": 56763783,
+          "ns": 6,
+          "title": "File:Chicken Pho, Pho 21, Montparnasse, Paris 001.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 5583930,
+              "width": 5472,
+              "height": 3648,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg/1280px-Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 1280,
+              "thumbheight": 853,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg/3840px-Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg/1280px-Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 1280,
+                "height": 853,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg/3840px-Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Chicken_Pho,_Pho_21,_Montparnasse,_Paris_001.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56763783",
+              "sha1": "01e4f143952c35a66156fdaecb03dbaeeb105534",
+              "metadata": [
+                {
+                  "name": "Make",
+                  "value": "SONY"
+                },
+                {
+                  "name": "Model",
+                  "value": "DSC-RX100M3"
+                },
+                {
+                  "name": "Orientation",
+                  "value": 1
+                },
+                {
+                  "name": "XResolution",
+                  "value": "350/1"
+                },
+                {
+                  "name": "YResolution",
+                  "value": "350/1"
+                },
+                {
+                  "name": "ResolutionUnit",
+                  "value": 2
+                },
+                {
+                  "name": "Software",
+                  "value": "DSC-RX100M3 v1.20"
+                },
+                {
+                  "name": "DateTime",
+                  "value": "2017:02:28 12:32:02"
+                },
+                {
+                  "name": "YCbCrPositioning",
+                  "value": 2
+                },
+                {
+                  "name": "ExposureTime",
+                  "value": "1/30"
+                },
+                {
+                  "name": "FNumber",
+                  "value": "20/10"
+                },
+                {
+                  "name": "ExposureProgram",
+                  "value": 2
+                },
+                {
+                  "name": "ISOSpeedRatings",
+                  "value": 125
+                },
+                {
+                  "name": "ExifVersion",
+                  "value": "0230"
+                },
+                {
+                  "name": "DateTimeOriginal",
+                  "value": "2017:02:28 12:32:02"
+                },
+                {
+                  "name": "DateTimeDigitized",
+                  "value": "2017:02:28 12:32:02"
+                },
+                {
+                  "name": "ComponentsConfiguration",
+                  "value": "\n#1\n#2\n#3\n#0"
+                },
+                {
+                  "name": "CompressedBitsPerPixel",
+                  "value": "2/1"
+                },
+                {
+                  "name": "BrightnessValue",
+                  "value": "6284/2560"
+                },
+                {
+                  "name": "ExposureBiasValue",
+                  "value": "0/10"
+                },
+                {
+                  "name": "MaxApertureValue",
+                  "value": "434/256"
+                },
+                {
+                  "name": "MeteringMode",
+                  "value": 5
+                },
+                {
+                  "name": "LightSource",
+                  "value": 0
+                },
+                {
+                  "name": "Flash",
+                  "value": 16
+                },
+                {
+                  "name": "FocalLength",
+                  "value": "880/100"
+                },
+                {
+                  "name": "FlashPixVersion",
+                  "value": "0100"
+                },
+                {
+                  "name": "ColorSpace",
+                  "value": 1
+                },
+                {
+                  "name": "FileSource",
+                  "value": 3
+                },
+                {
+                  "name": "SceneType",
+                  "value": 1
+                },
+                {
+                  "name": "CustomRendered",
+                  "value": 0
+                },
+                {
+                  "name": "ExposureMode",
+                  "value": 0
+                },
+                {
+                  "name": "WhiteBalance",
+                  "value": 0
+                },
+                {
+                  "name": "DigitalZoomRatio",
+                  "value": "16/16"
+                },
+                {
+                  "name": "FocalLengthIn35mmFilm",
+                  "value": 24
+                },
+                {
+                  "name": "SceneCaptureType",
+                  "value": 0
+                },
+                {
+                  "name": "Contrast",
+                  "value": 0
+                },
+                {
+                  "name": "Saturation",
+                  "value": 0
+                },
+                {
+                  "name": "Sharpness",
+                  "value": 0
+                },
+                {
+                  "name": "MEDIAWIKI_EXIF_VERSION",
+                  "value": 1
+                }
+              ],
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2017-03-03 03:58:32",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Chicken Pho, Pho 21, Montparnasse, Paris 001",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Phở gà|Flickr images reviewed by FlickreviewR|Uploaded by Paris 16|Paris photographs taken on 2017-02-28|Phở in Paris|Pho 21",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Chicken Pho @ Pho 21 @ Paris",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2017-02-28 12:32",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/o_0/33154852826/\">Chicken Pho @ Pho 21 @ Paris</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/22539273@N00\">Guilhem Vellut</a> from Paris, France",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ],
+          "revisions": [
+            {
+              "revid": 1122582117,
+              "parentid": 1056280560,
+              "timestamp": "2025-11-29T00:04:08Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n{{Information\n| Description = Chicken Pho @ Pho 21 @ Paris\n| Source      = [https://www.flickr.com/photos/o_0/33154852826/ Chicken Pho @ Pho 21 @ Paris]\n| Date        = 2017-02-28 12:32\n| Author      = [https://www.flickr.com/people/22539273@N00 Guilhem Vellut] from Paris, France\n| Permission  = \n| other_versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-2.0}}\n{{User:FlickreviewR/reviewed-pass|*_*|https://flickr.com/photos/22539273@N00/33154852826|2017-03-03 04:00:05|cc-by-2.0|}}\n[[Category:Uploaded by Paris 16]]\n\n[[Category:Pho 21]]\n[[Category:Phở in Paris]]\n[[Category:Phở gà]]\n[[Category:Paris photographs taken on 2017-02-28]]"
+                }
+              }
+            }
+          ]
+        },
+        "143979390": {
+          "pageid": 143979390,
+          "ns": 6,
+          "title": "File:Bun. BBQ Honey Pork - The Big Bowl 2024-01-14.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 3560225,
+              "width": 4032,
+              "height": 3024,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg/1280px-Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 1280,
+              "thumbheight": 960,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg/3840px-Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg/1280px-Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 1280,
+                "height": 960,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg/3840px-Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bun._BBQ_Honey_Pork_-_The_Big_Bowl_2024-01-14.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/143979390",
+              "sha1": "26c3ff58226f2a70a8afd1c95406c400f969ee61",
+              "metadata": [
+                {
+                  "name": "ImageLength",
+                  "value": 3024
+                },
+                {
+                  "name": "Make",
+                  "value": "samsung"
+                },
+                {
+                  "name": "Orientation",
+                  "value": 1
+                },
+                {
+                  "name": "DateTime",
+                  "value": "2024:01:14 14:40:56"
+                },
+                {
+                  "name": "YResolution",
+                  "value": "72/1"
+                },
+                {
+                  "name": "XResolution",
+                  "value": "72/1"
+                },
+                {
+                  "name": "ImageWidth",
+                  "value": 4032
+                },
+                {
+                  "name": "Model",
+                  "value": "SM-G9650"
+                },
+                {
+                  "name": "Software",
+                  "value": "G9650ZHS9FVA4"
+                },
+                {
+                  "name": "YCbCrPositioning",
+                  "value": 1
+                },
+                {
+                  "name": "ResolutionUnit",
+                  "value": 2
+                },
+                {
+                  "name": "ExifVersion",
+                  "value": "0220"
+                },
+                {
+                  "name": "ApertureValue",
+                  "value": "116/100"
+                },
+                {
+                  "name": "SceneType",
+                  "value": 1
+                },
+                {
+                  "name": "ExposureProgram",
+                  "value": 2
+                },
+                {
+                  "name": "ColorSpace",
+                  "value": 1
+                },
+                {
+                  "name": "ImageUniqueID",
+                  "value": null
+                },
+                {
+                  "name": "MaxApertureValue",
+                  "value": "0/100"
+                },
+                {
+                  "name": "BrightnessValue",
+                  "value": "-24/100"
+                },
+                {
+                  "name": "DateTimeOriginal",
+                  "value": "2024:01:14 14:40:56"
+                },
+                {
+                  "name": "FlashPixVersion",
+                  "value": "0100"
+                },
+                {
+                  "name": "SubSecTimeOriginal",
+                  "value": "694779"
+                },
+                {
+                  "name": "WhiteBalance",
+                  "value": 0
+                },
+                {
+                  "name": "ExposureMode",
+                  "value": 0
+                },
+                {
+                  "name": "ExposureTime",
+                  "value": "1/33"
+                },
+                {
+                  "name": "Flash",
+                  "value": 0
+                },
+                {
+                  "name": "SubSecTime",
+                  "value": "694779"
+                },
+                {
+                  "name": "FNumber",
+                  "value": "150/100"
+                },
+                {
+                  "name": "ISOSpeedRatings",
+                  "value": 271
+                },
+                {
+                  "name": "ComponentsConfiguration",
+                  "value": "\n#1\n#2\n#3\n#0"
+                },
+                {
+                  "name": "FocalLengthIn35mmFilm",
+                  "value": 0
+                },
+                {
+                  "name": "SubSecTimeDigitized",
+                  "value": "694779"
+                },
+                {
+                  "name": "DateTimeDigitized",
+                  "value": "2024:01:14 14:40:56"
+                },
+                {
+                  "name": "ShutterSpeedValue",
+                  "value": "5059/1000"
+                },
+                {
+                  "name": "MeteringMode",
+                  "value": 2
+                },
+                {
+                  "name": "FocalLength",
+                  "value": "4300/1000"
+                },
+                {
+                  "name": "LightSource",
+                  "value": 0
+                },
+                {
+                  "name": "SensingMethod",
+                  "value": 0
+                },
+                {
+                  "name": "GPSLatitude",
+                  "value": 50.82430597222223
+                },
+                {
+                  "name": "GPSAltitude",
+                  "value": 99.603
+                },
+                {
+                  "name": "GPSTimeStamp",
+                  "value": "\n*14/1\n*40/1\n*56/1"
+                },
+                {
+                  "name": "GPSLongitude",
+                  "value": -0.1506209722222222
+                },
+                {
+                  "name": "GPSDateStamp",
+                  "value": "2024:01:14"
+                },
+                {
+                  "name": "GPSImgDirection",
+                  "value": "16953/100"
+                },
+                {
+                  "name": "GPSImgDirectionRef",
+                  "value": "M"
+                },
+                {
+                  "name": "MEDIAWIKI_EXIF_VERSION",
+                  "value": 1
+                }
+              ],
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2024-01-14 19:48:19",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Bun. BBQ Honey Pork - The Big Bowl 2024-01-14",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "CC-Zero|Bún thịt nướng|Self-published work|Vietnamese cuisine in the United Kingdom|Files with coordinates missing SDC location of creation (50° N, 1° W)|The Big Bowl, Brighton",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "50.824306",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.150621",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Description of \"Bun.\" in the menu: \"Vermicelli rice noodles (or rice for 50p) with fresh salad, herbs, pickles &amp; a traditional vinaigrette. Served at room temperature.\"",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2024-01-14 14:40:56",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Andy Li",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Zero, Public Domain Dedication",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ],
+          "revisions": [
+            {
+              "revid": 1101151147,
+              "parentid": 1013415749,
+              "timestamp": "2025-10-18T00:11:19Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Description of \"Bun.\" in the menu: \"Vermicelli rice noodles (or rice for 50p) with fresh salad, herbs, pickles & a traditional vinaigrette. Served at room temperature.\"}}\n|date=2024-01-14 14:40:56\n|source={{own}}\n|author=Andy Li\n|permission=\n|other versions=\n}}\n{{Location|50.824306|-0.150621|heading:169.53}}\n\n=={{int:license-header}}==\n{{self|cc-zero}}\n\n[[Category:The Big Bowl, Brighton]]\n[[Category:Bún thịt nướng]]\n[[Category:Vietnamese cuisine in the United Kingdom]]"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

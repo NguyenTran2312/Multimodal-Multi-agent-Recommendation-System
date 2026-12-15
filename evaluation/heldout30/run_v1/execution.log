@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1384.53it/s]
+MiniLM loaded
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 15964.40it/s]
+CLIP loaded
+30/360 retrieval calls complete
+60/360 retrieval calls complete
+90/360 retrieval calls complete
+120/360 retrieval calls complete
+150/360 retrieval calls complete
+180/360 retrieval calls complete
+210/360 retrieval calls complete
+240/360 retrieval calls complete
+270/360 retrieval calls complete
+300/360 retrieval calls complete
+330/360 retrieval calls complete
+360/360 retrieval calls complete
+{"aggregate": {"T": {"ndcg3": 0.627969419467533, "precision3": 0.3095238095238095, "recall3": 0.6666666666666667, "mrr3": 0.619047619047619, "known_zero_count": 2.0714285714285716}, "M": {"ndcg3": 0.6650862372912829, "precision3": 0.3333333333333333, "recall3": 0.6904761904761905, "mrr3": 0.6666666666666667, "known_zero_count": 2.0}, "C": {"ndcg3": 0.6998819925115785, "precision3": 0.35714285714285715, "recall3": 0.7738095238095238, "mrr3": 0.6785714285714286, "known_zero_count": 1.9285714285714286}}, "contrasts": {"M-T": {"mean_delta": 0.03711681782374977, "ci95": [-0.1508067360027829, 0.22714944851728625], "clusters": 7, "draws": 10000, "seed": 20261214, "estimand": "equally weighted intent-group mean paired delta", "planned_gain_threshold_met": false}, "C-T": {"mean_delta": 0.07191257304404543, "ci95": [-0.018704250510208204, 0.22412184115629238], "clusters": 7, "draws": 10000, "seed": 20261214, "estimand": "equally weighted intent-group mean paired delta", "planned_gain_threshold_met": false}, "M-C": {"mean_delta": -0.03479575522029565, "ci95": [-0.20564013378814994, 0.1708443785678543], "clusters": 7, "draws": 10000, "seed": 20261214, "estimand": "equally weighted intent-group mean paired delta", "planned_gain_threshold_met": false}}, "repeat_rankings_and_status_identical": true}

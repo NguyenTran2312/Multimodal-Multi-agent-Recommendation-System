@@ -1,0 +1,69 @@
+........................................................................ [ 86%]
+.FFFFFFFF..                                                              [100%]
+================================== FAILURES ===================================
+_ test_explicit_mandatory_clause_survives_an_independent_soft_clause[Prefer a warm dish and it must be soy-free.] _
+tests\test_dev_robustness.py:265: in test_explicit_mandatory_clause_survives_an_independent_soft_clause
+    assert runtime(Store()).recommend(query)['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_explicit_mandatory_clause_survives_an_independent_soft_clause[\u01afu ti\xean m\xf3n \u1ea5m v\xe0 b\u1eaft bu\u1ed9c kh\xf4ng ch\u1ee9a \u0111\u1eadu n\xe0nh.] _
+tests\test_dev_robustness.py:265: in test_explicit_mandatory_clause_survives_an_independent_soft_clause
+    assert runtime(Store()).recommend(query)['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_explicit_mandatory_clause_survives_an_independent_soft_clause[Prefer lunch and it must contain at least 44 g protein per serving.] _
+tests\test_dev_robustness.py:265: in test_explicit_mandatory_clause_survives_an_independent_soft_clause
+    assert runtime(Store()).recommend(query)['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_evidence_cannot_be_transferred_between_serving_and_weight_bases[A dish under 50000 VND per 100 g.] _
+tests\test_dev_robustness.py:279: in test_evidence_cannot_be_transferred_between_serving_and_weight_bases
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_evidence_cannot_be_transferred_between_serving_and_weight_bases[M\xf3n gi\xe1 t\u1ed1i \u0111a 70.000 \u0111\u1ed3ng m\u1ed7i kg.] _
+tests\test_dev_robustness.py:279: in test_evidence_cannot_be_transferred_between_serving_and_weight_bases
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_evidence_cannot_be_transferred_between_serving_and_weight_bases[A dish under 50000 VND/100g.] _
+tests\test_dev_robustness.py:279: in test_evidence_cannot_be_transferred_between_serving_and_weight_bases
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_evidence_cannot_be_transferred_between_serving_and_weight_bases[A dish with at least 30 g protein/100g.] _
+tests\test_dev_robustness.py:279: in test_evidence_cannot_be_transferred_between_serving_and_weight_bases
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_relative_food_description_does_not_supply_the_missing_location[Find a dish near me that is rich in protein.] _
+tests\test_dev_robustness.py:289: in test_relative_food_description_does_not_supply_the_missing_location
+    assert result['status']=='needs_clarification'
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+=========================== short test summary info ===========================
+FAILED tests/test_dev_robustness.py::test_explicit_mandatory_clause_survives_an_independent_soft_clause[Prefer a warm dish and it must be soy-free.]
+FAILED tests/test_dev_robustness.py::test_explicit_mandatory_clause_survives_an_independent_soft_clause[\u01afu ti\xean m\xf3n \u1ea5m v\xe0 b\u1eaft bu\u1ed9c kh\xf4ng ch\u1ee9a \u0111\u1eadu n\xe0nh.]
+FAILED tests/test_dev_robustness.py::test_explicit_mandatory_clause_survives_an_independent_soft_clause[Prefer lunch and it must contain at least 44 g protein per serving.]
+FAILED tests/test_dev_robustness.py::test_evidence_cannot_be_transferred_between_serving_and_weight_bases[A dish under 50000 VND per 100 g.]
+FAILED tests/test_dev_robustness.py::test_evidence_cannot_be_transferred_between_serving_and_weight_bases[M\xf3n gi\xe1 t\u1ed1i \u0111a 70.000 \u0111\u1ed3ng m\u1ed7i kg.]
+FAILED tests/test_dev_robustness.py::test_evidence_cannot_be_transferred_between_serving_and_weight_bases[A dish under 50000 VND/100g.]
+FAILED tests/test_dev_robustness.py::test_evidence_cannot_be_transferred_between_serving_and_weight_bases[A dish with at least 30 g protein/100g.]
+FAILED tests/test_dev_robustness.py::test_relative_food_description_does_not_supply_the_missing_location[Find a dish near me that is rich in protein.]
+8 failed, 75 passed in 1.66s

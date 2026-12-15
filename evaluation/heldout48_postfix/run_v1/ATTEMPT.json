@@ -1,0 +1,8 @@
+{
+  "status": "STARTED",
+  "started_utc": "2026-12-14T18:13:01.680791+00:00",
+  "freeze_manifest_sha256": "ce9a171602c00208f06082c585b50bf894ce5d3360c25932a783df4579bf8e51",
+  "command": [
+    "evaluation/heldout48_postfix/run.py"
+  ]
+}

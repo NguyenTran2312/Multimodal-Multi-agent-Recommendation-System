@@ -1,0 +1,3 @@
+# Frozen evaluations record SHA-256 hashes of exact file bytes, including EOLs.
+# Preserve those bytes in Git and across checkouts; keep normal text diffs.
+* -text

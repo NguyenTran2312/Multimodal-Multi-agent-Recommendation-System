@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  43%|####2     | 44/103 [00:00<00:00, 425.89it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 752.42it/s]
+MiniLM loaded
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 24429.02it/s]
+CLIP loaded
+48/576 observations
+96/576 observations
+144/576 observations
+192/576 observations
+240/576 observations
+288/576 observations
+336/576 observations
+384/576 observations
+432/576 observations
+480/576 observations
+528/576 observations
+576/576 observations
+{"ranking": {"T": {"ndcg3": 0.7326596871475095, "precision3": 0.36666666666666664, "recall3": 0.85, "mrr3": 0.7416666666666667, "known_zero_count": 1.9}, "M": {"ndcg3": 0.6570064380929802, "precision3": 0.3, "recall3": 0.725, "mrr3": 0.7166666666666667, "known_zero_count": 2.1}, "C": {"ndcg3": 0.7460552422008335, "precision3": 0.35, "recall3": 0.825, "mrr3": 0.725, "known_zero_count": 1.95}}, "contrasts": {"M-T": {"mean_delta": -0.07565324905452933, "ci95": [-0.21616713590158462, 0.06914783428479186], "clusters": 10, "draws": 10000, "seed": 20261215, "estimand": "equally weighted intent-group mean paired delta", "planned_gain_threshold_met": false}, "C-T": {"mean_delta": 0.013395555053324053, "ci95": [-0.11441165006977154, 0.13489887548008692], "clusters": 10, "draws": 10000, "seed": 20261215, "estimand": "equally weighted intent-group mean paired delta", "planned_gain_threshold_met": false}, "M-C": {"mean_delta": -0.08904880410785339, "ci95": [-0.26515391654394904, 0.06427892607143723], "clusters": 10, "draws": 10000, "seed": 20261215, "estimand": "equally weighted intent-group mean paired delta", "planned_gain_threshold_met": false}}, "runtime_error_count": 0, "repeat_stable": true}

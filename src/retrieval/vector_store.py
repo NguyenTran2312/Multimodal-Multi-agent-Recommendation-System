@@ -8,6 +8,7 @@ from src.data.vietnamese import build_clip_text, build_text_document
 from src.embeddings.image import ImageEmbedder
 from src.embeddings.text import TextEmbedder
 from src.retrieval.search import build_where
+from src.retrieval.dietary import dietary_status
 
 REQUIRED_COLLECTIONS = ("restaurants_text", "restaurants_image", "recipes_text", "recipes_image")
 OPTIONAL_COLLECTIONS = ("dish_text", "dish_image", "review_text")
@@ -57,7 +58,9 @@ class VectorStore:
     def has_collection(self, name: str) -> bool:
         return name in self.collections
 
-    def search(self, kind: str, query: str, preferences: dict | None, *, k: int = 5, modality: str = "text", strict_only: bool = False) -> list[dict]:
+    def search(self, kind: str, query: str, preferences: dict | None, *, k: int = 5, modality: str = "text", strict_only: bool = False, query_image=None) -> list[dict]:
+        if query_image is not None and modality != 'image':
+            raise ValueError('query_image requires modality=image')
         aliases = {"dishes": "dish", "reviews": "review", "restaurants": "restaurants", "recipes": "recipes"}
         prefix = aliases.get(kind, kind)
         if prefix == "review" and modality != "text":
@@ -70,7 +73,11 @@ class VectorStore:
         if k <= 0:
             raise ValueError("k must be positive")
         collection = self.collections[collection_name]
-        embedding = self.text_embedder.embed_texts([query])[0] if modality == "text" else self.image_embedder.embed_text(query)
+        if query_image is not None:
+            from src.retrieval.image_query import load_query_image
+            embedding = self.image_embedder.embed_images([load_query_image(query_image)])[0]
+        else:
+            embedding = self.text_embedder.embed_texts([query])[0] if modality == "text" else self.image_embedder.embed_text(query)
         kwargs = {"query_embeddings": [embedding], "n_results": k, "include": ["metadatas", "documents", "distances"]}
         where = build_where(preferences, strict_only=strict_only)
         if where is not None:
@@ -90,6 +97,13 @@ def _metadata(record: dict) -> dict:
         if isinstance(value, allowed) and value != "":
             mapped = "price" if key == "price_level" else key
             metadata[mapped] = value
+    # Preserve explicit legacy dietary assertions as scalar, queryable flags.
+    # This also handles multiple tags/list values without treating missing
+    # ingredients or an absent tag as proof of suitability.
+    for requirement, field in (("vegetarian", "vegetarian"), ("vegan", "vegan"), ("gluten-free", "gluten_free")):
+        status = dietary_status(record, requirement)
+        if status is not None:
+            metadata[field] = status
     return metadata
 
 

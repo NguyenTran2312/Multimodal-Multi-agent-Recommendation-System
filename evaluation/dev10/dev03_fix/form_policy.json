@@ -1,0 +1,33 @@
+{
+  "prompts": {
+    "noodle_soup": [
+      "A photo of noodle soup served in a bowl.",
+      "A photo of a dish of noodles in broth."
+    ],
+    "noodle_dish": [
+      "A photo of dry noodles with meat and vegetables.",
+      "A photo of a noodle dish served on a plate."
+    ],
+    "roll": [
+      "A photo of soft rice paper rolls served on a plate.",
+      "A photo of small wrapped food rolls with filling."
+    ],
+    "pancake": [
+      "A photo of a savory pancake or crepe served on a plate.",
+      "A photo of a thin flat or folded pancake with filling."
+    ],
+    "rice": [
+      "A photo of rice with meat and vegetables on a plate.",
+      "A photo of a dish with a mound of rice and toppings."
+    ],
+    "sandwich": [
+      "A photo of a bread sandwich with filling.",
+      "A photo of a filled bread loaf served as a sandwich."
+    ]
+  },
+  "minimum_similarity": 0.2,
+  "minimum_margin": 0.03,
+  "nearest_gallery_form_must_agree": true,
+  "scope": "image-only inputs; no exact identity inference",
+  "timestamp_utc": "2026-12-14T02:40:10.146403+00:00"
+}

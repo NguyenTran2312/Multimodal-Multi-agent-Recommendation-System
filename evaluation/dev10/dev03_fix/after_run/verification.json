@@ -1,0 +1,11 @@
+{
+  "verified_at_utc": "2026-12-14T02:51:46.635576+00:00",
+  "frozen_v1_intact": true,
+  "baseline_unchanged": true,
+  "only_changed_case_both_protocols": "DEV-03",
+  "data_and_index_unchanged": true,
+  "current_source_matches_actual_run": true,
+  "results_sha256": "b43e872d866b27fc690de247f387fc422dbf36b666402d2ff0e1aaa196228ca0",
+  "comparison_sha256": "8bce48bbfe89f2e11f19559b6e8f6cb58bd1026acb61c7e10a50e2cd07c5e96d",
+  "report_links_valid": true
+}

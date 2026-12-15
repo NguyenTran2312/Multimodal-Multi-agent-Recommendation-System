@@ -1,0 +1,524 @@
+{
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=com+tam+pork+chop&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+  "pages": [
+    {
+      "pageid": 4277475,
+      "ns": 6,
+      "title": "File:Cơm tấm sườn bì chả.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 437526,
+          "width": 2048,
+          "height": 1536,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4277475",
+          "sha1": "b7d83ed090d4c1cafc92b3294e1ccd043120e5e6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2008-06-26 02:52:39",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Cơm tấm sườn bì chả",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Casio Exilim EX-Z850|Cơm tấm|Pork dishes of Vietnam|Flickr images reviewed by FlickreviewR|Photographs by Avlxyz|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Broken Rice - Thien An, Footscray AUD7\n</p>\nLook at how red the lemongrass pork chop is! Does that look natural to you? At least it tasted ok.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007-08-18 12:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/10559879@N00/1159501838/\">Broken Rice - Thien An, Footscray AUD7</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 103980105,
+      "ns": 6,
+      "title": "File:Nollekens and His Times Comprehending a Life of That Celebrated Sculptor and Memoirs of Several Nollekens and His Times Contemporary Artists From the Time of Roubiliac Hogarth and Reynolds to (IA dli.granth.35204).pdf",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 15244867,
+          "width": 700,
+          "height": 1075,
+          "pagecount": 444,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nollekens_and_His_Times_Comprehending_a_Life_of_That_Celebrated_Sculptor_and_Memoirs_of_Several_Nollekens_and_His_Times_Contemporary_Artists_From_the_Time_of_Roubiliac_Hogarth_and_Reynolds_to_%28IA_dli.granth.35204%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Nollekens_and_His_Times_Comprehending_a_Life_of_That_Celebrated_Sculptor_and_Memoirs_of_Several_Nollekens_and_His_Times_Contemporary_Artists_From_the_Time_of_Roubiliac_Hogarth_and_Reynolds_to_(IA_dli.granth.35204).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/103980105",
+          "sha1": "792d13c1697b8a9f186b3d7f18d4d135bd338e16",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-04-20 03:39:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nNollekens and His Times Comprehending a Life of That Celebrated Sculptor and Memoirs of Several Nollekens and His Times Contemporary Artists From the Time of Roubiliac Hogarth and Reynolds to That Fuseli Vol. I</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Bharat Ek Khoj|PD-old missing SDC copyright status|Nollekens and His Times",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nSmith, John Thomas</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<dl><dd><p>Source: Asiatic Society of Mumbai<br>Identifier: BK_00024411<br>Digitization Sponsor: Government of Maharashtra</p></dd>\n<dd>Original Source: &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://granthsanjeevani.com/jspui/handle/123456789/35204\">https://granthsanjeevani.com/jspui/handle/123456789/35204</a>\" rel=\"nofollow\"&gt;Item 35204&lt;/a&gt;</dd></dl>\n<br>Subjects: BOOK;  Biography and Genealogy; Granth Sanjeevani</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/dli.granth.35204\" class=\"extiw\" title=\"iarchive:dli.granth.35204\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> dli.granth.35204</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/dli.granth.35204/35204.pdf\">https://archive.org/download/dli.granth.35204/35204.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 103851602,
+      "ns": 6,
+      "title": "File:The Bombay Gazette, 17 May 1864 (IA dli.granth.23356).pdf",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 10993654,
+          "width": 3220,
+          "height": 3710,
+          "pagecount": 4,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Bombay_Gazette%2C_17_May_1864_%28IA_dli.granth.23356%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Bombay_Gazette,_17_May_1864_(IA_dli.granth.23356).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/103851602",
+          "sha1": "dc18a04e3b55c615f124189f79771843c02f31aa",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-04-18 08:43:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThe Bombay Gazette, 17 May 1864</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with no machine-readable author|Bombay Gazette|PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Bharat Ek Khoj|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<dl><dd><p>Source: Asiatic Society of Mumbai<br>Identifier: NP_BG_18640517<br>Digitization Sponsor: Government of Maharashtra</p></dd>\n<dd>Original Source: &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://granthsanjeevani.com/jspui/handle/123456789/23356\">https://granthsanjeevani.com/jspui/handle/123456789/23356</a>\" rel=\"nofollow\"&gt;Item 23356&lt;/a&gt;</dd></dl>\n<br>Subjects: Newspaper; The Bombay Gazette; Granth Sanjeevani</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/dli.granth.23356\" class=\"extiw\" title=\"iarchive:dli.granth.23356\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> dli.granth.23356</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/dli.granth.23356/23356.pdf\">https://archive.org/download/dli.granth.23356/23356.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 103860527,
+      "ns": 6,
+      "title": "File:The Bombay Gazette, 20 March 1866 (IA dli.granth.23621).pdf",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 10376859,
+          "width": 3220,
+          "height": 3710,
+          "pagecount": 4,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/The_Bombay_Gazette%2C_20_March_1866_%28IA_dli.granth.23621%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Bombay_Gazette,_20_March_1866_(IA_dli.granth.23621).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/103860527",
+          "sha1": "9b3790c04773f773b9fe51d51c0f67200fb4f0bb",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-04-18 11:35:41",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThe Bombay Gazette, 20 March 1866</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with no machine-readable author|Bombay Gazette|PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Bharat Ek Khoj|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<dl><dd><p>Source: Asiatic Society of Mumbai<br>Identifier: NP_BG_18660320<br>Digitization Sponsor: Government of Maharashtra</p></dd>\n<dd>Original Source: &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://granthsanjeevani.com/jspui/handle/123456789/23621\">https://granthsanjeevani.com/jspui/handle/123456789/23621</a>\" rel=\"nofollow\"&gt;Item 23621&lt;/a&gt;</dd></dl>\n<br>Subjects: Newspaper; The Bombay Gazette; Granth Sanjeevani</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/dli.granth.23621\" class=\"extiw\" title=\"iarchive:dli.granth.23621\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> dli.granth.23621</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/dli.granth.23621/23621.pdf\">https://archive.org/download/dli.granth.23621/23621.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113247620,
+      "ns": 6,
+      "title": "File:The beginner's first book in the Chinese language.pdf",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5707713,
+          "width": 770,
+          "height": 1220,
+          "pagecount": 181,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/The_beginner%27s_first_book_in_the_Chinese_language.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_beginner%27s_first_book_in_the_Chinese_language.pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113247620",
+          "sha1": "0f59dfa1edece40b10a50c0190aa9825a0367a94",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-10 23:03:32",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "The beginner's first book in the Chinese language",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-old-70-expired|PD-scan (PD-old-70-expired)|CC-PD-Mark|PD-old missing SDC copyright status|Cantonese-language books",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "The beginner's first book in the Chinese language",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1847",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://books.google.com/books?id=5hBgAAAAcAAJ\">https://books.google.com/books?id=5hBgAAAAcAAJ</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Thomas T. Devan",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 103816159,
+      "ns": 6,
+      "title": "File:Travels in France, during the years 1814-15, in Two Volumes, Vol. II (IA dli.granth.18228).pdf",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 13952003,
+          "width": 602,
+          "height": 1050,
+          "pagecount": 298,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Travels_in_France%2C_during_the_years_1814-15%2C_in_Two_Volumes%2C_Vol._II_%28IA_dli.granth.18228%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Travels_in_France,_during_the_years_1814-15,_in_Two_Volumes,_Vol._II_(IA_dli.granth.18228).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/103816159",
+          "sha1": "0a9ca1c56a0493b0bd3ca43bd6664968cfd497a9",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-04-17 14:22:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nTravels in France, during the years 1814-15, in Two Volumes, Vol. II</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-old-100-expired|Patrick Fraser Tytler|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Bharat Ek Khoj|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\n<dl><dd>Tytler, Patrick Fraser</dd>\n<dd>Alison, Archibald</dd></dl></div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<dl><dd><p>Source: Asiatic Society of Mumbai<br>Pages/Folios: 283p.<br>Identifier: BK_00086218<br>Digitization Sponsor: Government of Maharashtra</p></dd>\n<dd>Original Source: &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://granthsanjeevani.com/jspui/handle/123456789/18228\">https://granthsanjeevani.com/jspui/handle/123456789/18228</a>\" rel=\"nofollow\"&gt;Item 18228&lt;/a&gt;</dd></dl>\n<br>Subjects: Book; Geography and Travel; Granth Sanjeevani</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/dli.granth.18228\" class=\"extiw\" title=\"iarchive:dli.granth.18228\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> dli.granth.18228</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/dli.granth.18228/18228.pdf\">https://archive.org/download/dli.granth.18228/18228.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

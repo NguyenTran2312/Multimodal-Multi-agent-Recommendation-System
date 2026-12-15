@@ -1,0 +1,4 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2005.59it/s]
+{'real_text_vectors': 3, 'dimensions': 384, 'seconds': 20.99257669999497, 'device': 'cuda:0'}

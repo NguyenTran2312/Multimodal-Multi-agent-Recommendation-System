@@ -1,0 +1,14 @@
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4207.05it/s]
+DEV-03: retrieval_only; Bánh xèo, Bánh cuốn nhân thịt, Cơm tấm sườn
+DEV-04: retrieval_only; Phở gà, Bún bò Huế, Hủ tiếu Nam Vang nước
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  29%|██▉       | 30/103 [00:00<00:00, 296.26it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 555.97it/s]
+DEV-05: retrieval_only; Hủ tiếu Nam Vang nước, Bún bò Huế, Phở bò
+DEV-06: needs_clarification; NEEDS_IMAGE_IDENTITY_CONFIRMATION
+DEV-07: no_match; INSUFFICIENT_SAME_VERSION_VISUAL_TEMPERATURE_EVIDENCE
+DEV-06 confirmation control: Hủ tiếu Nam Vang nước, Phở bò, Cao lầu
+{"paid_api_calls": 0, "index_unchanged": true, "ui": {"multimodal_input": true, "confirmation_choices": 14, "checked": "Gradio construction/config and handler tests; no browser session or paid generation"}}

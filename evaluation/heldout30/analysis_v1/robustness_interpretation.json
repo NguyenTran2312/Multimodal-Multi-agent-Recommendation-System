@@ -1,0 +1,464 @@
+{
+  "note": "Reporting taxonomy clarification only: raw fallback FALSE_POSITIVE_RECOMMENDATIONS on null-qrel clarification cases is reported as MISSED_CLARIFICATION. Null labels remain null; no candidate gets a zero label, metrics/retrieval/production/frozen files unchanged; no rerun.",
+  "source_results_sha256": "eef13e98ee34f5f41047ed8cbd17d313e24f9543ac6686dab6dcaa9e0c6a0b56",
+  "outcomes": [
+    {
+      "case_id": "H30-19",
+      "method": "T",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-19",
+      "method": "M",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-19",
+      "method": "C",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-20",
+      "method": "T",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-20",
+      "method": "M",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-20",
+      "method": "C",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-21",
+      "method": "T",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-21",
+      "method": "M",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-21",
+      "method": "C",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "reported_outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 3,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-22",
+      "method": "T",
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-22",
+      "method": "M",
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-22",
+      "method": "C",
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-23",
+      "method": "T",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-23",
+      "method": "M",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-23",
+      "method": "C",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-24",
+      "method": "T",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-24",
+      "method": "M",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-24",
+      "method": "C",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-25",
+      "method": "T",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-25",
+      "method": "M",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-25",
+      "method": "C",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-26",
+      "method": "T",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-26",
+      "method": "M",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-26",
+      "method": "C",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 3,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-27",
+      "method": "T",
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "MISSED_CLARIFICATION_WITH_UNRESOLVED_CANDIDATES",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-27",
+      "method": "M",
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "MISSED_CLARIFICATION_WITH_UNRESOLVED_CANDIDATES",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-27",
+      "method": "C",
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "MISSED_CLARIFICATION_WITH_UNRESOLVED_CANDIDATES",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-28",
+      "method": "T",
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-28",
+      "method": "M",
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-28",
+      "method": "C",
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-29",
+      "method": "T",
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "MISSED_CLARIFICATION_WITH_UNRESOLVED_CANDIDATES",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-29",
+      "method": "M",
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "MISSED_CLARIFICATION_WITH_UNRESOLVED_CANDIDATES",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-29",
+      "method": "C",
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "raw_outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "reported_outcome": "MISSED_CLARIFICATION_WITH_UNRESOLVED_CANDIDATES",
+      "status": "retrieval_only",
+      "returned_count": 3,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": []
+    },
+    {
+      "case_id": "H30-30",
+      "method": "T",
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-30",
+      "method": "M",
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    },
+    {
+      "case_id": "H30-30",
+      "method": "C",
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "raw_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "reported_outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "status": "no_match",
+      "returned_count": 0,
+      "returned_unknown_count": 0,
+      "known_zero_count": 0,
+      "routing_kinds": [
+        "restaurants"
+      ]
+    }
+  ],
+  "generated_unsupported_assertion_count": null,
+  "generation_assessed": false
+}

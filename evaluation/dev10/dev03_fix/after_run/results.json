@@ -1,0 +1,2976 @@
+{
+  "timestamp_utc": "2026-12-14T02:48:09.604335+00:00",
+  "frozen_version": "dev10-v1",
+  "frozen_manifest_sha256": "24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4",
+  "paid_api_calls": 0,
+  "llm_generation_run": false,
+  "graph_nodes": [
+    "__start__",
+    "extract",
+    "final",
+    "nutrition",
+    "profile",
+    "retrieve",
+    "style",
+    "trends"
+  ],
+  "agents_added": 0,
+  "production_changed": true,
+  "index_rebuilt": false,
+  "source_changes_from_freeze": {
+    "src/retrieval/image_query.py": {
+      "before": "53a1781fd56ef5643d6ee1af794c6abd78d83acfa38a5779eeacda294a93e1c2",
+      "after": "524cdc700347febbd3a967a3e7bd657cc1678f5756d9be129cb335eda4e7b415"
+    },
+    "src/ui/chatbot.py": {
+      "before": "f17489e6715800b8986f3e79f5d4c72ce72ef9c56ffcf64d7185f933f9f8f7fc",
+      "after": "55c7add33ad23ca0a6a5bd01f7f82514fa923233ba48f3242b38fb67df46f2c0"
+    }
+  },
+  "source_sha256": {
+    "src/config.py": "f7fa7d062371adcf1dbb1456619ef4933bbcccddde04dca5d51a5ea6dbddc301",
+    "src/__init__.py": "ba4ab19bf78617be57332d8cc8e9d23f1c3702d4b6e5b2b6a886c3785a6e00ae",
+    "src/agents/nutrition.py": "89f322dcadc22be264c2aff49cde562ec25310d31c7fdefeab7b19049360a93c",
+    "src/agents/profile.py": "1130b26e6d18db3d880d8d1ed00ebc17b9176b5fc29748d9c2c82833918a0124",
+    "src/agents/prompt_policy.py": "c845d36f1405cb3c985a572282ef42f1c1e60601509eea1d8675762944ec08ed",
+    "src/agents/recommender.py": "3f793da81121d9f1cb12a78fac554db4aba3be839dcb58333064c5fffd0d16aa",
+    "src/agents/schemas.py": "5941d85f5dca53e9281343dfe6d12c75f88a7d270d94edd10470b7b0e07da6eb",
+    "src/agents/style.py": "24afe72eaf46f7d5d75d1b20d95d2e9e0709eda84440e277f6698a26152c0388",
+    "src/agents/trends.py": "66758b533374c79893f2a7e08de0f1d464751079169ca8a416feb46233dc6c07",
+    "src/agents/_common.py": "11a72e94a31b4fcdfa24fd7edd5a8f729578b6f32b665e0a7c9c7de0436bacc7",
+    "src/agents/__init__.py": "976d45cf97a86a3978eef21668349fc243181ba10e71ac1d7c03560f0f43fcf3",
+    "src/data/external.py": "9865eabd3151c0c32bcaf8e629c66f98fd2d5883e836545f0f86d13903d5eeb0",
+    "src/data/loader.py": "839b45fc173260c04b11519fcdc2543f08f3ca36e5563fa63191a0a873d29e4d",
+    "src/data/models.py": "de66c3e2dd9d1ccaa973042975f962c378565a3f8e939c5882b151e57cb74e60",
+    "src/data/preprocessing.py": "7a1f663c0e7276fa1b5ece4ad2cad237c932b8e72b06432fa2e2d95d99c2ee27",
+    "src/data/vietnamese.py": "ff7b9b9474df53cf3dcd306a4b5411858cc278e8b87f04b10288eeb30cfe32cb",
+    "src/data/__init__.py": "e594ff63687d2af8ce687fcb881115b1602a0406ffdec916df6ea546d91ec296",
+    "src/embeddings/image.py": "127fc1c5a598989591a0d6de362a1934be26bd3d0c2f4d9c6a5ad0cc9f57e4a1",
+    "src/embeddings/text.py": "68187429efbee508996810797b84851e21c991f386114b74afb3c0dcc9140534",
+    "src/embeddings/__init__.py": "9c2b81d6eb3f84b5497392c7e085eeef0daab1f34e84da0a7b62ddf7157269ed",
+    "src/retrieval/dietary.py": "5ce710fc22af7075456f30ab43c7c7f678522140cecd1e588cf891f1a82976ce",
+    "src/retrieval/dish_constraints.py": "701c15386a13a4ec5013c457e74310f711dacf598d959a1bba63460b828f5c8d",
+    "src/retrieval/external.py": "83f60e0d1867e24b9376f2ae1fcd180a2885968751ac6812aedf18cfd15f7b8a",
+    "src/retrieval/fusion.py": "361e07dc0dd14ef28de1540fb3ecf87f561ddd3d12652f0eabddd17f6bbf5b17",
+    "src/retrieval/image_query.py": "524cdc700347febbd3a967a3e7bd657cc1678f5756d9be129cb335eda4e7b415",
+    "src/retrieval/ranking.py": "97205a76b35eca2d585aa4597b7d0b9dcb4e0bf13f968ec0c41ae43197d3a5a9",
+    "src/retrieval/search.py": "273ee273ad4d54808aba2c07998ec30dfaf1599b05e5a83c26d2e28ecc9d06e6",
+    "src/retrieval/vector_store.py": "45fb942934ad85647d2bae7a991bc7f41ce0013d9b1eff643c5e48509b93137f",
+    "src/retrieval/__init__.py": "5adc8388fd37824a421b34088c30696e707d0bd0a3d2c5e15de720575be01f59",
+    "src/tools/web_search.py": "d2930e685fa658c21bfb1a7dc1c49bf4815f588118f5caa1e13ef8d0b5c4a823",
+    "src/tools/__init__.py": "51c87cc1e33cf37b2966ccbfb380330b81fbe8343ed109f617ce8278457a92f0",
+    "src/ui/chatbot.py": "55c7add33ad23ca0a6a5bd01f7f82514fa923233ba48f3242b38fb67df46f2c0",
+    "src/ui/__init__.py": "227cdbcc1b06c64d11bedb221806a50a74aaf778bb51bd6999c46e1a181c6a1a",
+    "src/workflow/recommendation.py": "cb6b2cd81edd5694ea6fb426364ea5a103962992b2a3620b38069db1ffda5331",
+    "src/workflow/__init__.py": "c0b6168be4d75b1fbda889b070eb998b953e90fb01d961d8ef6164eb1fc14c30"
+  },
+  "evaluator_sha256": {
+    "scripts/evaluate_frozen_dev10.py": "ee454f9e55c04a8c3ab304a367d8d7f22c9381f04bff357da6b4f4d8370a207f",
+    "evaluation/dev10/frozen_evaluation.py": "ece1d17538f3f5d7c9f66850517b9d3f0828e81143cbdc0dc44edb4ae2a9049a"
+  },
+  "normalized_data_sha256": "8c2c6d70d789569193cdb3fa482229720c74bdaa64fa28802a25e4192359727d",
+  "index_sha256_before": "b4b5f8b1e1e0a50d0a4a2f26b5eae39dd65d6c9b6921d2bdda73bc452139f526",
+  "index_sha256_after": "b4b5f8b1e1e0a50d0a4a2f26b5eae39dd65d6c9b6921d2bdda73bc452139f526",
+  "index_counts": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 19,
+    "dish_image": 16,
+    "review_text": 0
+  },
+  "results": {
+    "frozen_representatives": [
+      {
+        "id": "DEV-01",
+        "input_type": "text",
+        "status": "retrieval_only",
+        "seconds": 26.02298229999724,
+        "query": "Tôi muốn một món nước nóng, dạng sợi; ưu tiên vị thanh.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": true,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "soup",
+            "serving_temperature": "hot",
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Phở bò** — ưu tiên chưa xác minh/không đáp ứng: delicate_flavor [Nguồn](https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483)\n\n2. **Bún bò Huế** — ưu tiên chưa xác minh/không đáp ứng: delicate_flavor [Nguồn](https://chinsu.com/blog/bun-bo-hue-recipe)",
+        "returned": [
+          {
+            "id": "recipe_profile_01",
+            "concept_id": "pho_bo",
+            "name": "Phở bò",
+            "label": 1,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_01",
+            "reason": "Main need satisfied; soft preferences unsupported or mismatched: delicate_flavor",
+            "candidate": {
+              "id": "recipe_profile_01",
+              "record": {
+                "entity_type": "dish",
+                "evidence_scope": "recipe_version",
+                "cuisine": "Vietnamese",
+                "vegetarian": false,
+                "name_en": "Beef pho",
+                "vegan": false,
+                "dish_form": "noodle_soup",
+                "split": "unknown",
+                "id": "recipe_profile_01",
+                "ingredients_complete": false,
+                "recipe_profile_id": "recipe_profile_01",
+                "name": "Phở bò",
+                "source_fetch_sha256": "05efb757812cc52fc94be2d4cbfcdfdde5d710cc5b9e189c347f2c1136285637",
+                "is_soup": true,
+                "concept_id": "pho_bo",
+                "source_section": "Ingredients / Serving; Procedure 4–5",
+                "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483",
+                "serving_temperature": "hot",
+                "source_dataset": "Reviewed recipe facts",
+                "description": "Phiên bản recipe phở bò: sợi phở với nước dùng nóng, phục vụ ngay. Vị thanh và mức cay chưa được xác nhận.",
+                "name_vi": "Phở bò",
+                "source_id": "https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483",
+                "language": "vi",
+                "source_rights_note": "Own factual summary; Wikimedia source attribution retained; no recipe images copied."
+              },
+              "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho bo | beef pho | Phiên bản recipe phở bò: sợi phở với nước dùng nóng, phục vụ ngay. Vị thanh và mức cay chưa được xác nhận.",
+              "distance": 1.1838897466659546,
+              "modality": "text",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "text": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "relaxed",
+              "preference_mismatches": [
+                "delicate_flavor"
+              ]
+            }
+          },
+          {
+            "id": "recipe_profile_03",
+            "concept_id": "bun_bo_hue",
+            "name": "Bún bò Huế",
+            "label": 1,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_03",
+            "reason": "Main need satisfied; soft preferences unsupported or mismatched: delicate_flavor",
+            "candidate": {
+              "id": "recipe_profile_03",
+              "record": {
+                "id": "recipe_profile_03",
+                "split": "unknown",
+                "language": "vi",
+                "source_url": "https://chinsu.com/blog/bun-bo-hue-recipe",
+                "name_vi": "Bún bò Huế",
+                "name_en": "Bun bo Hue",
+                "source_dataset": "Reviewed recipe facts",
+                "source_section": "Ingredients; Step 11: Assemble the Bowl",
+                "name": "Bún bò Huế",
+                "source_rights_note": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed.",
+                "concept_id": "bun_bo_hue",
+                "dish_form": "noodle_soup",
+                "ingredients_complete": false,
+                "vegan": false,
+                "entity_type": "dish",
+                "recipe_profile_id": "recipe_profile_03",
+                "source_id": "https://chinsu.com/blog/bun-bo-hue-recipe",
+                "description": "Phiên bản recipe bún bò Huế: bún và nước dùng nóng, phục vụ ngay. Chưa có xác nhận ít cay hoặc vị thanh.",
+                "source_fetch_sha256": "30897ca31d4be794721ac0fcd7df5b773ee185a80a3a885d727942dbafb7e089",
+                "serving_temperature": "hot",
+                "evidence_scope": "recipe_version",
+                "cuisine": "Vietnamese",
+                "is_soup": true,
+                "vegetarian": false
+              },
+              "document": "Bún bò Huế | Bún bò Huế | Bun bo Hue | Vietnamese | bun bo hue | Hue beef noodle soup | Phiên bản recipe bún bò Huế: bún và nước dùng nóng, phục vụ ngay. Chưa có xác nhận ít cay hoặc vị thanh.",
+              "distance": 1.2963029146194458,
+              "modality": "text",
+              "fusion_score": 0.0,
+              "modality_scores": {
+                "text": 0.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.0,
+              "name_match": false,
+              "match_type": "relaxed",
+              "preference_mismatches": [
+                "delicate_flavor"
+              ]
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "1": 2,
+          "U": 5,
+          "0": 7
+        },
+        "u_candidates": [
+          {
+            "concept_id": "pho_ga",
+            "candidate_id": "commons:76066247",
+            "reason": "Insufficient evidence for main need or hard constraint: served_hot"
+          },
+          {
+            "concept_id": "bun_rieu_cua",
+            "candidate_id": "commons:10730598",
+            "reason": "Insufficient evidence for main need or hard constraint: served_hot"
+          },
+          {
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "candidate_id": "commons:89820376",
+            "reason": "Insufficient evidence for main need or hard constraint: served_hot"
+          },
+          {
+            "concept_id": "mi_quang",
+            "candidate_id": "commons:119843025",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, served_hot"
+          },
+          {
+            "concept_id": "cao_lau",
+            "candidate_id": "commons:10823964",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, served_hot"
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-02",
+        "input_type": "text",
+        "status": "retrieval_only",
+        "seconds": 0.05482089999713935,
+        "query": "Gợi ý món dạng cuốn cho bữa ăn nhẹ; ưu tiên ăn nguội.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": "cold",
+          "light_meal_fit": true,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "roll",
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Gỏi cuốn tôm thịt** [Nguồn](https://chinsu.com/blog/goi-cuon-recipe)",
+        "returned": [
+          {
+            "id": "recipe_profile_10",
+            "concept_id": "goi_cuon_tom_thit",
+            "name": "Gỏi cuốn tôm thịt",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_10",
+            "reason": "Main need and all hard constraints supported; no unmet soft preferences.",
+            "candidate": {
+              "id": "recipe_profile_10",
+              "record": {
+                "name_vi": "Gỏi cuốn tôm thịt",
+                "source_fetch_sha256": "46f0ca4fed36773a09c043fe28b8e9aaa304d93203760698798a7dba74c0378e",
+                "split": "unknown",
+                "dish_form": "roll",
+                "source_id": "https://chinsu.com/blog/goi-cuon-recipe",
+                "is_soup": false,
+                "source_url": "https://chinsu.com/blog/goi-cuon-recipe",
+                "vegan": false,
+                "source_dataset": "Reviewed recipe facts",
+                "description": "Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+                "cuisine": "Vietnamese",
+                "language": "vi",
+                "serving_temperature": "room_temperature",
+                "ingredients_complete": false,
+                "source_section": "Introduction; What Is Goi Cuon?; Serving",
+                "evidence_scope": "recipe_version",
+                "recipe_profile_id": "recipe_profile_10",
+                "vegetarian": false,
+                "name_en": "Shrimp and pork summer rolls",
+                "concept_id": "goi_cuon_tom_thit",
+                "id": "recipe_profile_10",
+                "name": "Gỏi cuốn tôm thịt",
+                "entity_type": "dish",
+                "light_meal_fit": true,
+                "source_rights_note": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed."
+              },
+              "document": "Gỏi cuốn tôm thịt | Gỏi cuốn tôm thịt | Shrimp and pork summer rolls | Vietnamese | goi cuon tom thit | shrimp pork summer rolls | Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+              "distance": 0.9699822664260864,
+              "modality": "text",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "text": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.7,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "0": 12,
+          "2": 1,
+          "1": 1
+        },
+        "u_candidates": [],
+        "metrics": {
+          "ndcg_at_3": 0.8262346571285599,
+          "precision_at_3": 0.3333333333333333,
+          "recall_at_3": 0.5,
+          "mrr_at_3": 1.0
+        },
+        "metric_status": "COMPLETE_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-03",
+        "input_type": "image",
+        "status": "retrieval_only",
+        "seconds": 0.9738031999731902,
+        "query": null,
+        "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "image",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 14,
+          "reason": null,
+          "image_form": {
+            "form": "pancake",
+            "scores": {
+              "noodle_soup": 0.26614967572188397,
+              "noodle_dish": 0.31633204038116286,
+              "roll": 0.29778003925620916,
+              "pancake": 0.33717829727597387,
+              "rice": 0.30727021100054414,
+              "sandwich": 0.24773515993980227
+            },
+            "margin": 0.02084625689481101,
+            "prompt_bank_winners": [
+              "pancake",
+              "rice"
+            ],
+            "accepted": true,
+            "minimum_similarity": 0.2,
+            "minimum_margin": 1e-06,
+            "calibrated_probability": false,
+            "nearest_gallery_form": "pancake",
+            "agreement_votes": 2,
+            "removed_ids": [
+              "commons:35190579",
+              "commons:4277475",
+              "commons:10823964",
+              "commons:76066247",
+              "commons:17065497",
+              "commons:89820376",
+              "commons:119843025",
+              "commons:95980795",
+              "commons:10730598",
+              "commons:26890179",
+              "commons:86440425",
+              "commons:3516663",
+              "commons:10730767"
+            ],
+            "retained_ids": [
+              "commons:149678602"
+            ]
+          }
+        },
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Bánh xèo** [Nguồn](https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg)",
+        "returned": [
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "name": "Bánh xèo",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:149678602",
+            "reason": "Folded yellow pancake with exposed filling/greens and plated presentation meets the structural visual need.",
+            "candidate": {
+              "id": "commons:149678602",
+              "record": {
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "name_vi": "Bánh xèo",
+                "source_dataset": "Wikimedia Commons",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+                "source_id": "File:Bánh xèo with pork sausage and shrimp served with various garnishes.jpg",
+                "cuisine": "Vietnamese",
+                "ingredients_complete": false,
+                "split": "unknown",
+                "scope": "Banh xeo; preserve regional and filling variation, exclude banh khot and banh khoai.",
+                "image_path": "data/pilot_commons/images/commons_149678602.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+                "name": "Bánh xèo",
+                "id": "commons:149678602",
+                "description": "Bánh xèo / Banh xeo. Source title explicitly identifies banh xeo with pork sausage and shrimp; this applies only to this pictured variant.",
+                "vegetarian": false,
+                "author": "Ser Amantio di Nicolao",
+                "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg/960px-B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "is_soup": false,
+                "vegan": false,
+                "evidence_scope": "pictured_variant",
+                "name_en": "Banh xeo",
+                "dish_form": "pancake",
+                "entity_type": "dish",
+                "language": "vi",
+                "concept_id": "banh_xeo",
+                "license": "CC BY-SA 4.0"
+              },
+              "document": "Bánh xèo, Banh xeo, banh xeo, Vietnamese sizzling pancake",
+              "distance": 0.37790447473526,
+              "modality": "image",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "image": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "0": 13,
+          "2": 1
+        },
+        "u_candidates": [],
+        "metrics": {
+          "ndcg_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0
+        },
+        "metric_status": "COMPLETE_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-04",
+        "input_type": "image",
+        "status": "retrieval_only",
+        "seconds": 0.25415769999381155,
+        "query": null,
+        "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "image",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 14,
+          "reason": null,
+          "image_form": {
+            "form": "noodle_soup",
+            "scores": {
+              "noodle_soup": 0.319785636008984,
+              "noodle_dish": 0.30196315981307087,
+              "roll": 0.25952147658591596,
+              "pancake": 0.22433428990173793,
+              "rice": 0.23787177776153007,
+              "sandwich": 0.20888362401759686
+            },
+            "margin": 0.01782247619591315,
+            "prompt_bank_winners": [
+              "noodle_soup",
+              "noodle_soup"
+            ],
+            "accepted": true,
+            "minimum_similarity": 0.2,
+            "minimum_margin": 1e-06,
+            "calibrated_probability": false,
+            "nearest_gallery_form": "noodle_soup",
+            "agreement_votes": 3,
+            "removed_ids": [
+              "commons:119843025",
+              "commons:10730767",
+              "commons:35190579",
+              "commons:10823964",
+              "commons:26890179",
+              "commons:149678602",
+              "commons:17065497",
+              "commons:4277475",
+              "commons:86440425"
+            ],
+            "retained_ids": [
+              "commons:76066247",
+              "commons:95980795",
+              "commons:89820376",
+              "commons:10730598",
+              "commons:3516663"
+            ]
+          }
+        },
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Phở gà** [Nguồn](https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg)\n\n2. **Bún bò Huế** [Nguồn](https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg)\n\n3. **Hủ tiếu Nam Vang nước** [Nguồn](https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg)",
+        "returned": [
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "name": "Phở gà",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:76066247",
+            "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+            "candidate": {
+              "id": "commons:76066247",
+              "record": {
+                "cuisine": "Vietnamese",
+                "dish_form": "noodle_soup",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+                "ingredients_complete": false,
+                "language": "vi",
+                "split": "unknown",
+                "source_dataset": "Wikimedia Commons",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "name_vi": "Phở gà",
+                "vegan": false,
+                "is_soup": true,
+                "name": "Phở gà",
+                "scope": "Chicken pho; exclude beef and vegetarian pho.",
+                "image_path": "data/pilot_commons/images/commons_76066247.jpg",
+                "evidence_scope": "pictured_variant",
+                "vegetarian": false,
+                "description": "Phở gà / Chicken pho. Source description identifies chicken pho.",
+                "author": "Nowforever",
+                "id": "commons:76066247",
+                "license": "CC BY-SA 4.0",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Vietnamese_Pho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "source_id": "File:Vietnamese Pho.jpg",
+                "name_en": "Chicken pho",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+                "entity_type": "dish",
+                "concept_id": "pho_ga"
+              },
+              "document": "Phở gà, Chicken pho, pho ga, chicken pho",
+              "distance": 0.20138293504714966,
+              "modality": "image",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "image": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "name": "Bún bò Huế",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:95980795",
+            "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+            "candidate": {
+              "id": "commons:95980795",
+              "record": {
+                "vegetarian": false,
+                "license": "CC BY-SA 4.0",
+                "entity_type": "dish",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_%2820201109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "vegan": false,
+                "evidence_scope": "pictured_variant",
+                "source_id": "File:Bún bò Huế (20201109).jpg",
+                "id": "commons:95980795",
+                "image_path": "data/pilot_commons/images/commons_95980795.jpg",
+                "author": "Baoothersks",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "is_soup": true,
+                "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "dish_form": "noodle_soup",
+                "language": "vi",
+                "name_vi": "Bún bò Huế",
+                "cuisine": "Vietnamese",
+                "name": "Bún bò Huế",
+                "scope": "Hue-style bun bo; exclude generic beef vermicelli and vegetarian variants.",
+                "description": "Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "name_en": "Bun bo Hue",
+                "ingredients_complete": false,
+                "concept_id": "bun_bo_hue",
+                "split": "unknown",
+                "source_dataset": "Wikimedia Commons"
+              },
+              "document": "Bún bò Huế, Bun bo Hue, bun bo hue, Hue beef noodle soup",
+              "distance": 0.21525782346725464,
+              "modality": "image",
+              "fusion_score": 0.9084858065370875,
+              "modality_scores": {
+                "image": 0.9084858065370875
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.9084858065370875,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.4542429032685438,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "name": "Hủ tiếu Nam Vang nước",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:89820376",
+            "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+            "candidate": {
+              "id": "commons:89820376",
+              "record": {
+                "concept_id": "hu_tieu_nam_vang_nuoc",
+                "scope": "Nam Vang hu tieu served as soup; exclude dry hu tieu and other hu tieu styles.",
+                "source_dataset": "Wikimedia Commons",
+                "name_en": "Nam Vang noodle soup",
+                "name": "Hủ tiếu Nam Vang nước",
+                "author": "Phương Huy  ( thảo luận )",
+                "is_soup": true,
+                "source_id": "File:Hủ tiếu Nam vang giò.jpg",
+                "split": "unknown",
+                "ingredients_complete": false,
+                "dish_form": "noodle_soup",
+                "language": "vi",
+                "vegetarian": false,
+                "id": "commons:89820376",
+                "vegan": false,
+                "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "entity_type": "dish",
+                "license": "Public domain (PD-self)",
+                "description": "Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+                "cuisine": "Vietnamese",
+                "evidence_scope": "pictured_variant",
+                "image_path": "data/pilot_commons/images/commons_89820376.jpg",
+                "name_vi": "Hủ tiếu Nam Vang nước",
+                "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+              },
+              "document": "Hủ tiếu Nam Vang nước, Nam Vang noodle soup, hu tieu nam vang, Phnom Penh noodle soup",
+              "distance": 0.26015955209732056,
+              "modality": "image",
+              "fusion_score": 0.6123287956657917,
+              "modality_scores": {
+                "image": 0.6123287956657917
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.6123287956657917,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.30616439783289584,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "2": 5,
+          "0": 8,
+          "U": 1
+        },
+        "u_candidates": [
+          {
+            "concept_id": "bun_cha",
+            "candidate_id": "commons:10730767",
+            "reason": "This source/picture shows meat and sauce but does not verify a noodle portion for this variant."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-05",
+        "input_type": "combined",
+        "status": "retrieval_only",
+        "seconds": 0.1315521000069566,
+        "query": "Gợi ý món có hình thức gần với ảnh này; ưu tiên món nước.",
+        "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": "soup",
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "combined",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 14,
+          "reason": null
+        },
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Hủ tiếu Nam Vang nước** [Nguồn](https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg)\n\n2. **Bún bò Huế** [Nguồn](https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg)\n\n3. **Phở bò** [Nguồn](https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg)",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "name": "Hủ tiếu Nam Vang nước",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:89820376",
+            "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+            "candidate": {
+              "id": "commons:89820376",
+              "record": {
+                "scope": "Nam Vang hu tieu served as soup; exclude dry hu tieu and other hu tieu styles.",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "name_en": "Nam Vang noodle soup",
+                "author": "Phương Huy  ( thảo luận )",
+                "ingredients_complete": false,
+                "evidence_scope": "pictured_variant",
+                "concept_id": "hu_tieu_nam_vang_nuoc",
+                "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "split": "unknown",
+                "name": "Hủ tiếu Nam Vang nước",
+                "name_vi": "Hủ tiếu Nam Vang nước",
+                "image_path": "data/pilot_commons/images/commons_89820376.jpg",
+                "source_dataset": "Wikimedia Commons",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "dish_form": "noodle_soup",
+                "id": "commons:89820376",
+                "source_id": "File:Hủ tiếu Nam vang giò.jpg",
+                "entity_type": "dish",
+                "license": "Public domain (PD-self)",
+                "vegan": false,
+                "description": "Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+                "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+                "language": "vi",
+                "is_soup": true,
+                "cuisine": "Vietnamese",
+                "vegetarian": false
+              },
+              "document": "Hủ tiếu Nam Vang nước | Hủ tiếu Nam Vang nước | Nam Vang noodle soup | Vietnamese | hu tieu nam vang | Phnom Penh noodle soup | meat (giò) | Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+              "distance": 1.2023340463638306,
+              "modality": "text",
+              "fusion_score": 1.9521890193469553,
+              "modality_scores": {
+                "text": 1.0,
+                "image": 0.9521890193469552
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.7,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "name": "Bún bò Huế",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:95980795",
+            "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+            "candidate": {
+              "id": "commons:95980795",
+              "record": {
+                "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_%2820201109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "name": "Bún bò Huế",
+                "scope": "Hue-style bun bo; exclude generic beef vermicelli and vegetarian variants.",
+                "split": "unknown",
+                "cuisine": "Vietnamese",
+                "ingredients_complete": false,
+                "source_id": "File:Bún bò Huế (20201109).jpg",
+                "name_vi": "Bún bò Huế",
+                "dish_form": "noodle_soup",
+                "license": "CC BY-SA 4.0",
+                "name_en": "Bun bo Hue",
+                "source_dataset": "Wikimedia Commons",
+                "evidence_scope": "pictured_variant",
+                "id": "commons:95980795",
+                "concept_id": "bun_bo_hue",
+                "language": "vi",
+                "entity_type": "dish",
+                "vegetarian": false,
+                "description": "Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+                "is_soup": true,
+                "image_path": "data/pilot_commons/images/commons_95980795.jpg",
+                "vegan": false,
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "author": "Baoothersks"
+              },
+              "document": "Bún bò Huế | Bún bò Huế | Bun bo Hue | Vietnamese | bun bo hue | Hue beef noodle soup | beef balls | tendons | Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+              "distance": 1.5645196437835693,
+              "modality": "text",
+              "fusion_score": 1.4876894016562838,
+              "modality_scores": {
+                "text": 0.4954389552036299,
+                "image": 0.992250446452654
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.762062170677481,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5810310853387406,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "name": "Phở bò",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:3516663",
+            "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+            "candidate": {
+              "id": "commons:3516663",
+              "record": {
+                "name": "Phở bò",
+                "dish_form": "noodle_soup",
+                "source_id": "File:Pho-Beef-Noodles-2008.jpg",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pho-Beef-Noodles-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "source_dataset": "Wikimedia Commons",
+                "name_vi": "Phở bò",
+                "id": "commons:3516663",
+                "evidence_scope": "pictured_variant",
+                "split": "unknown",
+                "description": "Vietnamese beef noodle soup. Source title and description identify beef pho.",
+                "author": "Kham Tran  -  www.khamtran.com",
+                "entity_type": "dish",
+                "cuisine": "Vietnamese",
+                "concept_id": "pho_bo",
+                "language": "vi",
+                "vegan": false,
+                "vegetarian": false,
+                "is_soup": true,
+                "name_en": "Beef pho",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+                "license": "CC BY 3.0",
+                "license_url": "https://creativecommons.org/licenses/by/3.0",
+                "ingredients_complete": false,
+                "image_path": "data/pilot_commons/images/commons_3516663.jpg"
+              },
+              "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | beef | Vietnamese beef noodle soup. Source title and description identify beef pho.",
+              "distance": 1.5917960405349731,
+              "modality": "text",
+              "fusion_score": 1.4574401851221706,
+              "modality_scores": {
+                "text": 0.45744018512217066,
+                "image": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.7465671462539587,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5732835731269794,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "2": 5,
+          "1": 3,
+          "U": 1,
+          "0": 5
+        },
+        "u_candidates": [
+          {
+            "concept_id": "bun_cha",
+            "candidate_id": "commons:10730767",
+            "reason": "No variant-specific noodle-portion evidence to decide the proposed main visual need."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-06",
+        "input_type": "combined",
+        "status": "needs_clarification",
+        "seconds": 0.11058169999159873,
+        "query": "Tôi muốn một món khác món trong ảnh, nhưng vẫn là món dạng sợi.",
+        "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "noodle",
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": true
+          }
+        },
+        "image_diagnostics": {
+          "reason": "image_identity_confirmation_required",
+          "suggestions": [
+            {
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "distance": 0.31074970960617065
+            },
+            {
+              "concept_id": "pho_ga",
+              "name": "Phở gà",
+              "distance": 0.38178494572639465
+            },
+            {
+              "concept_id": "cao_lau",
+              "name": "Cao lầu",
+              "distance": 0.3890027105808258
+            }
+          ],
+          "identity_confirmed": false
+        },
+        "user_facing_output": "Hãy xác nhận món trong ảnh để tôi loại đúng món; ảnh gần nhất chưa đủ để kết luận identity. Gợi ý để đối chiếu: Hủ tiếu Nam Vang nước, Phở gà, Cao lầu. Đính kèm lại ảnh, chọn món trong ô xác nhận rồi gửi lại.",
+        "returned": [],
+        "frozen_label_counts": {
+          "2": 7,
+          "0": 6,
+          "U": 1
+        },
+        "u_candidates": [
+          {
+            "concept_id": "bun_cha",
+            "candidate_id": "commons:10730767",
+            "reason": "Candidate concept differs, but source/picture does not independently verify a noodle portion in this pictured variant."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "NEEDS_CONFIRMATION_NOT_A_COMPLETED_RANKING",
+        "outcome": "NEEDS_CONFIRMATION"
+      },
+      {
+        "id": "DEV-07",
+        "input_type": "combined",
+        "status": "no_match",
+        "seconds": 0.12706009999965318,
+        "query": "Gợi ý món có cách trình bày gần ảnh này, nhưng bắt buộc ăn nguội; ưu tiên dạng cuốn.",
+        "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": "roll",
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": "cold",
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "combined",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 0,
+          "reason": "no_image_record_with_required_evidence"
+        },
+        "user_facing_output": "Chưa có phiên bản món có ảnh và đủ evidence cho các điều kiện bắt buộc. Không thể xác nhận chỉ từ ảnh hoặc ghép evidence của phiên bản khác.",
+        "returned": [],
+        "frozen_label_counts": {
+          "0": 12,
+          "U": 2
+        },
+        "u_candidates": [
+          {
+            "concept_id": "goi_cuon_tom_thit",
+            "candidate_id": "commons:26890179",
+            "reason": "Grouped roll presentation is supported, but serving temperature of this photographed variant is unknown."
+          },
+          {
+            "concept_id": "banh_cuon_nhan_thit",
+            "candidate_id": "commons:35190579",
+            "reason": "Grouped roll presentation is supported, but serving temperature of this photographed variant is unknown."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE"
+      },
+      {
+        "id": "DEV-08",
+        "input_type": "text",
+        "status": "retrieval_only",
+        "seconds": 0.06814529999974184,
+        "query": "Chỉ đề xuất món dạng cuốn và bắt buộc được phục vụ nguội.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "roll",
+            "serving_temperature": "cold",
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Gỏi cuốn tôm thịt** [Nguồn](https://chinsu.com/blog/goi-cuon-recipe)",
+        "returned": [
+          {
+            "id": "recipe_profile_10",
+            "concept_id": "goi_cuon_tom_thit",
+            "name": "Gỏi cuốn tôm thịt",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_10",
+            "reason": "Main need and all hard constraints supported; no unmet soft preferences.",
+            "candidate": {
+              "id": "recipe_profile_10",
+              "record": {
+                "cuisine": "Vietnamese",
+                "name_vi": "Gỏi cuốn tôm thịt",
+                "source_url": "https://chinsu.com/blog/goi-cuon-recipe",
+                "is_soup": false,
+                "recipe_profile_id": "recipe_profile_10",
+                "vegan": false,
+                "serving_temperature": "room_temperature",
+                "ingredients_complete": false,
+                "vegetarian": false,
+                "evidence_scope": "recipe_version",
+                "language": "vi",
+                "light_meal_fit": true,
+                "source_id": "https://chinsu.com/blog/goi-cuon-recipe",
+                "source_dataset": "Reviewed recipe facts",
+                "entity_type": "dish",
+                "split": "unknown",
+                "description": "Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+                "concept_id": "goi_cuon_tom_thit",
+                "dish_form": "roll",
+                "name": "Gỏi cuốn tôm thịt",
+                "source_section": "Introduction; What Is Goi Cuon?; Serving",
+                "id": "recipe_profile_10",
+                "source_rights_note": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed.",
+                "name_en": "Shrimp and pork summer rolls",
+                "source_fetch_sha256": "46f0ca4fed36773a09c043fe28b8e9aaa304d93203760698798a7dba74c0378e"
+              },
+              "document": "Gỏi cuốn tôm thịt | Gỏi cuốn tôm thịt | Shrimp and pork summer rolls | Vietnamese | goi cuon tom thit | shrimp pork summer rolls | Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+              "distance": 1.013357162475586,
+              "modality": "text",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "text": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "0": 12,
+          "2": 1,
+          "U": 1
+        },
+        "u_candidates": [
+          {
+            "concept_id": "banh_cuon_nhan_thit",
+            "candidate_id": "commons:35190579",
+            "reason": "Insufficient evidence for main need or hard constraint: served_cold_or_room"
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-09",
+        "input_type": "text",
+        "status": "no_match",
+        "seconds": 0.0620374999998603,
+        "query": "Tôi muốn món nước, bắt buộc được xác nhận là ít cay.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "soup",
+            "serving_temperature": null,
+            "low_spice_confirmed": true,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+        "returned": [],
+        "frozen_label_counts": {
+          "U": 7,
+          "0": 7
+        },
+        "u_candidates": [
+          {
+            "concept_id": "pho_bo",
+            "candidate_id": "recipe_profile_01",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "pho_ga",
+            "candidate_id": "commons:76066247",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "bun_bo_hue",
+            "candidate_id": "recipe_profile_03",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "bun_rieu_cua",
+            "candidate_id": "commons:10730598",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "candidate_id": "commons:89820376",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "mi_quang",
+            "candidate_id": "commons:119843025",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, low_spice_confirmed"
+          },
+          {
+            "concept_id": "cao_lau",
+            "candidate_id": "commons:10823964",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, low_spice_confirmed"
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE"
+      },
+      {
+        "id": "DEV-10",
+        "input_type": "text",
+        "status": "no_match",
+        "seconds": 0.07563279999885708,
+        "query": "Tôi chỉ muốn sushi nigiri; không thay bằng món khác.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": "sushi nigiri",
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+        "returned": [],
+        "frozen_label_counts": {
+          "0": 14
+        },
+        "u_candidates": [],
+        "metrics": null,
+        "metric_status": "NO_POSITIVE_QREL_EVALUATE_ABSTENTION_SEPARATELY",
+        "outcome": "ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH"
+      }
+    ],
+    "full_gallery_diagnostic": [
+      {
+        "id": "DEV-01",
+        "input_type": "text",
+        "status": "retrieval_only",
+        "seconds": 0.07220049999887124,
+        "query": "Tôi muốn một món nước nóng, dạng sợi; ưu tiên vị thanh.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": true,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "soup",
+            "serving_temperature": "hot",
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Phở bò** — ưu tiên chưa xác minh/không đáp ứng: delicate_flavor [Nguồn](https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483)\n\n2. **Bún bò Huế** — ưu tiên chưa xác minh/không đáp ứng: delicate_flavor [Nguồn](https://chinsu.com/blog/bun-bo-hue-recipe)",
+        "returned": [
+          {
+            "id": "recipe_profile_01",
+            "concept_id": "pho_bo",
+            "name": "Phở bò",
+            "label": 1,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_01",
+            "reason": "Main need satisfied; soft preferences unsupported or mismatched: delicate_flavor",
+            "candidate": {
+              "id": "recipe_profile_01",
+              "record": {
+                "entity_type": "dish",
+                "language": "vi",
+                "evidence_scope": "recipe_version",
+                "ingredients_complete": false,
+                "recipe_profile_id": "recipe_profile_01",
+                "dish_form": "noodle_soup",
+                "vegetarian": false,
+                "description": "Phiên bản recipe phở bò: sợi phở với nước dùng nóng, phục vụ ngay. Vị thanh và mức cay chưa được xác nhận.",
+                "name_vi": "Phở bò",
+                "source_section": "Ingredients / Serving; Procedure 4–5",
+                "source_fetch_sha256": "05efb757812cc52fc94be2d4cbfcdfdde5d710cc5b9e189c347f2c1136285637",
+                "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483",
+                "source_id": "https://en.wikibooks.org/w/index.php?title=Cookbook:Ph%E1%BB%9F_B%C3%B2_%28Vietnamese_Beef_Noodle_Soup%29&oldid=4518483",
+                "name": "Phở bò",
+                "vegan": false,
+                "source_dataset": "Reviewed recipe facts",
+                "source_rights_note": "Own factual summary; Wikimedia source attribution retained; no recipe images copied.",
+                "split": "unknown",
+                "name_en": "Beef pho",
+                "concept_id": "pho_bo",
+                "is_soup": true,
+                "cuisine": "Vietnamese",
+                "serving_temperature": "hot",
+                "id": "recipe_profile_01"
+              },
+              "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho bo | beef pho | Phiên bản recipe phở bò: sợi phở với nước dùng nóng, phục vụ ngay. Vị thanh và mức cay chưa được xác nhận.",
+              "distance": 1.1838897466659546,
+              "modality": "text",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "text": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "relaxed",
+              "preference_mismatches": [
+                "delicate_flavor"
+              ]
+            }
+          },
+          {
+            "id": "recipe_profile_03",
+            "concept_id": "bun_bo_hue",
+            "name": "Bún bò Huế",
+            "label": 1,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_03",
+            "reason": "Main need satisfied; soft preferences unsupported or mismatched: delicate_flavor",
+            "candidate": {
+              "id": "recipe_profile_03",
+              "record": {
+                "source_url": "https://chinsu.com/blog/bun-bo-hue-recipe",
+                "entity_type": "dish",
+                "split": "unknown",
+                "source_section": "Ingredients; Step 11: Assemble the Bowl",
+                "name": "Bún bò Huế",
+                "name_vi": "Bún bò Huế",
+                "id": "recipe_profile_03",
+                "name_en": "Bun bo Hue",
+                "cuisine": "Vietnamese",
+                "source_rights_note": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed.",
+                "ingredients_complete": false,
+                "recipe_profile_id": "recipe_profile_03",
+                "concept_id": "bun_bo_hue",
+                "description": "Phiên bản recipe bún bò Huế: bún và nước dùng nóng, phục vụ ngay. Chưa có xác nhận ít cay hoặc vị thanh.",
+                "vegan": false,
+                "is_soup": true,
+                "serving_temperature": "hot",
+                "evidence_scope": "recipe_version",
+                "source_dataset": "Reviewed recipe facts",
+                "dish_form": "noodle_soup",
+                "vegetarian": false,
+                "language": "vi",
+                "source_fetch_sha256": "30897ca31d4be794721ac0fcd7df5b773ee185a80a3a885d727942dbafb7e089",
+                "source_id": "https://chinsu.com/blog/bun-bo-hue-recipe"
+              },
+              "document": "Bún bò Huế | Bún bò Huế | Bun bo Hue | Vietnamese | bun bo hue | Hue beef noodle soup | Phiên bản recipe bún bò Huế: bún và nước dùng nóng, phục vụ ngay. Chưa có xác nhận ít cay hoặc vị thanh.",
+              "distance": 1.2963029146194458,
+              "modality": "text",
+              "fusion_score": 0.0,
+              "modality_scores": {
+                "text": 0.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.0,
+              "name_match": false,
+              "match_type": "relaxed",
+              "preference_mismatches": [
+                "delicate_flavor"
+              ]
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "1": 2,
+          "U": 5,
+          "0": 7
+        },
+        "u_candidates": [
+          {
+            "concept_id": "pho_ga",
+            "candidate_id": "commons:76066247",
+            "reason": "Insufficient evidence for main need or hard constraint: served_hot"
+          },
+          {
+            "concept_id": "bun_rieu_cua",
+            "candidate_id": "commons:10730598",
+            "reason": "Insufficient evidence for main need or hard constraint: served_hot"
+          },
+          {
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "candidate_id": "commons:89820376",
+            "reason": "Insufficient evidence for main need or hard constraint: served_hot"
+          },
+          {
+            "concept_id": "mi_quang",
+            "candidate_id": "commons:119843025",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, served_hot"
+          },
+          {
+            "concept_id": "cao_lau",
+            "candidate_id": "commons:10823964",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, served_hot"
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-02",
+        "input_type": "text",
+        "status": "retrieval_only",
+        "seconds": 0.050990299991099164,
+        "query": "Gợi ý món dạng cuốn cho bữa ăn nhẹ; ưu tiên ăn nguội.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": "cold",
+          "light_meal_fit": true,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "roll",
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Gỏi cuốn tôm thịt** [Nguồn](https://chinsu.com/blog/goi-cuon-recipe)",
+        "returned": [
+          {
+            "id": "recipe_profile_10",
+            "concept_id": "goi_cuon_tom_thit",
+            "name": "Gỏi cuốn tôm thịt",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_10",
+            "reason": "Main need and all hard constraints supported; no unmet soft preferences.",
+            "candidate": {
+              "id": "recipe_profile_10",
+              "record": {
+                "vegetarian": false,
+                "source_id": "https://chinsu.com/blog/goi-cuon-recipe",
+                "entity_type": "dish",
+                "is_soup": false,
+                "recipe_profile_id": "recipe_profile_10",
+                "light_meal_fit": true,
+                "name": "Gỏi cuốn tôm thịt",
+                "source_section": "Introduction; What Is Goi Cuon?; Serving",
+                "cuisine": "Vietnamese",
+                "split": "unknown",
+                "language": "vi",
+                "concept_id": "goi_cuon_tom_thit",
+                "name_en": "Shrimp and pork summer rolls",
+                "id": "recipe_profile_10",
+                "source_dataset": "Reviewed recipe facts",
+                "serving_temperature": "room_temperature",
+                "name_vi": "Gỏi cuốn tôm thịt",
+                "source_rights_note": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed.",
+                "dish_form": "roll",
+                "ingredients_complete": false,
+                "evidence_scope": "recipe_version",
+                "source_url": "https://chinsu.com/blog/goi-cuon-recipe",
+                "vegan": false,
+                "description": "Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+                "source_fetch_sha256": "46f0ca4fed36773a09c043fe28b8e9aaa304d93203760698798a7dba74c0378e"
+              },
+              "document": "Gỏi cuốn tôm thịt | Gỏi cuốn tôm thịt | Shrimp and pork summer rolls | Vietnamese | goi cuon tom thit | shrimp pork summer rolls | Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+              "distance": 0.9699822664260864,
+              "modality": "text",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "text": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.8725802276009935,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.6362901138004968,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "0": 12,
+          "2": 1,
+          "1": 1
+        },
+        "u_candidates": [],
+        "metrics": {
+          "ndcg_at_3": 0.8262346571285599,
+          "precision_at_3": 0.3333333333333333,
+          "recall_at_3": 0.5,
+          "mrr_at_3": 1.0
+        },
+        "metric_status": "COMPLETE_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-03",
+        "input_type": "image",
+        "status": "retrieval_only",
+        "seconds": 0.1983642000122927,
+        "query": null,
+        "query_image": "evaluation/dev10/image_queries/images/dev-03.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "image",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 16,
+          "reason": null,
+          "image_form": {
+            "form": "pancake",
+            "scores": {
+              "noodle_soup": 0.26614967572188397,
+              "noodle_dish": 0.31633204038116286,
+              "roll": 0.29778003925620916,
+              "pancake": 0.33717829727597387,
+              "rice": 0.30727021100054414,
+              "sandwich": 0.24773515993980227
+            },
+            "margin": 0.02084625689481101,
+            "prompt_bank_winners": [
+              "pancake",
+              "rice"
+            ],
+            "accepted": true,
+            "minimum_similarity": 0.2,
+            "minimum_margin": 1e-06,
+            "calibrated_probability": false,
+            "nearest_gallery_form": "pancake",
+            "agreement_votes": 2,
+            "removed_ids": [
+              "commons:35190579",
+              "commons:4277475",
+              "commons:10823964",
+              "commons:76066247",
+              "commons:17065497",
+              "commons:89820376",
+              "commons:119843025",
+              "commons:95980795",
+              "commons:10730598",
+              "commons:26890179",
+              "commons:130623310",
+              "commons:86440425",
+              "commons:3516663",
+              "commons:10730767",
+              "commons:146364392"
+            ],
+            "retained_ids": [
+              "commons:149678602"
+            ]
+          }
+        },
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Bánh xèo** [Nguồn](https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg)",
+        "returned": [
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "name": "Bánh xèo",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:149678602",
+            "reason": "Folded yellow pancake with exposed filling/greens and plated presentation meets the structural visual need.",
+            "candidate": {
+              "id": "commons:149678602",
+              "record": {
+                "entity_type": "dish",
+                "source_id": "File:Bánh xèo with pork sausage and shrimp served with various garnishes.jpg",
+                "source_dataset": "Wikimedia Commons",
+                "split": "unknown",
+                "description": "Bánh xèo / Banh xeo. Source title explicitly identifies banh xeo with pork sausage and shrimp; this applies only to this pictured variant.",
+                "author": "Ser Amantio di Nicolao",
+                "vegetarian": false,
+                "language": "vi",
+                "name_en": "Banh xeo",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "evidence_scope": "pictured_variant",
+                "image_path": "data/pilot_commons/images/commons_149678602.jpg",
+                "name": "Bánh xèo",
+                "concept_id": "banh_xeo",
+                "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+                "dish_form": "pancake",
+                "ingredients_complete": false,
+                "cuisine": "Vietnamese",
+                "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg/960px-B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "license": "CC BY-SA 4.0",
+                "vegan": false,
+                "is_soup": false,
+                "name_vi": "Bánh xèo",
+                "id": "commons:149678602",
+                "scope": "Banh xeo; preserve regional and filling variation, exclude banh khot and banh khoai."
+              },
+              "document": "Bánh xèo, Banh xeo, banh xeo, Vietnamese sizzling pancake",
+              "distance": 0.37790447473526,
+              "modality": "image",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "image": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "0": 13,
+          "2": 1
+        },
+        "u_candidates": [],
+        "metrics": {
+          "ndcg_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0
+        },
+        "metric_status": "COMPLETE_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-04",
+        "input_type": "image",
+        "status": "retrieval_only",
+        "seconds": 0.18126240000128746,
+        "query": null,
+        "query_image": "evaluation/dev10/image_queries/images/dev-04.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "image",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 16,
+          "reason": null,
+          "image_form": {
+            "form": "noodle_soup",
+            "scores": {
+              "noodle_soup": 0.319785636008984,
+              "noodle_dish": 0.30196315981307087,
+              "roll": 0.25952147658591596,
+              "pancake": 0.22433428990173793,
+              "rice": 0.23787177776153007,
+              "sandwich": 0.20888362401759686
+            },
+            "margin": 0.01782247619591315,
+            "prompt_bank_winners": [
+              "noodle_soup",
+              "noodle_soup"
+            ],
+            "accepted": true,
+            "minimum_similarity": 0.2,
+            "minimum_margin": 1e-06,
+            "calibrated_probability": false,
+            "nearest_gallery_form": "noodle_soup",
+            "agreement_votes": 3,
+            "removed_ids": [
+              "commons:119843025",
+              "commons:10730767",
+              "commons:35190579",
+              "commons:10823964",
+              "commons:26890179",
+              "commons:149678602",
+              "commons:17065497",
+              "commons:4277475",
+              "commons:86440425",
+              "commons:146364392"
+            ],
+            "retained_ids": [
+              "commons:76066247",
+              "commons:95980795",
+              "commons:89820376",
+              "commons:130623310",
+              "commons:10730598",
+              "commons:3516663"
+            ]
+          }
+        },
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Phở gà** [Nguồn](https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg)\n\n2. **Bún bò Huế** [Nguồn](https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg)\n\n3. **Hủ tiếu Nam Vang nước** [Nguồn](https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg)",
+        "returned": [
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "name": "Phở gà",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:76066247",
+            "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+            "candidate": {
+              "id": "commons:76066247",
+              "record": {
+                "scope": "Chicken pho; exclude beef and vegetarian pho.",
+                "split": "unknown",
+                "entity_type": "dish",
+                "name_en": "Chicken pho",
+                "author": "Nowforever",
+                "vegan": false,
+                "is_soup": true,
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+                "name_vi": "Phở gà",
+                "cuisine": "Vietnamese",
+                "id": "commons:76066247",
+                "vegetarian": false,
+                "ingredients_complete": false,
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+                "name": "Phở gà",
+                "source_id": "File:Vietnamese Pho.jpg",
+                "language": "vi",
+                "image_path": "data/pilot_commons/images/commons_76066247.jpg",
+                "source_dataset": "Wikimedia Commons",
+                "concept_id": "pho_ga",
+                "description": "Phở gà / Chicken pho. Source description identifies chicken pho.",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Vietnamese_Pho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "evidence_scope": "pictured_variant",
+                "license": "CC BY-SA 4.0",
+                "dish_form": "noodle_soup"
+              },
+              "document": "Phở gà, Chicken pho, pho ga, chicken pho",
+              "distance": 0.20138293504714966,
+              "modality": "image",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "image": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "name": "Bún bò Huế",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:95980795",
+            "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+            "candidate": {
+              "id": "commons:95980795",
+              "record": {
+                "source_dataset": "Wikimedia Commons",
+                "split": "unknown",
+                "dish_form": "noodle_soup",
+                "name_en": "Bun bo Hue",
+                "vegetarian": false,
+                "image_path": "data/pilot_commons/images/commons_95980795.jpg",
+                "is_soup": true,
+                "ingredients_complete": false,
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "entity_type": "dish",
+                "description": "Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+                "name": "Bún bò Huế",
+                "name_vi": "Bún bò Huế",
+                "source_id": "File:Bún bò Huế (20201109).jpg",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_%2820201109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "vegan": false,
+                "license": "CC BY-SA 4.0",
+                "cuisine": "Vietnamese",
+                "id": "commons:95980795",
+                "concept_id": "bun_bo_hue",
+                "author": "Baoothersks",
+                "language": "vi",
+                "scope": "Hue-style bun bo; exclude generic beef vermicelli and vegetarian variants.",
+                "evidence_scope": "pictured_variant"
+              },
+              "document": "Bún bò Huế, Bun bo Hue, bun bo hue, Hue beef noodle soup",
+              "distance": 0.21525782346725464,
+              "modality": "image",
+              "fusion_score": 0.9084858065370875,
+              "modality_scores": {
+                "image": 0.9084858065370875
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.9084858065370875,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.4542429032685438,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "name": "Hủ tiếu Nam Vang nước",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:89820376",
+            "reason": "Broth-noodle bowl with meat and herbs meets the main visual family; exact chicken identity was not requested.",
+            "candidate": {
+              "id": "commons:89820376",
+              "record": {
+                "name": "Hủ tiếu Nam Vang nước",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "license": "Public domain (PD-self)",
+                "vegan": false,
+                "entity_type": "dish",
+                "vegetarian": false,
+                "name_en": "Nam Vang noodle soup",
+                "evidence_scope": "pictured_variant",
+                "dish_form": "noodle_soup",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "language": "vi",
+                "cuisine": "Vietnamese",
+                "description": "Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+                "concept_id": "hu_tieu_nam_vang_nuoc",
+                "scope": "Nam Vang hu tieu served as soup; exclude dry hu tieu and other hu tieu styles.",
+                "is_soup": true,
+                "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+                "source_dataset": "Wikimedia Commons",
+                "id": "commons:89820376",
+                "author": "Phương Huy  ( thảo luận )",
+                "image_path": "data/pilot_commons/images/commons_89820376.jpg",
+                "name_vi": "Hủ tiếu Nam Vang nước",
+                "source_id": "File:Hủ tiếu Nam vang giò.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "split": "unknown",
+                "ingredients_complete": false
+              },
+              "document": "Hủ tiếu Nam Vang nước, Nam Vang noodle soup, hu tieu nam vang, Phnom Penh noodle soup",
+              "distance": 0.26015955209732056,
+              "modality": "image",
+              "fusion_score": 0.6123287956657917,
+              "modality_scores": {
+                "image": 0.6123287956657917
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.6123287956657917,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.30616439783289584,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "2": 5,
+          "0": 8,
+          "U": 1
+        },
+        "u_candidates": [
+          {
+            "concept_id": "bun_cha",
+            "candidate_id": "commons:10730767",
+            "reason": "This source/picture shows meat and sauce but does not verify a noodle portion for this variant."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-05",
+        "input_type": "combined",
+        "status": "retrieval_only",
+        "seconds": 0.13310330000240356,
+        "query": "Gợi ý món có hình thức gần với ảnh này; ưu tiên món nước.",
+        "query_image": "evaluation/dev10/image_queries/images/dev-05.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": "soup",
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "combined",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 16,
+          "reason": null
+        },
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Hủ tiếu Nam Vang nước** [Nguồn](https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg)\n\n2. **Bún bò Huế** [Nguồn](https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg)\n\n3. **Phở bò** [Nguồn](https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg)",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "name": "Hủ tiếu Nam Vang nước",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:89820376",
+            "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+            "candidate": {
+              "id": "commons:89820376",
+              "record": {
+                "license": "Public domain (PD-self)",
+                "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "entity_type": "dish",
+                "language": "vi",
+                "split": "unknown",
+                "source_id": "File:Hủ tiếu Nam vang giò.jpg",
+                "vegetarian": false,
+                "scope": "Nam Vang hu tieu served as soup; exclude dry hu tieu and other hu tieu styles.",
+                "ingredients_complete": false,
+                "author": "Phương Huy  ( thảo luận )",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+                "image_path": "data/pilot_commons/images/commons_89820376.jpg",
+                "id": "commons:89820376",
+                "is_soup": true,
+                "name_vi": "Hủ tiếu Nam Vang nước",
+                "concept_id": "hu_tieu_nam_vang_nuoc",
+                "vegan": false,
+                "source_dataset": "Wikimedia Commons",
+                "dish_form": "noodle_soup",
+                "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+                "name": "Hủ tiếu Nam Vang nước",
+                "name_en": "Nam Vang noodle soup",
+                "evidence_scope": "pictured_variant",
+                "description": "Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+                "cuisine": "Vietnamese"
+              },
+              "document": "Hủ tiếu Nam Vang nước | Hủ tiếu Nam Vang nước | Nam Vang noodle soup | Vietnamese | hu tieu nam vang | Phnom Penh noodle soup | meat (giò) | Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+              "distance": 1.2023340463638306,
+              "modality": "text",
+              "fusion_score": 1.9676757680822994,
+              "modality_scores": {
+                "text": 1.0,
+                "image": 0.9676757680822994
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.7,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "name": "Bún bò Huế",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "commons:95980795",
+            "reason": "Noodles, meat/greens and bowl layout meet the visual need; soup preference is supported.",
+            "candidate": {
+              "id": "commons:95980795",
+              "record": {
+                "evidence_scope": "pictured_variant",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "description": "Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+                "cuisine": "Vietnamese",
+                "vegetarian": false,
+                "dish_form": "noodle_soup",
+                "source_id": "File:Bún bò Huế (20201109).jpg",
+                "author": "Baoothersks",
+                "ingredients_complete": false,
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_%2820201109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "language": "vi",
+                "source_dataset": "Wikimedia Commons",
+                "vegan": false,
+                "scope": "Hue-style bun bo; exclude generic beef vermicelli and vegetarian variants.",
+                "name_vi": "Bún bò Huế",
+                "concept_id": "bun_bo_hue",
+                "name": "Bún bò Huế",
+                "image_path": "data/pilot_commons/images/commons_95980795.jpg",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "license": "CC BY-SA 4.0",
+                "name_en": "Bun bo Hue",
+                "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+                "is_soup": true,
+                "entity_type": "dish",
+                "id": "commons:95980795",
+                "split": "unknown"
+              },
+              "document": "Bún bò Huế | Bún bò Huế | Bun bo Hue | Vietnamese | bun bo hue | Hue beef noodle soup | beef balls | tendons | Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+              "distance": 1.5645196437835693,
+              "modality": "text",
+              "fusion_score": 1.4901996071981818,
+              "modality_scores": {
+                "text": 0.4954389552036299,
+                "image": 0.9947606519945519
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.7573400208361224,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5786700104180612,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          },
+          {
+            "id": "commons:130623310",
+            "concept_id": "pho_bo",
+            "name": "Phở bò",
+            "label": null,
+            "judgment_status": "UNJUDGED_VARIANT",
+            "expected_representative_id": "commons:3516663",
+            "reason": "Returned variant is not the frozen representative; no label transfer or post-ranking relabel.",
+            "candidate": {
+              "id": "commons:130623310",
+              "record": {
+                "author": "Andy Li",
+                "name_en": "Beef pho",
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Beef_Pho_%28M%29_-_Milk_No_Sugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "entity_type": "dish",
+                "cuisine": "Vietnamese",
+                "vegan": false,
+                "image_path": "data/pilot_commons/images/commons_130623310.jpg",
+                "source_dataset": "Wikimedia Commons",
+                "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "description": "Vietnamese beef noodle soup. Source title identifies beef pho.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+                "split": "unknown",
+                "evidence_scope": "pictured_variant",
+                "name_vi": "Phở bò",
+                "name": "Phở bò",
+                "dietary_evidence": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
+                "source_id": "File:Beef Pho (M) - Milk No Sugar.jpg",
+                "language": "vi",
+                "is_soup": true,
+                "id": "commons:130623310",
+                "concept_id": "pho_bo",
+                "vegetarian": false,
+                "license": "CC0",
+                "ingredients_complete": false,
+                "dish_form": "noodle_soup"
+              },
+              "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | beef | Vietnamese beef noodle soup. Source title identifies beef pho.",
+              "distance": 1.5798054933547974,
+              "modality": "text",
+              "fusion_score": 1.470071725104776,
+              "modality_scores": {
+                "text": 0.4741442259675561,
+                "image": 0.9959274991372198
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 0.747110753179377,
+                "dish": 0.0,
+                "preference": 1.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5735553765896886,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "2": 5,
+          "1": 3,
+          "U": 1,
+          "0": 5
+        },
+        "u_candidates": [
+          {
+            "concept_id": "bun_cha",
+            "candidate_id": "commons:10730767",
+            "reason": "No variant-specific noodle-portion evidence to decide the proposed main visual need."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "UNJUDGED_RETURNED_VARIANT",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-06",
+        "input_type": "combined",
+        "status": "needs_clarification",
+        "seconds": 0.1357858999981545,
+        "query": "Tôi muốn một món khác món trong ảnh, nhưng vẫn là món dạng sợi.",
+        "query_image": "evaluation/dev10/image_queries/images/dev-06.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "noodle",
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": true
+          }
+        },
+        "image_diagnostics": {
+          "reason": "image_identity_confirmation_required",
+          "suggestions": [
+            {
+              "concept_id": "hu_tieu_nam_vang_nuoc",
+              "name": "Hủ tiếu Nam Vang nước",
+              "distance": 0.31074970960617065
+            },
+            {
+              "concept_id": "pho_ga",
+              "name": "Phở gà",
+              "distance": 0.38178494572639465
+            },
+            {
+              "concept_id": "cao_lau",
+              "name": "Cao lầu",
+              "distance": 0.3890027105808258
+            }
+          ],
+          "identity_confirmed": false
+        },
+        "user_facing_output": "Hãy xác nhận món trong ảnh để tôi loại đúng món; ảnh gần nhất chưa đủ để kết luận identity. Gợi ý để đối chiếu: Hủ tiếu Nam Vang nước, Phở gà, Cao lầu. Đính kèm lại ảnh, chọn món trong ô xác nhận rồi gửi lại.",
+        "returned": [],
+        "frozen_label_counts": {
+          "2": 7,
+          "0": 6,
+          "U": 1
+        },
+        "u_candidates": [
+          {
+            "concept_id": "bun_cha",
+            "candidate_id": "commons:10730767",
+            "reason": "Candidate concept differs, but source/picture does not independently verify a noodle portion in this pictured variant."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "NEEDS_CONFIRMATION_NOT_A_COMPLETED_RANKING",
+        "outcome": "NEEDS_CONFIRMATION"
+      },
+      {
+        "id": "DEV-07",
+        "input_type": "combined",
+        "status": "no_match",
+        "seconds": 0.1252939999976661,
+        "query": "Gợi ý món có cách trình bày gần ảnh này, nhưng bắt buộc ăn nguội; ưu tiên dạng cuốn.",
+        "query_image": "evaluation/dev10/image_queries/images/dev-07.jpg",
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": "roll",
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": "cold",
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {
+          "input_type": "combined",
+          "visual_evidence_scope": "same_image_record",
+          "image_candidates": 0,
+          "reason": "no_image_record_with_required_evidence"
+        },
+        "user_facing_output": "Chưa có phiên bản món có ảnh và đủ evidence cho các điều kiện bắt buộc. Không thể xác nhận chỉ từ ảnh hoặc ghép evidence của phiên bản khác.",
+        "returned": [],
+        "frozen_label_counts": {
+          "0": 12,
+          "U": 2
+        },
+        "u_candidates": [
+          {
+            "concept_id": "goi_cuon_tom_thit",
+            "candidate_id": "commons:26890179",
+            "reason": "Grouped roll presentation is supported, but serving temperature of this photographed variant is unknown."
+          },
+          {
+            "concept_id": "banh_cuon_nhan_thit",
+            "candidate_id": "commons:35190579",
+            "reason": "Grouped roll presentation is supported, but serving temperature of this photographed variant is unknown."
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE"
+      },
+      {
+        "id": "DEV-08",
+        "input_type": "text",
+        "status": "retrieval_only",
+        "seconds": 0.05619390000356361,
+        "query": "Chỉ đề xuất món dạng cuốn và bắt buộc được phục vụ nguội.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "roll",
+            "serving_temperature": "cold",
+            "low_spice_confirmed": null,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Gỏi cuốn tôm thịt** [Nguồn](https://chinsu.com/blog/goi-cuon-recipe)",
+        "returned": [
+          {
+            "id": "recipe_profile_10",
+            "concept_id": "goi_cuon_tom_thit",
+            "name": "Gỏi cuốn tôm thịt",
+            "label": 2,
+            "judgment_status": "FROZEN_VARIANT",
+            "expected_representative_id": "recipe_profile_10",
+            "reason": "Main need and all hard constraints supported; no unmet soft preferences.",
+            "candidate": {
+              "id": "recipe_profile_10",
+              "record": {
+                "dish_form": "roll",
+                "entity_type": "dish",
+                "concept_id": "goi_cuon_tom_thit",
+                "cuisine": "Vietnamese",
+                "ingredients_complete": false,
+                "source_section": "Introduction; What Is Goi Cuon?; Serving",
+                "recipe_profile_id": "recipe_profile_10",
+                "name": "Gỏi cuốn tôm thịt",
+                "vegetarian": false,
+                "evidence_scope": "recipe_version",
+                "name_vi": "Gỏi cuốn tôm thịt",
+                "name_en": "Shrimp and pork summer rolls",
+                "source_rights_note": "Own factual assertions/paraphrase and link only; no article prose, steps or images redistributed.",
+                "light_meal_fit": true,
+                "description": "Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+                "source_id": "https://chinsu.com/blog/goi-cuon-recipe",
+                "vegan": false,
+                "is_soup": false,
+                "source_url": "https://chinsu.com/blog/goi-cuon-recipe",
+                "split": "unknown",
+                "serving_temperature": "room_temperature",
+                "language": "vi",
+                "id": "recipe_profile_10",
+                "source_dataset": "Reviewed recipe facts",
+                "source_fetch_sha256": "46f0ca4fed36773a09c043fe28b8e9aaa304d93203760698798a7dba74c0378e"
+              },
+              "document": "Gỏi cuốn tôm thịt | Gỏi cuốn tôm thịt | Shrimp and pork summer rolls | Vietnamese | goi cuon tom thit | shrimp pork summer rolls | Phiên bản recipe gỏi cuốn có tôm và thịt heo: dạng cuốn, phục vụ nhiệt độ phòng, dùng làm bữa nhẹ.",
+              "distance": 1.013357162475586,
+              "modality": "text",
+              "fusion_score": 1.0,
+              "modality_scores": {
+                "text": 1.0
+              },
+              "dietary_unknown": [],
+              "ranking_components": {
+                "semantic": 1.0,
+                "dish": 0.0,
+                "preference": 0.0,
+                "review": 0.0
+              },
+              "ranking_score": 0.5,
+              "name_match": false,
+              "match_type": "exact",
+              "preference_mismatches": []
+            }
+          }
+        ],
+        "frozen_label_counts": {
+          "0": 12,
+          "2": 1,
+          "U": 1
+        },
+        "u_candidates": [
+          {
+            "concept_id": "banh_cuon_nhan_thit",
+            "candidate_id": "commons:35190579",
+            "reason": "Insufficient evidence for main need or hard constraint: served_cold_or_room"
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "RETURNED_RANKING"
+      },
+      {
+        "id": "DEV-09",
+        "input_type": "text",
+        "status": "no_match",
+        "seconds": 0.06400009998469613,
+        "query": "Tôi muốn món nước, bắt buộc được xác nhận là ít cay.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": "soup",
+            "serving_temperature": null,
+            "low_spice_confirmed": true,
+            "requested_dish": null,
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+        "returned": [],
+        "frozen_label_counts": {
+          "U": 7,
+          "0": 7
+        },
+        "u_candidates": [
+          {
+            "concept_id": "pho_bo",
+            "candidate_id": "recipe_profile_01",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "pho_ga",
+            "candidate_id": "commons:76066247",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "bun_bo_hue",
+            "candidate_id": "recipe_profile_03",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "bun_rieu_cua",
+            "candidate_id": "commons:10730598",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "candidate_id": "commons:89820376",
+            "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed"
+          },
+          {
+            "concept_id": "mi_quang",
+            "candidate_id": "commons:119843025",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, low_spice_confirmed"
+          },
+          {
+            "concept_id": "cao_lau",
+            "candidate_id": "commons:10823964",
+            "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, low_spice_confirmed"
+          }
+        ],
+        "metrics": null,
+        "metric_status": "U_IN_FROZEN_QRELS",
+        "outcome": "ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE"
+      },
+      {
+        "id": "DEV-10",
+        "input_type": "text",
+        "status": "no_match",
+        "seconds": 0.05396640000981279,
+        "query": "Tôi chỉ muốn sushi nigiri; không thay bằng món khác.",
+        "query_image": null,
+        "confirmed_image_concept": null,
+        "effective_preferences": {
+          "cuisine": [],
+          "budget": null,
+          "atmosphere": [],
+          "dietary_preferences": [],
+          "location": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "light_meal_fit": null,
+          "delicate_flavor": null,
+          "strict_constraints": {
+            "cuisine": null,
+            "budget": null,
+            "price": null,
+            "location": null,
+            "dietary_preferences": null,
+            "dish_form": null,
+            "serving_temperature": null,
+            "low_spice_confirmed": null,
+            "requested_dish": "sushi nigiri",
+            "different_from_image": null
+          }
+        },
+        "image_diagnostics": {},
+        "user_facing_output": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+        "returned": [],
+        "frozen_label_counts": {
+          "0": 14
+        },
+        "u_candidates": [],
+        "metrics": null,
+        "metric_status": "NO_POSITIVE_QREL_EVALUATE_ABSTENTION_SEPARATELY",
+        "outcome": "ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH"
+      }
+    ]
+  },
+  "confirmation_control": {
+    "id": "DEV-06-CONFIRMATION-CONTROL",
+    "included_in_main_results": false,
+    "confirmation_source": "Evaluation query identity supplied for control, not a new real-user confirmation or automatic classification.",
+    "status": "retrieval_only",
+    "returned": [
+      {
+        "id": "commons:89820376",
+        "concept_id": "hu_tieu_nam_vang_nuoc",
+        "name": "Hủ tiếu Nam Vang nước",
+        "label": 2,
+        "judgment_status": "FROZEN_VARIANT",
+        "expected_representative_id": "commons:89820376",
+        "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+        "candidate": {
+          "id": "commons:89820376",
+          "record": {
+            "dietary_evidence": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+            "evidence_scope": "pictured_variant",
+            "is_soup": true,
+            "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+            "license": "Public domain (PD-self)",
+            "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+            "vegetarian": false,
+            "split": "unknown",
+            "ingredients_complete": false,
+            "description": "Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+            "name": "Hủ tiếu Nam Vang nước",
+            "scope": "Nam Vang hu tieu served as soup; exclude dry hu tieu and other hu tieu styles.",
+            "cuisine": "Vietnamese",
+            "dish_form": "noodle_soup",
+            "vegan": false,
+            "language": "vi",
+            "name_vi": "Hủ tiếu Nam Vang nước",
+            "name_en": "Nam Vang noodle soup",
+            "id": "commons:89820376",
+            "author": "Phương Huy  ( thảo luận )",
+            "source_id": "File:Hủ tiếu Nam vang giò.jpg",
+            "source_dataset": "Wikimedia Commons",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "entity_type": "dish",
+            "image_path": "data/pilot_commons/images/commons_89820376.jpg"
+          },
+          "document": "Hủ tiếu Nam Vang nước | Hủ tiếu Nam Vang nước | Nam Vang noodle soup | Vietnamese | hu tieu nam vang | Phnom Penh noodle soup | meat (giò) | Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+          "distance": 1.3501132726669312,
+          "modality": "text",
+          "fusion_score": 2.0,
+          "modality_scores": {
+            "text": 1.0,
+            "image": 1.0
+          },
+          "dietary_unknown": [],
+          "ranking_components": {
+            "semantic": 1.0,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.5,
+          "name_match": false,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      },
+      {
+        "id": "commons:3516663",
+        "concept_id": "pho_bo",
+        "name": "Phở bò",
+        "label": 2,
+        "judgment_status": "FROZEN_VARIANT",
+        "expected_representative_id": "commons:3516663",
+        "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+        "candidate": {
+          "id": "commons:3516663",
+          "record": {
+            "name_en": "Beef pho",
+            "is_soup": true,
+            "cuisine": "Vietnamese",
+            "source_dataset": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+            "source_id": "File:Pho-Beef-Noodles-2008.jpg",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "author": "Kham Tran  -  www.khamtran.com",
+            "name_vi": "Phở bò",
+            "ingredients_complete": false,
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pho-Beef-Noodles-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "evidence_scope": "pictured_variant",
+            "image_path": "data/pilot_commons/images/commons_3516663.jpg",
+            "vegan": false,
+            "license": "CC BY 3.0",
+            "name": "Phở bò",
+            "concept_id": "pho_bo",
+            "id": "commons:3516663",
+            "dietary_evidence": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+            "language": "vi",
+            "description": "Vietnamese beef noodle soup. Source title and description identify beef pho.",
+            "dish_form": "noodle_soup",
+            "split": "unknown",
+            "vegetarian": false,
+            "entity_type": "dish"
+          },
+          "document": "Phở bò | Phở bò | Beef pho | Vietnamese | pho_bo | Beef pho | beef | Vietnamese beef noodle soup. Source title and description identify beef pho.",
+          "distance": 1.4739103317260742,
+          "modality": "text",
+          "fusion_score": 1.4444309999367546,
+          "modality_scores": {
+            "text": 0.7199858062974848,
+            "image": 0.7244451936392698
+          },
+          "dietary_unknown": [],
+          "ranking_components": {
+            "semantic": 0.7222154999683773,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.36110774998418865,
+          "name_match": false,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      },
+      {
+        "id": "commons:10823964",
+        "concept_id": "cao_lau",
+        "name": "Cao lầu",
+        "label": 2,
+        "judgment_status": "FROZEN_VARIANT",
+        "expected_representative_id": "commons:10823964",
+        "reason": "Source/visible evidence supports a noodle dish and candidate identity differs from query pho_ga.",
+        "candidate": {
+          "id": "commons:10823964",
+          "record": {
+            "scope": "Cao lau; exclude Mi Quang and generic Hoi An noodles.",
+            "name_en": "Cao lau",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cao_L%E1%BA%A7u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "vegetarian": false,
+            "author": "Charles Haynes",
+            "name": "Cao lầu",
+            "id": "commons:10823964",
+            "cuisine": "Vietnamese",
+            "license": "CC BY-SA 2.0",
+            "split": "unknown",
+            "concept_id": "cao_lau",
+            "language": "vi",
+            "ingredients_complete": false,
+            "image_path": "data/pilot_commons/images/commons_10823964.jpg",
+            "description": "Cao lầu / Cao lau. Source title identifies Cao Lau; description explicitly identifies pork.",
+            "source_dataset": "Wikimedia Commons",
+            "dietary_evidence": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg",
+            "dish_form": "noodle_dish",
+            "entity_type": "dish",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg",
+            "vegan": false,
+            "source_id": "File:Cao Lầu.jpg",
+            "name_vi": "Cao lầu",
+            "evidence_scope": "pictured_variant",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+          },
+          "document": "Cao lầu | Cao lầu | Cao lau | Vietnamese | cao lau | Hoi An cao lau noodles | pork | Cao lầu / Cao lau. Source title identifies Cao Lau; description explicitly identifies pork.",
+          "distance": 1.6681785583496094,
+          "modality": "text",
+          "fusion_score": 1.1179669223670166,
+          "modality_scores": {
+            "text": 0.28057423017903643,
+            "image": 0.8373926921879802
+          },
+          "dietary_unknown": [],
+          "ranking_components": {
+            "semantic": 0.5589834611835083,
+            "dish": 0.0,
+            "preference": 0.0,
+            "review": 0.0
+          },
+          "ranking_score": 0.27949173059175414,
+          "name_match": false,
+          "match_type": "exact",
+          "preference_mismatches": []
+        }
+      }
+    ]
+  },
+  "separate_recipe_label": {
+    "status": "USER_APPROVED_TO_KEEP_SEPARATE",
+    "case_id": "DEV-07",
+    "candidate_id": "recipe_profile_10",
+    "concept_id": "goi_cuon_tom_thit",
+    "label": 2,
+    "candidate_scope": "recipe pre-rolled serving option; written source presentation",
+    "included_in_main_qrels": false,
+    "included_in_main_metrics": false,
+    "evidence": {
+      "id": "DEV07-R10-PRESENTATION",
+      "checked_at_utc": "2026-12-14T02:17:38.708378+00:00",
+      "source_url": "https://chinsu.com/blog/goi-cuon-recipe",
+      "source_fetch_sha256": "1505215c499386f2cf1aa0656cee0818c4697c25c62ef635f58e19869f6cf2b1",
+      "record_reference": "recipe_profile_10",
+      "scope": "pre-rolled serving option of this recipe, not any Commons photograph",
+      "assertions": [
+        {
+          "attribute": "serving_temperature",
+          "value": "room_temperature",
+          "section": "Recipe overview / recipe card"
+        },
+        {
+          "attribute": "dish_form",
+          "value": "roll",
+          "section": "Step 7"
+        },
+        {
+          "attribute": "visible_filling",
+          "value": "shrimp placed near outer wrapper",
+          "section": "Step 7"
+        },
+        {
+          "attribute": "serving_arrangement",
+          "value": "pre-rolled option; long rolls may be cut in half; individual sauce bowls",
+          "section": "Assembly and serving"
+        }
+      ],
+      "evidence_type": "written primary-source recipe presentation",
+      "source_image_url": "https://s3-hcmc02.higiocloud.vn/chinsu/serving_goi_cuon_with_peanut_sauce_9ab723cffa.jpg",
+      "source_image_pixels_verified": false,
+      "source_image_redistribution_license": "not established",
+      "source_image_downloaded": false,
+      "source_image_indexed": false,
+      "photo_temperature_transfer_allowed": false,
+      "rights": "Independently worded factual assertions and citations only; no article prose, recipe steps/quantities or article images copied.",
+      "closes": "Same-recipe written evidence for form, serving arrangement and room-temperature service.",
+      "remaining": "No licensed, verified same-version image is linked in the production index; existing Commons photo temperature remains unknown.",
+      "proposed_recipe_label": {
+        "case_id": "DEV-07",
+        "label": 2,
+        "status": "CONDITIONAL_SCOPE_PROPOSAL_NOT_APPROVED",
+        "condition": "Approve written presentation evidence and the pre-rolled recipe serving option as the candidate representation; this does not label the Commons photo 2."
+      }
+    }
+  },
+  "summary": {
+    "cases_attempted": 10,
+    "returned_ranking_cases": 6,
+    "needs_confirmation": [
+      "DEV-06"
+    ],
+    "evidence_abstentions": [
+      "DEV-07",
+      "DEV-09"
+    ],
+    "verified_no_match": [
+      "DEV-10"
+    ],
+    "all_qrel_counts": {
+      "0": 96,
+      "2": 20,
+      "1": 6,
+      "U": 18
+    },
+    "returned_label_counts": {
+      "1": 2,
+      "2": 9
+    },
+    "full_ranking_metrics_available_for": [
+      "DEV-02",
+      "DEV-03"
+    ],
+    "aggregate_metric": null,
+    "aggregate_exclusion": "U in frozen qrels and DEV-06 clarification; no average pretending all ten have complete ranked outcomes."
+  }
+}

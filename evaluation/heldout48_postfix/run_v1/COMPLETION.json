@@ -1,0 +1,17 @@
+{
+  "exit_code": 0,
+  "elapsed_parent_seconds": 44.74224230000982,
+  "completed_utc": "2026-12-14T18:13:46.426173+00:00",
+  "temporary_index_removed": true,
+  "original_inputs_verified": 363,
+  "artifacts_sha256": {
+    "ATTEMPT.json": "77f4e83f9532b6dc99dbd5df68a83aa35ebcd9092745e170b86b588f84611a76",
+    "content_review_key.json": "d9095992181bc6b39081a2e0105462b4766e77636c16c48685637541d6945934",
+    "content_review_packet.json": "7e2b0547c0f8b3c956ec7ab7c428b2a8de139e6aaf781a4f44fcb4f565f99301",
+    "execution.log": "3bc21e0c1c41984ad5378b5e8c69f5f0d26b47406e3d2eb78ba5c47743c3fa94",
+    "observations.jsonl": "51f680eb669d41a43d9aa159ca53df29a3db525028e26898a36d69176025b568",
+    "representations.json": "1236bdc730a72a4fcd21817185f1b3e74a13089771470466ae3864d2e3fa76c5",
+    "results.json": "f8fd9f999fda54a2579a26fd27c673d0eacde8388b6d554c51dc40175040fce2",
+    "setup.json": "47646cbb7692fbcfc80dd3b707bc8793437802336bb5bf29f80192f434eafbc7"
+  }
+}

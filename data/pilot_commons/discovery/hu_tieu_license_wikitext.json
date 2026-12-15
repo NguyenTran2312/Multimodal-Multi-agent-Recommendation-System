@@ -1,0 +1,28 @@
+{
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&pageids=89820376&prop=revisions&rvprop=ids%7Ccontent&rvslots=main",
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "89820376": {
+          "pageid": 89820376,
+          "ns": 6,
+          "title": "File:Hủ tiếu Nam vang giò.jpg",
+          "revisions": [
+            {
+              "revid": 1288672231,
+              "parentid": 1265913486,
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "<!--This file was moved here using FileImporter from https://vi.wikipedia.org/wiki/Tập_tin:Hủ_tiếu_Nam_vang_giò.jpg-->\n== {{int:filedesc}} ==\n{{Information\n|Description        = {{vi|Hủ tiếu Nam vang giò}}\n|Source          = {{own}} \n|Date           = \n|Author        = [[:vi:User:Phương Huy|Phương Huy]] ([[:vi:User talk:Phương Huy|thảo luận]])\n|Other_versions = \n}}\n\n== {{int:license-header}} ==\n{{PD-self}}\n\n[[Category:Kuy teav]]\n[[Category:Hủ tiếu]]\n[[Category:Photos uploaded by User:Phương Huy]]"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

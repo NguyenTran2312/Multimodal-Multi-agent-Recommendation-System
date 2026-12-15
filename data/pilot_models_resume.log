@@ -1,0 +1,15 @@
+Downloading configured model sentence-transformers/all-MiniLM-L6-v2 at 1110a243fdf4706b3f48f1d95db1a4f5529b4d41 (model.safetensors)
+
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]
+Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 560.70it/s]
+Downloading configured model openai/clip-vit-base-patch32 at 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268 (pytorch_model.bin)
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 837.06it/s]
+Resuming verified-source model transfer at 461373440/605247071 bytes
+Transferred 494927872/605247071 bytes
+Transferred 528482304/605247071 bytes
+Transferred 562036736/605247071 bytes
+Transferred 592664159/605247071 bytes
+Transferred 605247071/605247071 bytes
+Both configured models cached locally.

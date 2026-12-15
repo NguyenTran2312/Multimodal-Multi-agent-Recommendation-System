@@ -1,0 +1,107 @@
+........................................................FFFFF..FFFFF..   [100%]
+================================== FAILURES ===================================
+_ test_negated_allergen_need_does_not_become_a_restriction[I don't need an almond-free meal.] _
+tests\test_dev_robustness.py:177: in test_negated_allergen_need_does_not_become_a_restriction
+    assert resolve_dish_preferences(query,UserPreferences()).strict_constraints.allergen_free is None
+E   assert ['almond'] is None
+E    +  where ['almond'] = StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...serving=None, price_limit_inclusive=None, allergen_free=['almond'], verified_pickup_address=None, pickup_location=None).allergen_free
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...serving=None, price_limit_inclusive=None, allergen_free=['almond'], verified_pickup_address=None, pickup_location=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...erving=None, price_limit_inclusive=None, allergen_free=['almond'], verified_pickup_address=None, pickup_location=None)).strict_constraints
+E    +      where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...erving=None, price_limit_inclusive=None, allergen_free=['almond'], verified_pickup_address=None, pickup_location=None)) = resolve_dish_preferences("I don't need an almond-free meal.", UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)))
+E    +        where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = UserPreferences()
+_ test_negated_allergen_need_does_not_become_a_restriction[Not a soy-free dish; recommend lunch.] _
+tests\test_dev_robustness.py:177: in test_negated_allergen_need_does_not_become_a_restriction
+    assert resolve_dish_preferences(query,UserPreferences()).strict_constraints.allergen_free is None
+E   AssertionError: assert ['soy'] is None
+E    +  where ['soy'] = StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...er_serving=None, price_limit_inclusive=None, allergen_free=['soy'], verified_pickup_address=None, pickup_location=None).allergen_free
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...er_serving=None, price_limit_inclusive=None, allergen_free=['soy'], verified_pickup_address=None, pickup_location=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...r_serving=None, price_limit_inclusive=None, allergen_free=['soy'], verified_pickup_address=None, pickup_location=None)).strict_constraints
+E    +      where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving...r_serving=None, price_limit_inclusive=None, allergen_free=['soy'], verified_pickup_address=None, pickup_location=None)) = resolve_dish_preferences('Not a soy-free dish; recommend lunch.', UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)))
+E    +        where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = UserPreferences()
+____ test_hard_protein_requirement_is_not_lost_to_trailing_soft_preference ____
+tests\test_dev_robustness.py:182: in test_hard_protein_requirement_is_not_lost_to_trailing_soft_preference
+    assert resolve_dish_preferences(query,UserPreferences()).strict_constraints.min_protein_g_per_serving==38.
+E   AssertionError: assert None == 38.0
+E    +  where None = StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...d_per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None).min_protein_g_per_serving
+E    +    where StrictConstraints(cuisine=None, budget=None, price=None, location=None, dietary_preferences=None, dish_form=None, serv...d_per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None) = UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)).strict_constraints
+E    +      where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = resolve_dish_preferences('A meal with at least 38 g protein per serving, preferably warm.', UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)))
+E    +        where UserPreferences(cuisine=[], budget=None, atmosphere=[], dietary_preferences=[], location=None, dish_form=None, serving..._per_serving=None, price_limit_inclusive=None, allergen_free=None, verified_pickup_address=None, pickup_location=None)) = UserPreferences()
+_ test_unsupported_numeric_units_do_not_silently_drop_a_hard_requirement[A dish with at least 30 g protein per 100 g.] _
+tests\test_dev_robustness.py:192: in test_unsupported_numeric_units_do_not_silently_drop_a_hard_requirement
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+_ test_unsupported_numeric_units_do_not_silently_drop_a_hard_requirement[A dish costing under 12 USD per serving.] _
+tests\test_dev_robustness.py:192: in test_unsupported_numeric_units_do_not_silently_drop_a_hard_requirement
+    assert result['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+___ test_explicit_conflicting_allergen_ingredient_overrides_free_assertion ____
+tests\test_dev_robustness.py:212: in test_explicit_conflicting_allergen_ingredient_overrides_free_assertion
+    assert not result['candidates'] and result['status']=='no_match'
+E   AssertionError: assert (not [{'id': 'verified', 'distance': 0.1, 'document': 'Synthetic fixture', 'modality': 'text', ...}])
+___ test_invalid_pickup_metadata_is_unknown_not_a_verified_address[change0] ___
+tests\test_dev_robustness.py:219: in test_invalid_pickup_metadata_is_unknown_not_a_verified_address
+    assert runtime(Store([good])).recommend('Food with a verified pickup address in District 8.')['status']=='insufficient_evidence'
+E   AssertionError: assert 'retrieval_only' == 'insufficient_evidence'
+E     
+E     - insufficient_evidence
+E     + retrieval_only
+___ test_invalid_pickup_metadata_is_unknown_not_a_verified_address[change1] ___
+tests\test_dev_robustness.py:33: in <lambda>
+    retrieve=lambda q,p,**kw: retrieve_candidates(store,q,p,**kw),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\ui\chatbot.py:254: in retrieve_candidates
+    fused = filter_evidence_candidates(fused, strict, query)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\retrieval\request_policy.py:175: in filter_evidence_candidates
+    statuses = [evidence_status(candidate.get('record') or {}, str(candidate['id']), key, strict) for key in required]
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\retrieval\request_policy.py:165: in evidence_status
+    return not wanted or _location(wanted) == _location(actual)
+                                              ^^^^^^^^^^^^^^^^^
+src\retrieval\request_policy.py:137: in _location
+    return re.sub(r'\bquan\s+(\d+)\b', r'district \1', plain(value))
+                                                       ^^^^^^^^^^^^
+src\retrieval\request_policy.py:14: in plain
+    text = unicodedata.normalize('NFC', text).casefold().replace('\u0111', 'd')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: normalize() argument 2 must be str, not int
+E   During task with name 'retrieve' and id '6e7e1a84-303e-243c-dacd-9bfb08a208cd'
+
+The above exception was the direct cause of the following exception:
+tests\test_dev_robustness.py:219: in test_invalid_pickup_metadata_is_unknown_not_a_verified_address
+    assert runtime(Store([good])).recommend('Food with a verified pickup address in District 8.')['status']=='insufficient_evidence'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\workflow\recommendation.py:150: in recommend
+    raise WorkflowError(f"Recommendation workflow failed: {exc}") from exc
+E   src.workflow.recommendation.WorkflowError: Recommendation workflow failed: normalize() argument 2 must be str, not int
+_ test_context_location_does_not_accept_temporal_at_the_moment_as_an_address __
+tests\test_dev_robustness.py:224: in test_context_location_does_not_accept_temporal_at_the_moment_as_an_address
+    assert result['status']=='needs_clarification'
+E   AssertionError: assert 'retrieval_only' == 'needs_clarification'
+E     
+E     - needs_clarification
+E     + retrieval_only
+__ test_evidence_message_uses_query_language_without_internal_property_names __
+tests\test_dev_robustness.py:229: in test_evidence_message_uses_query_language_without_internal_property_names
+    assert 'm\u1ed7i ph\u1ea7n' not in text and 'min_protein' not in text
+E   AssertionError: assert ('m\u1ed7i ph\u1ea7n' not in 'I do not ha...requirement.'
+E     
+E     'm\u1ed7i ph\u1ea7n' is contained here:
+E       t protein m\u1ed7i ph\u1ea7n / protein per serving for a suitable item. I cannot confirm this requirement.
+E     ?           ++++++++)
+=========================== short test summary info ===========================
+FAILED tests/test_dev_robustness.py::test_negated_allergen_need_does_not_become_a_restriction[I don't need an almond-free meal.]
+FAILED tests/test_dev_robustness.py::test_negated_allergen_need_does_not_become_a_restriction[Not a soy-free dish; recommend lunch.]
+FAILED tests/test_dev_robustness.py::test_hard_protein_requirement_is_not_lost_to_trailing_soft_preference
+FAILED tests/test_dev_robustness.py::test_unsupported_numeric_units_do_not_silently_drop_a_hard_requirement[A dish with at least 30 g protein per 100 g.]
+FAILED tests/test_dev_robustness.py::test_unsupported_numeric_units_do_not_silently_drop_a_hard_requirement[A dish costing under 12 USD per serving.]
+FAILED tests/test_dev_robustness.py::test_explicit_conflicting_allergen_ingredient_overrides_free_assertion
+FAILED tests/test_dev_robustness.py::test_invalid_pickup_metadata_is_unknown_not_a_verified_address[change0]
+FAILED tests/test_dev_robustness.py::test_invalid_pickup_metadata_is_unknown_not_a_verified_address[change1]
+FAILED tests/test_dev_robustness.py::test_context_location_does_not_accept_temporal_at_the_moment_as_an_address
+FAILED tests/test_dev_robustness.py::test_evidence_message_uses_query_language_without_internal_property_names
+10 failed, 60 passed in 1.14s

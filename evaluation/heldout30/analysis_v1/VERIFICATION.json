@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-14T17:21:07.366411+00:00",
+  "original_files_unchanged": 292,
+  "byte_identical_proposal_snapshots": 6,
+  "frozen_runner_files_verified": 4,
+  "model_files_verified": 21,
+  "raw_artifacts_verified": 6,
+  "actual_retrieval_calls": 360,
+  "case_method_pairs": 90,
+  "independently_cross_checked_metric_rows": 42,
+  "all_30_cases_reported": true,
+  "tests_passed": 232,
+  "test_warning": "Chroma asyncio.iscoroutinefunction deprecation",
+  "pytest_collection_config_change": "pytest.ini: add testpaths = tests; snapshots excluded, real tests unchanged",
+  "pytest_ini_sha256": "e621dabb0551d82e234c399c39d035481d1b20a1ccbeb7a3ade640fc9dd1a151",
+  "git_head": "a16c6794ba306538aab2a6d97fb1d082ebb6b4b6",
+  "no_experiment_rerun": true,
+  "no_commit_push": true
+}

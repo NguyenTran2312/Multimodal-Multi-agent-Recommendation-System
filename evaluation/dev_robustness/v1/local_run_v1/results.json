@@ -1,0 +1,892 @@
+{
+  "status": "DEV_DIAGNOSTIC_NOT_HELDOUT",
+  "model_specs": [
+    {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight": "model.safetensors"
+    },
+    {
+      "name": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "path": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\Recommendation System\\repo\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "weight": "pytorch_model.bin"
+    }
+  ],
+  "collection_counts": {
+    "restaurants_text": 8,
+    "restaurants_image": 8,
+    "recipes_text": 8,
+    "recipes_image": 8,
+    "dish_text": 19,
+    "dish_image": 16,
+    "review_text": 0
+  },
+  "source_sha256": {
+    "src/config.py": "f7fa7d062371adcf1dbb1456619ef4933bbcccddde04dca5d51a5ea6dbddc301",
+    "src/__init__.py": "ba4ab19bf78617be57332d8cc8e9d23f1c3702d4b6e5b2b6a886c3785a6e00ae",
+    "src/agents/nutrition.py": "89f322dcadc22be264c2aff49cde562ec25310d31c7fdefeab7b19049360a93c",
+    "src/agents/profile.py": "1130b26e6d18db3d880d8d1ed00ebc17b9176b5fc29748d9c2c82833918a0124",
+    "src/agents/prompt_policy.py": "c845d36f1405cb3c985a572282ef42f1c1e60601509eea1d8675762944ec08ed",
+    "src/agents/recommender.py": "3f793da81121d9f1cb12a78fac554db4aba3be839dcb58333064c5fffd0d16aa",
+    "src/agents/schemas.py": "284d02aca2e52cb1575ab89bffc036fa857ec85673d6d09a0541f1881a2f79e2",
+    "src/agents/style.py": "24afe72eaf46f7d5d75d1b20d95d2e9e0709eda84440e277f6698a26152c0388",
+    "src/agents/trends.py": "66758b533374c79893f2a7e08de0f1d464751079169ca8a416feb46233dc6c07",
+    "src/agents/_common.py": "11a72e94a31b4fcdfa24fd7edd5a8f729578b6f32b665e0a7c9c7de0436bacc7",
+    "src/agents/__init__.py": "976d45cf97a86a3978eef21668349fc243181ba10e71ac1d7c03560f0f43fcf3",
+    "src/data/external.py": "9865eabd3151c0c32bcaf8e629c66f98fd2d5883e836545f0f86d13903d5eeb0",
+    "src/data/loader.py": "839b45fc173260c04b11519fcdc2543f08f3ca36e5563fa63191a0a873d29e4d",
+    "src/data/models.py": "de66c3e2dd9d1ccaa973042975f962c378565a3f8e939c5882b151e57cb74e60",
+    "src/data/preprocessing.py": "7a1f663c0e7276fa1b5ece4ad2cad237c932b8e72b06432fa2e2d95d99c2ee27",
+    "src/data/vietnamese.py": "ff7b9b9474df53cf3dcd306a4b5411858cc278e8b87f04b10288eeb30cfe32cb",
+    "src/data/__init__.py": "e594ff63687d2af8ce687fcb881115b1602a0406ffdec916df6ea546d91ec296",
+    "src/embeddings/image.py": "127fc1c5a598989591a0d6de362a1934be26bd3d0c2f4d9c6a5ad0cc9f57e4a1",
+    "src/embeddings/text.py": "68187429efbee508996810797b84851e21c991f386114b74afb3c0dcc9140534",
+    "src/embeddings/__init__.py": "9c2b81d6eb3f84b5497392c7e085eeef0daab1f34e84da0a7b62ddf7157269ed",
+    "src/retrieval/dietary.py": "5ce710fc22af7075456f30ab43c7c7f678522140cecd1e588cf891f1a82976ce",
+    "src/retrieval/dish_constraints.py": "f47b3607400694e7d63b4fe7743dc1611598bf338e1e645cbaaf369ca66f8443",
+    "src/retrieval/external.py": "83f60e0d1867e24b9376f2ae1fcd180a2885968751ac6812aedf18cfd15f7b8a",
+    "src/retrieval/fusion.py": "361e07dc0dd14ef28de1540fb3ecf87f561ddd3d12652f0eabddd17f6bbf5b17",
+    "src/retrieval/image_query.py": "524cdc700347febbd3a967a3e7bd657cc1678f5756d9be129cb335eda4e7b415",
+    "src/retrieval/ranking.py": "97205a76b35eca2d585aa4597b7d0b9dcb4e0bf13f968ec0c41ae43197d3a5a9",
+    "src/retrieval/request_policy.py": "1a3114605eaa734d67a78d8597c3758a1022d4a50b866ca25ba40f7c2fdf252f",
+    "src/retrieval/search.py": "f74b2513a24e2a2dd7a2151aed18ff712f69e7c9158dc1e8b298c0fd7f797be4",
+    "src/retrieval/vector_store.py": "45fb942934ad85647d2bae7a991bc7f41ce0013d9b1eff643c5e48509b93137f",
+    "src/retrieval/__init__.py": "5adc8388fd37824a421b34088c30696e707d0bd0a3d2c5e15de720575be01f59",
+    "src/tools/web_search.py": "d2930e685fa658c21bfb1a7dc1c49bf4815f588118f5caa1e13ef8d0b5c4a823",
+    "src/tools/__init__.py": "51c87cc1e33cf37b2966ccbfb380330b81fbe8343ed109f617ce8278457a92f0",
+    "src/ui/chatbot.py": "aeab6bad52761e479ccd1e1848a250fb556821c12448b0180222238681cf5929",
+    "src/ui/__init__.py": "227cdbcc1b06c64d11bedb221806a50a74aaf778bb51bd6999c46e1a181c6a1a",
+    "src/workflow/recommendation.py": "aba1ebf984434fe0f5a8bd8a860ffb0eed97edb9807745b253dfee64e633abb1",
+    "src/workflow/__init__.py": "c0b6168be4d75b1fbda889b070eb998b953e90fb01d961d8ef6164eb1fc14c30",
+    "scripts/check_dev_robustness.py": "60c056b511338bb22899543e26c60ae110b77a6bd07d8b2c6290fe4e56908fc0",
+    "evaluation/dev_robustness/v1/cases.json": "adc1dce6f0c2f03b68fcd31b1eed98fbaf9ab9edfb83edfecb708806f0ac05de"
+  },
+  "passed": 24,
+  "total": 24,
+  "outcomes": [
+    {
+      "case_id": "DEV-R01",
+      "query": "Gợi ý bữa trưa với protein đã kiểm chứng tối thiểu 31 g mỗi phần.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": 31.0,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "min_protein_g_per_serving"
+        ]
+      },
+      "formatted_response": "Chưa đủ thông tin đã xác minh về protein mỗi phần cho món phù hợp. Tôi chưa thể xác nhận yêu cầu này.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R02",
+      "query": "I need a meal with at least 34 grams of protein per serving.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": 34.0,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "min_protein_g_per_serving"
+        ]
+      },
+      "formatted_response": "I do not have sufficient verified information about protein per serving for a suitable item. I cannot confirm this requirement.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R03",
+      "query": "Chỉ gợi ý món có giá đã xác nhận tối đa 72.000 VND mỗi suất.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": 72000.0,
+          "price_limit_inclusive": true,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "max_price_vnd_per_serving"
+        ]
+      },
+      "formatted_response": "Chưa đủ thông tin đã xác minh về giá mỗi phần cho món phù hợp. Tôi chưa thể xác nhận yêu cầu này.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R04",
+      "query": "A dish costing no more than 68000 VND per portion, with a verified price.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": 68000.0,
+          "price_limit_inclusive": true,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "max_price_vnd_per_serving"
+        ]
+      },
+      "formatted_response": "I do not have sufficient verified information about price per serving for a suitable item. I cannot confirm this requirement.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R05",
+      "query": "Tôi dị ứng đậu nành; cần món không chứa đậu nành với thành phần đầy đủ đã xác minh.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": [
+            "soy"
+          ],
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "allergen_free"
+        ]
+      },
+      "formatted_response": "Chưa đủ thông tin đã xác minh về thành phần đầy đủ và xác nhận không chứa chất gây dị ứng cho món phù hợp. Tôi chưa thể xác nhận yêu cầu này.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R06",
+      "query": "A verified soy-free dish with a complete ingredient declaration, please.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": [
+            "soy"
+          ],
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "allergen_free"
+        ]
+      },
+      "formatted_response": "I do not have sufficient verified information about complete allergen declaration for a suitable item. I cannot confirm this requirement.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R07",
+      "query": "Cần món có địa chỉ nhận món đã xác minh tại quận 7.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": true,
+          "pickup_location": "quan 7"
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "verified_pickup_address"
+        ]
+      },
+      "formatted_response": "Chưa đủ thông tin đã xác minh về địa chỉ nhận món cho món phù hợp. Tôi chưa thể xác nhận yêu cầu này.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R08",
+      "query": "Recommend food with a verified pickup address in District 8.",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": true,
+          "pickup_location": "district 8"
+        }
+      },
+      "policy_diagnostics": {
+        "reason": "missing_required_evidence",
+        "required": [
+          "verified_pickup_address"
+        ]
+      },
+      "formatted_response": "I do not have sufficient verified information about pickup address for a suitable item. I cannot confirm this requirement.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R09",
+      "query": "Đổi món ấy sang một kiểu chế biến khác giúp tôi.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_referent"
+      },
+      "formatted_response": "Bạn đang nói đến món nào? Hãy cho biết tên hoặc mô tả món đó.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R10",
+      "query": "Can you suggest another version of that one?",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_referent"
+      },
+      "formatted_response": "Which dish are you referring to? Please give its name or description.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R11",
+      "query": "Đặt lại đơn lần trước của tôi nhé.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_history"
+      },
+      "formatted_response": "Bạn muốn đặt lại món nào? Hãy cho biết đơn trước; tôi chưa có lịch sử đơn hàng của bạn.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R12",
+      "query": "Please repeat my last meal order.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_history"
+      },
+      "formatted_response": "Which meal should I repeat? Please describe your previous order; I do not have your order history.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R13",
+      "query": "Tìm bữa trưa gần chỗ tôi đang đứng.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_location"
+      },
+      "formatted_response": "Bạn đang ở khu vực hoặc địa chỉ nào để tìm món gần đó? Chỉ có thể so giá khi có giá đã xác minh.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R14",
+      "query": "Find the lowest-priced meal near my current location.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_location"
+      },
+      "formatted_response": "What area or address should I search near? Price comparisons also require verified prices.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R15",
+      "query": "Đề xuất món giống ảnh đính kèm giúp tôi.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_image"
+      },
+      "formatted_response": "Bạn vui lòng đính kèm ảnh món ăn cần đối chiếu.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R16",
+      "query": "Suggest food similar to the attached photo.",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "passed": true,
+      "preferences": null,
+      "policy_diagnostics": {
+        "reason": "missing_image"
+      },
+      "formatted_response": "Please attach the food image you want me to match.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R17",
+      "query": "Only a pumpkin tart, please; no replacements.",
+      "expected_status": "no_match",
+      "actual_status": "no_match",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": "pumpkin tart",
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R18",
+      "query": "Chỉ lấy món bánh táo nướng; không đổi món khác.",
+      "expected_status": "no_match",
+      "actual_status": "no_match",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": "món bánh táo nướng",
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R19",
+      "query": "Only want a lentil stew; do not offer substitutes.",
+      "expected_status": "no_match",
+      "actual_status": "no_match",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": "lentil stew",
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R20",
+      "query": "Tôi chỉ ăn bánh khoai hấp; không thay thế.",
+      "expected_status": "no_match",
+      "actual_status": "no_match",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": "bánh khoai hấp",
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "I couldn't find a relevant candidate in the indexed data or current web evidence that satisfies the mandatory constraints in your request.",
+      "returned": []
+    },
+    {
+      "case_id": "DEV-R21",
+      "query": "Recommend a light meal; I prefer more protein.",
+      "expected_status": "retrieval_only",
+      "actual_status": "retrieval_only",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": true,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Gỏi cuốn tôm thịt** [Nguồn](https://chinsu.com/blog/goi-cuon-recipe)",
+      "returned": [
+        {
+          "id": "recipe_profile_10",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-R22",
+      "query": "Gợi ý một món dạng cuốn cho buổi trưa.",
+      "expected_status": "retrieval_only",
+      "actual_status": "retrieval_only",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": "roll",
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Gỏi cuốn tôm thịt** [Nguồn](https://chinsu.com/blog/goi-cuon-recipe)\n\n2. **Bánh cuốn nhân thịt** [Nguồn](https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg)",
+      "returned": [
+        {
+          "id": "recipe_profile_10",
+          "concept_id": "goi_cuon_tom_thit",
+          "name": "Gỏi cuốn tôm thịt"
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "name": "Bánh cuốn nhân thịt"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-R23",
+      "query": "Show a recipe I can cook at home.",
+      "expected_status": "retrieval_only",
+      "actual_status": "retrieval_only",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Vegetable Stir-Fry with Tofu**\n\n2. **Chicken Tikka Masala**\n\n3. **Classic Margherita Pizza**",
+      "returned": [
+        {
+          "id": "3",
+          "concept_id": null,
+          "name": "Vegetable Stir-Fry with Tofu"
+        },
+        {
+          "id": "2",
+          "concept_id": null,
+          "name": "Chicken Tikka Masala"
+        },
+        {
+          "id": "1",
+          "concept_id": null,
+          "name": "Classic Margherita Pizza"
+        }
+      ]
+    },
+    {
+      "case_id": "DEV-R24",
+      "query": "Find a restaurant in Hue for lunch.",
+      "expected_status": "retrieval_only",
+      "actual_status": "retrieval_only",
+      "passed": true,
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null,
+          "min_protein_g_per_serving": null,
+          "max_price_vnd_per_serving": null,
+          "price_limit_inclusive": null,
+          "allergen_free": null,
+          "verified_pickup_address": null,
+          "pickup_location": null
+        }
+      },
+      "policy_diagnostics": null,
+      "formatted_response": "Kết quả truy hồi local; chưa chạy các agents sinh câu trả lời.\n\n1. **Pasta & Prose**\n\n2. **zen and minimalist**\n\n3. **The Neon Noodle Bar**",
+      "returned": [
+        {
+          "id": "1000005",
+          "concept_id": null,
+          "name": "Pasta & Prose"
+        },
+        {
+          "id": "1000004",
+          "concept_id": null,
+          "name": "zen and minimalist"
+        },
+        {
+          "id": "1000008",
+          "concept_id": null,
+          "name": "The Neon Noodle Bar"
+        }
+      ]
+    }
+  ],
+  "limitations": "Visible dev cases, single pass, current full index; status/guard checks only, no relevance or generalization scores."
+}

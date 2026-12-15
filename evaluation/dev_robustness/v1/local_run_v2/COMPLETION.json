@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "temporary_index_removed": true,
+  "protected_original_files_verified": 323,
+  "completed_at_utc": "2026-12-14T17:41:11.684379+00:00",
+  "files_sha256": {
+    "execution.log": "e50b60986e106932c216f73872b1fd76502e2b5f5519e4f431bf69e388cd5c14",
+    "results.json": "2f6b50f6a753705e36aafbfde3fdc03a3bd415e3e6c4f97c770e7e38e095ca34"
+  }
+}

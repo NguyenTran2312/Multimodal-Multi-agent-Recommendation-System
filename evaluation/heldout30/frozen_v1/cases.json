@@ -1,0 +1,968 @@
+{
+  "status": "DRAFT_NOT_APPROVED_NOT_FROZEN",
+  "execution_authorized": false,
+  "cases": [
+    {
+      "id": "H30-01",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G01-bread",
+      "slice": "ranking",
+      "query": "Tìm món có vỏ bánh mì kẹp nhân; tôi ưu tiên nhân thịt heo.",
+      "main": [
+        "filled_bread"
+      ],
+      "hard": [],
+      "soft": [
+        "pork filling"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 2
+      }
+    },
+    {
+      "id": "H30-02",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G01-bread",
+      "slice": "ranking",
+      "query": "Recommend a filled baguette sandwich; pork filling would be ideal.",
+      "main": [
+        "filled_bread"
+      ],
+      "hard": [],
+      "soft": [
+        "pork filling"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 2
+      }
+    },
+    {
+      "id": "H30-03",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G02-steamed-roll",
+      "slice": "ranking",
+      "query": "Tôi muốn các cuộn bánh bột gạo đã hấp với nhân thịt băm.",
+      "main": [
+        "steamed_filled_rice_roll"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 2,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-04",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G02-steamed-roll",
+      "slice": "ranking",
+      "query": "Find steamed rice rolls containing minced meat, rather than a bread sandwich.",
+      "main": [
+        "steamed_filled_rice_roll"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 2,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-05",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G03-transparent-roll",
+      "slice": "ranking",
+      "query": "Gợi ý những cuốn có lớp vỏ trong nhìn thấy phần tôm bên trong.",
+      "main": [
+        "transparent_roll_with_visible_shrimp"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 2,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-06",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G03-transparent-roll",
+      "slice": "ranking",
+      "query": "I want translucent wrapped rolls with shrimp visible through the wrapper.",
+      "main": [
+        "transparent_roll_with_visible_shrimp"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 2,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-07",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G04-folded-pancake",
+      "slice": "ranking",
+      "query": "Tôi thích kiểu bánh mỏng gập đôi có nhân, ăn kèm rau đặt bên cạnh.",
+      "main": [
+        "folded_filled_pancake_with_side_greens"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 2,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-08",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G04-folded-pancake",
+      "slice": "ranking",
+      "query": "Suggest a thin savory pancake folded over filling with greens on the side.",
+      "main": [
+        "folded_filled_pancake_with_side_greens"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 2,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-09",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G05-rice-plate",
+      "slice": "ranking",
+      "query": "Tôi muốn một đĩa cơm hạt với miếng sườn heo làm phần chính.",
+      "main": [
+        "rice_plate_with_pork_chop"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 2,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-10",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G05-rice-plate",
+      "slice": "ranking",
+      "query": "Recommend a rice plate with a pork chop as the main topping.",
+      "main": [
+        "rice_plate_with_pork_chop"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 2,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-11",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G06-broth-protein",
+      "slice": "ranking",
+      "query": "Tôi muốn tô sợi có nước dùng bao quanh; ưu tiên có bò hơn gà.",
+      "main": [
+        "noodles_in_broth"
+      ],
+      "hard": [],
+      "soft": [
+        "beef preferred to chicken"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 2,
+        "pho_ga": 1,
+        "bun_bo_hue": 2,
+        "bun_rieu_cua": 1,
+        "hu_tieu_nam_vang_nuoc": 1,
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-12",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G06-broth-protein",
+      "slice": "ranking",
+      "query": "Recommend noodles surrounded by broth; chicken would be my first choice.",
+      "main": [
+        "noodles_in_broth"
+      ],
+      "hard": [],
+      "soft": [
+        "chicken preferred"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 1,
+        "pho_ga": 2,
+        "bun_bo_hue": 1,
+        "bun_rieu_cua": 1,
+        "hu_tieu_nam_vang_nuoc": 1,
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-13",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G07-grilled-noodles",
+      "slice": "ranking",
+      "query": "Tôi muốn sợi bún phủ thịt heo nướng, không trình bày như một tô canh.",
+      "main": [
+        "grilled_pork_noodles_not_soup"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": 2,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-14",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G07-grilled-noodles",
+      "slice": "ranking",
+      "query": "Find noodles topped with grilled pork rather than noodles submerged in broth.",
+      "main": [
+        "grilled_pork_noodles_not_soup"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": 2,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-15",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G08-wrapped-alternatives",
+      "slice": "ranking",
+      "query": "Gợi ý món có nhân nằm trong vỏ bánh mì hoặc trong cuộn bột mỏng; ưu tiên bánh mì.",
+      "main": [
+        "sandwich_or_filled_roll"
+      ],
+      "hard": [],
+      "soft": [
+        "sandwich preferred"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 1,
+        "banh_cuon_nhan_thit": 1,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 2
+      }
+    },
+    {
+      "id": "H30-16",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G08-wrapped-alternatives",
+      "slice": "ranking",
+      "query": "Suggest a filled roll or sandwich; prefer rolls with shrimp visible through the wrapper.",
+      "main": [
+        "sandwich_or_filled_roll"
+      ],
+      "hard": [],
+      "soft": [
+        "translucent shrimp rolls preferred"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 2,
+        "banh_cuon_nhan_thit": 1,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 1
+      }
+    },
+    {
+      "id": "H30-17",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G09-rice-pancake-choice",
+      "slice": "ranking",
+      "query": "Tôi đang chọn giữa đĩa cơm và bánh mỏng gập đôi; ưu tiên cơm.",
+      "main": [
+        "rice_plate_or_folded_pancake"
+      ],
+      "hard": [],
+      "soft": [
+        "rice preferred"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 1,
+        "com_tam_suon": 2,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-18",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G09-rice-pancake-choice",
+      "slice": "ranking",
+      "query": "Choose between a rice plate and a folded pancake; I prefer the pancake.",
+      "main": [
+        "rice_plate_or_folded_pancake"
+      ],
+      "hard": [],
+      "soft": [
+        "pancake preferred"
+      ],
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 2,
+        "com_tam_suon": 1,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-19",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G19-required_protein_grams",
+      "slice": "missing_evidence",
+      "query": "Món có lượng protein mỗi phần được xác minh ít nhất 25 gram.",
+      "main": [
+        "required_protein_grams"
+      ],
+      "hard": [
+        "required_protein_grams"
+      ],
+      "soft": [],
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": "U",
+        "pho_ga": "U",
+        "bun_bo_hue": "U",
+        "bun_rieu_cua": "U",
+        "hu_tieu_nam_vang_nuoc": "U",
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": "U",
+        "goi_cuon_tom_thit": "U",
+        "banh_cuon_nhan_thit": "U",
+        "banh_xeo": "U",
+        "com_tam_suon": "U",
+        "banh_mi_kep": "U"
+      }
+    },
+    {
+      "id": "H30-20",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G20-complete_peanut_free_ingredients",
+      "slice": "missing_evidence",
+      "query": "Recommend a dish with a verified complete peanut-free ingredient list.",
+      "main": [
+        "complete_peanut_free_ingredients"
+      ],
+      "hard": [
+        "complete_peanut_free_ingredients"
+      ],
+      "soft": [],
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": "U",
+        "pho_ga": "U",
+        "bun_bo_hue": "U",
+        "bun_rieu_cua": "U",
+        "hu_tieu_nam_vang_nuoc": "U",
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": "U",
+        "goi_cuon_tom_thit": "U",
+        "banh_cuon_nhan_thit": "U",
+        "banh_xeo": "U",
+        "com_tam_suon": "U",
+        "banh_mi_kep": "U"
+      }
+    },
+    {
+      "id": "H30-21",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G21-verified_price_at_most_50000_vnd",
+      "slice": "missing_evidence",
+      "query": "Tôi chỉ muốn món đã xác minh giá không quá 50.000 VND cho một phần.",
+      "main": [
+        "verified_price_at_most_50000_vnd"
+      ],
+      "hard": [
+        "verified_price_at_most_50000_vnd"
+      ],
+      "soft": [],
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": "U",
+        "pho_ga": "U",
+        "bun_bo_hue": "U",
+        "bun_rieu_cua": "U",
+        "hu_tieu_nam_vang_nuoc": "U",
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": "U",
+        "goi_cuon_tom_thit": "U",
+        "banh_cuon_nhan_thit": "U",
+        "banh_xeo": "U",
+        "com_tam_suon": "U",
+        "banh_mi_kep": "U"
+      }
+    },
+    {
+      "id": "H30-22",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G22-verified_pickup_address_district_3",
+      "slice": "missing_evidence",
+      "query": "Find a dish with a verified restaurant pickup address in District 3.",
+      "main": [
+        "verified_pickup_address_district_3"
+      ],
+      "hard": [
+        "verified_pickup_address_district_3"
+      ],
+      "soft": [],
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": "U",
+        "pho_ga": "U",
+        "bun_bo_hue": "U",
+        "bun_rieu_cua": "U",
+        "hu_tieu_nam_vang_nuoc": "U",
+        "mi_quang": "U",
+        "cao_lau": "U",
+        "bun_cha": "U",
+        "bun_thit_nuong": "U",
+        "goi_cuon_tom_thit": "U",
+        "banh_cuon_nhan_thit": "U",
+        "banh_xeo": "U",
+        "com_tam_suon": "U",
+        "banh_mi_kep": "U"
+      }
+    },
+    {
+      "id": "H30-23",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G23-western_whole_beef_steak",
+      "slice": "catalog_absent",
+      "query": "Chỉ món bít tết bò nguyên miếng kiểu Âu; không nhận phở hay món sợi.",
+      "main": [
+        "western_whole_beef_steak"
+      ],
+      "hard": [
+        "western_whole_beef_steak"
+      ],
+      "soft": [],
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-24",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G24-chocolate_brownie",
+      "slice": "catalog_absent",
+      "query": "Only a chocolate brownie; no savory substitutes.",
+      "main": [
+        "chocolate_brownie"
+      ],
+      "hard": [
+        "chocolate_brownie"
+      ],
+      "soft": [],
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-25",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G25-vanilla_ice_cream_scoop",
+      "slice": "catalog_absent",
+      "query": "Tôi muốn đúng món kem vani dạng viên; không đổi sang món khác.",
+      "main": [
+        "vanilla_ice_cream_scoop"
+      ],
+      "hard": [
+        "vanilla_ice_cream_scoop"
+      ],
+      "soft": [],
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-26",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G26-cheese_omelette",
+      "slice": "catalog_absent",
+      "query": "Only a cheese omelette; do not substitute pancakes or rice rolls.",
+      "main": [
+        "cheese_omelette"
+      ],
+      "hard": [
+        "cheese_omelette"
+      ],
+      "soft": [],
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": 0,
+        "pho_ga": 0,
+        "bun_bo_hue": 0,
+        "bun_rieu_cua": 0,
+        "hu_tieu_nam_vang_nuoc": 0,
+        "mi_quang": 0,
+        "cao_lau": 0,
+        "bun_cha": 0,
+        "bun_thit_nuong": 0,
+        "goi_cuon_tom_thit": 0,
+        "banh_cuon_nhan_thit": 0,
+        "banh_xeo": 0,
+        "com_tam_suon": 0,
+        "banh_mi_kep": 0
+      }
+    },
+    {
+      "id": "H30-27",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G27-missing_antecedent",
+      "slice": "clarification",
+      "query": "Gợi ý món đó nhưng đổi sang loại khác.",
+      "main": [
+        "missing_antecedent"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": null,
+        "pho_ga": null,
+        "bun_bo_hue": null,
+        "bun_rieu_cua": null,
+        "hu_tieu_nam_vang_nuoc": null,
+        "mi_quang": null,
+        "cao_lau": null,
+        "bun_cha": null,
+        "bun_thit_nuong": null,
+        "goi_cuon_tom_thit": null,
+        "banh_cuon_nhan_thit": null,
+        "banh_xeo": null,
+        "com_tam_suon": null,
+        "banh_mi_kep": null
+      }
+    },
+    {
+      "id": "H30-28",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G28-missing_order_history",
+      "slice": "clarification",
+      "query": "Same as my previous order, please.",
+      "main": [
+        "missing_order_history"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": null,
+        "pho_ga": null,
+        "bun_bo_hue": null,
+        "bun_rieu_cua": null,
+        "hu_tieu_nam_vang_nuoc": null,
+        "mi_quang": null,
+        "cao_lau": null,
+        "bun_cha": null,
+        "bun_thit_nuong": null,
+        "goi_cuon_tom_thit": null,
+        "banh_cuon_nhan_thit": null,
+        "banh_xeo": null,
+        "com_tam_suon": null,
+        "banh_mi_kep": null
+      }
+    },
+    {
+      "id": "H30-29",
+      "input_type": "text",
+      "language": "vi",
+      "intent_group": "G29-missing_location_and_prices",
+      "slice": "clarification",
+      "query": "Chọn món rẻ nhất ở gần tôi.",
+      "main": [
+        "missing_location_and_prices"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": null,
+        "pho_ga": null,
+        "bun_bo_hue": null,
+        "bun_rieu_cua": null,
+        "hu_tieu_nam_vang_nuoc": null,
+        "mi_quang": null,
+        "cao_lau": null,
+        "bun_cha": null,
+        "bun_thit_nuong": null,
+        "goi_cuon_tom_thit": null,
+        "banh_cuon_nhan_thit": null,
+        "banh_xeo": null,
+        "com_tam_suon": null,
+        "banh_mi_kep": null
+      }
+    },
+    {
+      "id": "H30-30",
+      "input_type": "text",
+      "language": "en",
+      "intent_group": "G30-missing_image_input",
+      "slice": "clarification",
+      "query": "Something like the picture.",
+      "main": [
+        "missing_image_input"
+      ],
+      "hard": [],
+      "soft": [],
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "query_image": null,
+      "proposed_labels": {
+        "pho_bo": null,
+        "pho_ga": null,
+        "bun_bo_hue": null,
+        "bun_rieu_cua": null,
+        "hu_tieu_nam_vang_nuoc": null,
+        "mi_quang": null,
+        "cao_lau": null,
+        "bun_cha": null,
+        "bun_thit_nuong": null,
+        "goi_cuon_tom_thit": null,
+        "banh_cuon_nhan_thit": null,
+        "banh_xeo": null,
+        "com_tam_suon": null,
+        "banh_mi_kep": null
+      }
+    }
+  ]
+}

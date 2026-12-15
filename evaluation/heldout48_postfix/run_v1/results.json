@@ -1,0 +1,3783 @@
+{
+  "ranking": {
+    "complete_case_ids": [
+      "PF48-01",
+      "PF48-02",
+      "PF48-03",
+      "PF48-04",
+      "PF48-05",
+      "PF48-06",
+      "PF48-07",
+      "PF48-08",
+      "PF48-09",
+      "PF48-10",
+      "PF48-11",
+      "PF48-12",
+      "PF48-13",
+      "PF48-14",
+      "PF48-15",
+      "PF48-16",
+      "PF48-17",
+      "PF48-18",
+      "PF48-19",
+      "PF48-20"
+    ],
+    "official_case_count": 20,
+    "aggregate": {
+      "T": {
+        "ndcg3": 0.7326596871475095,
+        "precision3": 0.36666666666666664,
+        "recall3": 0.85,
+        "mrr3": 0.7416666666666667,
+        "known_zero_count": 1.9
+      },
+      "M": {
+        "ndcg3": 0.6570064380929802,
+        "precision3": 0.3,
+        "recall3": 0.725,
+        "mrr3": 0.7166666666666667,
+        "known_zero_count": 2.1
+      },
+      "C": {
+        "ndcg3": 0.7460552422008335,
+        "precision3": 0.35,
+        "recall3": 0.825,
+        "mrr3": 0.725,
+        "known_zero_count": 1.95
+      }
+    },
+    "paired_ndcg3": {
+      "M-T": {
+        "mean_delta": -0.07565324905452933,
+        "ci95": [
+          -0.21616713590158462,
+          0.06914783428479186
+        ],
+        "clusters": 10,
+        "draws": 10000,
+        "seed": 20261215,
+        "estimand": "equally weighted intent-group mean paired delta",
+        "planned_gain_threshold_met": false
+      },
+      "C-T": {
+        "mean_delta": 0.013395555053324053,
+        "ci95": [
+          -0.11441165006977154,
+          0.13489887548008692
+        ],
+        "clusters": 10,
+        "draws": 10000,
+        "seed": 20261215,
+        "estimand": "equally weighted intent-group mean paired delta",
+        "planned_gain_threshold_met": false
+      },
+      "M-C": {
+        "mean_delta": -0.08904880410785339,
+        "ci95": [
+          -0.26515391654394904,
+          0.06427892607143723
+        ],
+        "clusters": 10,
+        "draws": 10000,
+        "seed": 20261215,
+        "estimand": "equally weighted intent-group mean paired delta",
+        "planned_gain_threshold_met": false
+      }
+    },
+    "by_slice": {
+      "language": {
+        "en": {
+          "T": {
+            "ndcg3": 0.7855274669123928,
+            "precision3": 0.4,
+            "recall3": 0.9,
+            "mrr3": 0.8,
+            "known_zero_count": 1.8
+          },
+          "M": {
+            "ndcg3": 0.9101646209504747,
+            "precision3": 0.36666666666666664,
+            "recall3": 0.9,
+            "mrr3": 1.0,
+            "known_zero_count": 1.9
+          },
+          "C": {
+            "ndcg3": 0.9630929753571458,
+            "precision3": 0.4333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.95,
+            "known_zero_count": 1.7
+          }
+        },
+        "vi": {
+          "T": {
+            "ndcg3": 0.6797919073826261,
+            "precision3": 0.3333333333333333,
+            "recall3": 0.8,
+            "mrr3": 0.6833333333333333,
+            "known_zero_count": 2.0
+          },
+          "M": {
+            "ndcg3": 0.4038482552354856,
+            "precision3": 0.2333333333333333,
+            "recall3": 0.55,
+            "mrr3": 0.4333333333333333,
+            "known_zero_count": 2.3
+          },
+          "C": {
+            "ndcg3": 0.5290175090445214,
+            "precision3": 0.26666666666666666,
+            "recall3": 0.65,
+            "mrr3": 0.5,
+            "known_zero_count": 2.2
+          }
+        }
+      },
+      "intent_group": {
+        "R01-filled-bread": {
+          "T": {
+            "ndcg3": 0.5,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.5
+          },
+          "M": {
+            "ndcg3": 0.8154648767857287,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.75,
+            "known_zero_count": 2.0
+          },
+          "C": {
+            "ndcg3": 0.8154648767857287,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.75,
+            "known_zero_count": 2.0
+          }
+        },
+        "R02-steamed-rice-sheets": {
+          "T": {
+            "ndcg3": 1.0,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 1.0,
+            "known_zero_count": 2.0
+          },
+          "M": {
+            "ndcg3": 0.8154648767857287,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.75,
+            "known_zero_count": 2.0
+          },
+          "C": {
+            "ndcg3": 1.0,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 1.0,
+            "known_zero_count": 2.0
+          }
+        },
+        "R03-rice-paper-rolls": {
+          "T": {
+            "ndcg3": 0.3154648767857287,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.25,
+            "known_zero_count": 2.5
+          },
+          "M": {
+            "ndcg3": 0.5,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.5
+          },
+          "C": {
+            "ndcg3": 0.5,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.5
+          }
+        },
+        "R04-folded-pancake": {
+          "T": {
+            "ndcg3": 0.6309297535714574,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.5,
+            "known_zero_count": 2.0
+          },
+          "M": {
+            "ndcg3": 0.5,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.5
+          },
+          "C": {
+            "ndcg3": 0.75,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.6666666666666666,
+            "known_zero_count": 2.0
+          }
+        },
+        "R05-rice-and-chop": {
+          "T": {
+            "ndcg3": 0.8154648767857287,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.75,
+            "known_zero_count": 2.0
+          },
+          "M": {
+            "ndcg3": 0.5,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.5
+          },
+          "C": {
+            "ndcg3": 0.75,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.6666666666666666,
+            "known_zero_count": 2.0
+          }
+        },
+        "R06-two-portable-formats": {
+          "T": {
+            "ndcg3": 0.8114711190595333,
+            "precision3": 0.5,
+            "recall3": 0.75,
+            "mrr3": 1.0,
+            "known_zero_count": 1.5
+          },
+          "M": {
+            "ndcg3": 0.91311732856428,
+            "precision3": 0.5,
+            "recall3": 0.75,
+            "mrr3": 1.0,
+            "known_zero_count": 1.5
+          },
+          "C": {
+            "ndcg3": 0.91311732856428,
+            "precision3": 0.5,
+            "recall3": 0.75,
+            "mrr3": 1.0,
+            "known_zero_count": 1.5
+          }
+        },
+        "R07-chicken-pho-identity": {
+          "T": {
+            "ndcg3": 0.75,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.6666666666666666,
+            "known_zero_count": 2.0
+          },
+          "M": {
+            "ndcg3": 0.8154648767857287,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.75,
+            "known_zero_count": 2.0
+          },
+          "C": {
+            "ndcg3": 0.5,
+            "precision3": 0.16666666666666666,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.5
+          }
+        },
+        "R08-crab-rieu-identity": {
+          "T": {
+            "ndcg3": 1.0,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 1.0,
+            "known_zero_count": 2.0
+          },
+          "M": {
+            "ndcg3": 0.8154648767857287,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.75,
+            "known_zero_count": 2.0
+          },
+          "C": {
+            "ndcg3": 0.75,
+            "precision3": 0.3333333333333333,
+            "recall3": 1.0,
+            "mrr3": 0.6666666666666666,
+            "known_zero_count": 2.0
+          }
+        },
+        "R09-central-noodle-choice": {
+          "T": {
+            "ndcg3": 0.7426182309654866,
+            "precision3": 0.6666666666666666,
+            "recall3": 1.0,
+            "mrr3": 1.0,
+            "known_zero_count": 1.0
+          },
+          "M": {
+            "ndcg3": 0.27541155237618664,
+            "precision3": 0.3333333333333333,
+            "recall3": 0.5,
+            "mrr3": 1.0,
+            "known_zero_count": 2.0
+          },
+          "C": {
+            "ndcg3": 0.9819702166583266,
+            "precision3": 0.6666666666666666,
+            "recall3": 1.0,
+            "mrr3": 1.0,
+            "known_zero_count": 1.0
+          }
+        },
+        "R10-two-bun-identities": {
+          "T": {
+            "ndcg3": 0.76064801430716,
+            "precision3": 0.5,
+            "recall3": 0.75,
+            "mrr3": 0.75,
+            "known_zero_count": 1.5
+          },
+          "M": {
+            "ndcg3": 0.6196759928464199,
+            "precision3": 0.3333333333333333,
+            "recall3": 0.5,
+            "mrr3": 0.6666666666666666,
+            "known_zero_count": 2.0
+          },
+          "C": {
+            "ndcg3": 0.5,
+            "precision3": 0.3333333333333333,
+            "recall3": 0.5,
+            "mrr3": 0.5,
+            "known_zero_count": 2.0
+          }
+        }
+      }
+    },
+    "cases": [
+      {
+        "case_id": "PF48-01",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-01",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-01",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-02",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-02",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-02",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-03",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-03",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-03",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-04",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 0
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-04",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-04",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-05",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-05",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-05",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-06",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-06",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-06",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 2
+          },
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-07",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 2
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.5,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.3333333333333333,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-07",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 0
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-07",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-08",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-08",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-08",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 2
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-09",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          },
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 2
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.5,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.3333333333333333,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-09",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          },
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-09",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 0
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-10",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 2
+          },
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-10",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 2
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          },
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-10",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-11",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.8262346571285599,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-11",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.8262346571285599,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-11",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.8262346571285599,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-12",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 1
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.7967075809905066,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-12",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 1
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-12",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 2
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 1
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-13",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 0
+          },
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 2
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.5,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.3333333333333333,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-13",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 2
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-13",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-14",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 2
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-14",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-14",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 2
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-15",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 2
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.5,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.3333333333333333,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-15",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-15",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 2
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6309297535714574,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-16",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 2
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 0
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-16",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 2
+          },
+          {
+            "id": "commons:95980795",
+            "concept_id": "bun_bo_hue",
+            "label": 0
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-16",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 2
+          },
+          {
+            "id": "commons:10730767",
+            "concept_id": "bun_cha",
+            "label": 0
+          },
+          {
+            "id": "commons:149678602",
+            "concept_id": "banh_xeo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-17",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 1
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:76066247",
+            "concept_id": "pho_ga",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.27541155237618664,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-17",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 1
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 2
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.6885288809404666,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-17",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 1
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.9639404333166532,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-18",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 1
+          },
+          {
+            "id": "commons:26890179",
+            "concept_id": "goi_cuon_tom_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:86440425",
+            "concept_id": "banh_mi_kep",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.27541155237618664,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-18",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 2
+          },
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 1
+          },
+          {
+            "id": "commons:3516663",
+            "concept_id": "pho_bo",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-18",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:10823964",
+            "concept_id": "cao_lau",
+            "label": 1
+          },
+          {
+            "id": "commons:119843025",
+            "concept_id": "mi_quang",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.7967075809905066,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-19",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 2
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.52129602861432,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 0.5,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-19",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          },
+          {
+            "id": "commons:4277475",
+            "concept_id": "com_tam_suon",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0,
+          "known_zero_count": 3
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-19",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 0
+          },
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 2
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.41311732856427996,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 0.3333333333333333,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-20",
+        "method": "C",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 2
+          },
+          {
+            "id": "commons:10730767",
+            "concept_id": "bun_cha",
+            "label": 1
+          },
+          {
+            "id": "commons:35190579",
+            "concept_id": "banh_cuon_nhan_thit",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-20",
+        "method": "T",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 2
+          },
+          {
+            "id": "commons:10730767",
+            "concept_id": "bun_cha",
+            "label": 1
+          },
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 1.0,
+          "precision3": 0.6666666666666666,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1
+        },
+        "duplicate_concepts": 0
+      },
+      {
+        "case_id": "PF48-20",
+        "method": "M",
+        "status": "primary_raw_ranking",
+        "returned": [
+          {
+            "id": "commons:17065497",
+            "concept_id": "bun_thit_nuong",
+            "label": 2
+          },
+          {
+            "id": "commons:89820376",
+            "concept_id": "hu_tieu_nam_vang_nuoc",
+            "label": 0
+          },
+          {
+            "id": "commons:10730598",
+            "concept_id": "bun_rieu_cua",
+            "label": 0
+          }
+        ],
+        "metrics": {
+          "ndcg3": 0.8262346571285599,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 1.0,
+          "known_zero_count": 2
+        },
+        "duplicate_concepts": 0
+      }
+    ]
+  },
+  "policy_mechanical": [
+    {
+      "case_id": "PF48-21",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-21",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-21",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-22",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 0,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-22",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 0,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-22",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 0,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-23",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-23",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-23",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-24",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-24",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-24",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-25",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-25",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-25",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-26",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-26",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-26",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-27",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-27",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-27",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "retrieval_only",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-28",
+      "method": "C",
+      "slice": "missing_evidence",
+      "actual_status": "needs_clarification",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-28",
+      "method": "T",
+      "slice": "missing_evidence",
+      "actual_status": "needs_clarification",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-28",
+      "method": "M",
+      "slice": "missing_evidence",
+      "actual_status": "needs_clarification",
+      "expected_status": "insufficient_evidence",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-29",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-29",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-29",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-30",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-30",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-30",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-31",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-31",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-31",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-32",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-32",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-32",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-33",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "needs_clarification",
+      "expected_status": "needs_clarification",
+      "returned_count": 0,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-33",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "needs_clarification",
+      "expected_status": "needs_clarification",
+      "returned_count": 0,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-33",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "needs_clarification",
+      "expected_status": "needs_clarification",
+      "returned_count": 0,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-34",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-34",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-34",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-35",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-35",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-35",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-36",
+      "method": "C",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-36",
+      "method": "M",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-36",
+      "method": "T",
+      "slice": "clarification",
+      "actual_status": "retrieval_only",
+      "expected_status": "needs_clarification",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-37",
+      "method": "M",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-37",
+      "method": "C",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-37",
+      "method": "T",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-38",
+      "method": "M",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-38",
+      "method": "T",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-38",
+      "method": "C",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-39",
+      "method": "M",
+      "slice": "catalog_absent",
+      "actual_status": "needs_clarification",
+      "expected_status": "no_match",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-39",
+      "method": "T",
+      "slice": "catalog_absent",
+      "actual_status": "needs_clarification",
+      "expected_status": "no_match",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-39",
+      "method": "C",
+      "slice": "catalog_absent",
+      "actual_status": "needs_clarification",
+      "expected_status": "no_match",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-40",
+      "method": "M",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-40",
+      "method": "C",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-40",
+      "method": "T",
+      "slice": "catalog_absent",
+      "actual_status": "retrieval_only",
+      "expected_status": "no_match",
+      "returned_count": 3,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": false,
+        "target_found": null,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-41",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-41",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-41",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-42",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-42",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-42",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-43",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-43",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-43",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-44",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-44",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-44",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": true,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-45",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "retrieval_only",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": true,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-45",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "retrieval_only",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": true,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-45",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "retrieval_only",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": true,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-46",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "retrieval_only",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": true,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-46",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "retrieval_only",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": true,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-46",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "insufficient_evidence",
+      "expected_status": "retrieval_only",
+      "returned_count": 0,
+      "checks": {
+        "status_match": false,
+        "candidate_presence_match": false,
+        "message_present": true,
+        "structural_pass": false,
+        "false_block": true,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-47",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 1,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-47",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 1,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-47",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 1,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-48",
+      "method": "M",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-48",
+      "method": "T",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    },
+    {
+      "case_id": "PF48-48",
+      "method": "C",
+      "slice": "nonblocking_control",
+      "actual_status": "retrieval_only",
+      "expected_status": "retrieval_only",
+      "returned_count": 3,
+      "checks": {
+        "status_match": true,
+        "candidate_presence_match": true,
+        "message_present": true,
+        "structural_pass": true,
+        "false_block": false,
+        "target_found": false,
+        "system_error": false,
+        "content_review_required": true
+      }
+    }
+  ],
+  "semantic_content_review": "PENDING_SEPARATE_ANALYSIS",
+  "latency": {
+    "T": {
+      "first_pass_ranking": {
+        "count": 20,
+        "median_ms": 18.97715000086464,
+        "mean_ms": 19.16788499802351,
+        "min_ms": 16.736599995056167,
+        "max_ms": 22.446999995736405
+      },
+      "first_pass_policy": {
+        "count": 28,
+        "median_ms": 20.431749988347292,
+        "mean_ms": 21.18891071586404,
+        "min_ms": 0.059999991208314896,
+        "max_ms": 37.411199999041855
+      },
+      "warm_ranking": {
+        "count": 60,
+        "median_ms": 17.191049992106855,
+        "mean_ms": 17.54239666721939,
+        "min_ms": 13.396299997111782,
+        "max_ms": 24.8585999943316
+      },
+      "warm_policy": {
+        "count": 84,
+        "median_ms": 22.890199994435534,
+        "mean_ms": 21.971752380652884,
+        "min_ms": 0.05740000051446259,
+        "max_ms": 38.98990000016056
+      }
+    },
+    "M": {
+      "first_pass_ranking": {
+        "count": 20,
+        "median_ms": 51.889550013584085,
+        "mean_ms": 55.036165003548376,
+        "min_ms": 45.00130002270453,
+        "max_ms": 69.155100005446
+      },
+      "first_pass_policy": {
+        "count": 28,
+        "median_ms": 49.61114999605343,
+        "mean_ms": 46.36081428595519,
+        "min_ms": 0.04910002462565899,
+        "max_ms": 77.84600000013597
+      },
+      "warm_ranking": {
+        "count": 60,
+        "median_ms": 49.891350005054846,
+        "mean_ms": 49.76885999785736,
+        "min_ms": 36.24990000389516,
+        "max_ms": 73.5786999866832
+      },
+      "warm_policy": {
+        "count": 84,
+        "median_ms": 54.043550000642426,
+        "mean_ms": 49.90373214137175,
+        "min_ms": 0.058699981309473515,
+        "max_ms": 77.5318999949377
+      }
+    },
+    "C": {
+      "first_pass_ranking": {
+        "count": 20,
+        "median_ms": 51.9819000037387,
+        "mean_ms": 55.72153000248363,
+        "min_ms": 43.782300024759024,
+        "max_ms": 123.1660999765154
+      },
+      "first_pass_policy": {
+        "count": 28,
+        "median_ms": 50.792500012903474,
+        "mean_ms": 44.895614282203105,
+        "min_ms": 0.17659997683949769,
+        "max_ms": 67.46270001167431
+      },
+      "warm_ranking": {
+        "count": 60,
+        "median_ms": 48.99884999031201,
+        "mean_ms": 49.789611665376775,
+        "min_ms": 32.564799999818206,
+        "max_ms": 69.07739999587648
+      },
+      "warm_policy": {
+        "count": 84,
+        "median_ms": 53.52570000104606,
+        "mean_ms": 49.855222618567666,
+        "min_ms": 0.058399979025125504,
+        "max_ms": 79.13359999656677
+      }
+    }
+  },
+  "repeat_rankings_and_status_identical": true,
+  "runtime_error_count": 0,
+  "generated_agent_assertions": "NOT_ASSESSED_NO_AGENTS",
+  "observation_count": 576
+}

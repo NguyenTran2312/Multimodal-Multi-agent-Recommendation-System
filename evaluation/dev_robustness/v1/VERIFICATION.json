@@ -1,0 +1,43 @@
+{
+  "verified_at_utc": "2026-12-14T17:43:17.560360+00:00",
+  "client_date": "2026-12-15",
+  "baseline_file_count": 327,
+  "protected_originals_unchanged": 323,
+  "intended_existing_source_changes": [
+    "src/agents/schemas.py",
+    "src/retrieval/dish_constraints.py",
+    "src/ui/chatbot.py",
+    "src/workflow/recommendation.py"
+  ],
+  "heldout_files_unchanged": 37,
+  "data_files_unchanged": 100,
+  "prior_dev10_files_unchanged": 79,
+  "cached_model_files_unchanged": 21,
+  "full_suite": {
+    "tests": 315,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_regression_tests": 83,
+  "real_local_dev_passed": 24,
+  "real_local_dev_total": 24,
+  "dev_status_counts": {
+    "insufficient_evidence": 8,
+    "needs_clarification": 8,
+    "no_match": 4,
+    "retrieval_only": 4
+  },
+  "heldout_not_rerun_or_rescored": true,
+  "temporary_index_removed": true,
+  "git_head_unchanged": "a16c6794ba306538aab2a6d97fb1d082ebb6b4b6",
+  "no_commit_push": true,
+  "artifact_sha256": {
+    "src/retrieval/request_policy.py": "d7c8532cb43087e51e00ce45468804fee2674dda1ffd753ee0d1d039b3607a52",
+    "tests/test_dev_robustness.py": "e6815f62bfad9f73b1727a91513e6ee2511c43af3389d96bf079a826da275126",
+    "scripts/check_dev_robustness.py": "60c056b511338bb22899543e26c60ae110b77a6bd07d8b2c6290fe4e56908fc0",
+    "docs/review/DEV_ROBUSTNESS_FIXES.md": "e7a7e713d7eae879d3d3ed13b6b9d826d896eaea5a82e703ea8db578662532b8",
+    "evaluation/dev_robustness/v1/full_suite_final.xml": "19fcace5da9b147d01e43f24c05dcc41a9f352680aac8ab0cc71c59d6441ddb5",
+    "evaluation/dev_robustness/v1/local_run_v2/results.json": "2f6b50f6a753705e36aafbfde3fdc03a3bd415e3e6c4f97c770e7e38e095ca34"
+  }
+}

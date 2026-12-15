@@ -1,0 +1,23 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1998.49it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 22939.54it/s]
+Món Bún chả
+text top: [{'id': 'commons:10730767', 'concept': 'bun_cha', 'distance': 1.1025639772415161}, {'id': 'commons:10730598', 'concept': 'bun_rieu_cua', 'distance': 1.3276739120483398}, {'id': 'commons:4277475', 'concept': 'com_tam_suon', 'distance': 1.3289097547531128}]
+image top: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.364179253578186}, {'id': 'commons:10823964', 'concept': 'cao_lau', 'distance': 1.3769891262054443}, {'id': 'commons:10730598', 'concept': 'bun_rieu_cua', 'distance': 1.3903168439865112}]
+fusion winner and expected: [{'id': 'commons:10730598', 'concept': 'bun_rieu_cua', 'fusion': 1.5257692995950445, 'channels': {'text': 0.699284247847138, 'image': 0.8264850517479064}, 'ranking': 0.5, 'components': {'semantic': 1.0, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}, {'id': 'commons:10730767', 'concept': 'bun_cha', 'fusion': 1.4722536573321536, 'channels': {'text': 1.0, 'image': 0.4722536573321537}, 'ranking': 0.48246273460965083, 'components': {'semantic': 0.9649254692193017, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}]
+Món Bún thịt nướng
+text top: [{'id': 'commons:17065497', 'concept': 'bun_thit_nuong', 'distance': 1.2730005979537964}, {'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.2744134664535522}, {'id': 'commons:10730598', 'concept': 'bun_rieu_cua', 'distance': 1.309784173965454}]
+image top: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.399472951889038}, {'id': 'commons:10823964', 'concept': 'cao_lau', 'distance': 1.4136707782745361}, {'id': 'commons:10730598', 'concept': 'bun_rieu_cua', 'distance': 1.428754448890686}]
+fusion winner and expected: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'fusion': 1.9969614455848281, 'channels': {'text': 0.9969614455848281, 'image': 1.0}, 'ranking': 0.5, 'components': {'semantic': 1.0, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}, {'id': 'commons:17065497', 'concept': 'bun_thit_nuong', 'fusion': 1.615479649017764, 'channels': {'text': 1.0, 'image': 0.6154796490177642}, 'ranking': 0.4044844362392426, 'components': {'semantic': 0.8089688724784851, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}]
+Món Gỏi cuốn tôm thịt
+text top: [{'id': 'commons:26890179', 'concept': 'goi_cuon_tom_thit', 'distance': 1.2296010255813599}, {'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.4974474906921387}, {'id': 'commons:4277475', 'concept': 'com_tam_suon', 'distance': 1.526268720626831}]
+image top: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.441733717918396}, {'id': 'commons:76066247', 'concept': 'pho_ga', 'distance': 1.4504413604736328}, {'id': 'commons:10730598', 'concept': 'bun_rieu_cua', 'distance': 1.456030011177063}]
+fusion winner and expected: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'fusion': 1.604176961442091, 'channels': {'text': 0.6041769614420912, 'image': 1.0}, 'ranking': 0.5, 'components': {'semantic': 1.0, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}, {'id': 'commons:26890179', 'concept': 'goi_cuon_tom_thit', 'fusion': 1.4905914053168143, 'channels': {'text': 1.0, 'image': 0.49059140531681433}, 'ranking': 0.46459693697908244, 'components': {'semantic': 0.9291938739581649, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}]
+Món Cơm tấm sườn
+text top: [{'id': 'commons:4277475', 'concept': 'com_tam_suon', 'distance': 1.0404434204101562}, {'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.6310248374938965}, {'id': 'commons:86440425', 'concept': 'banh_mi_kep', 'distance': 1.6625136137008667}]
+image top: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'distance': 1.441503643989563}, {'id': 'commons:76066247', 'concept': 'pho_ga', 'distance': 1.4446710348129272}, {'id': 'commons:10823964', 'concept': 'cao_lau', 'distance': 1.454463005065918}]
+fusion winner and expected: [{'id': 'commons:89820376', 'concept': 'hu_tieu_nam_vang_nuoc', 'fusion': 1.3563174723120637, 'channels': {'text': 0.3563174723120637, 'image': 1.0}, 'ranking': 0.5, 'components': {'semantic': 1.0, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}, {'id': 'commons:4277475', 'concept': 'com_tam_suon', 'fusion': 1.1091349190976614, 'channels': {'text': 1.0, 'image': 0.10913491909766136}, 'ranking': 0.40887732471917526, 'components': {'semantic': 0.8177546494383505, 'dish': 0.0, 'preference': 0.0, 'review': 0.0}}]
+Saved live before snapshot: 34 cases.

@@ -64,13 +64,15 @@ def restaurant_evidence_to_candidate(
 
 def deduplicate_candidates(candidates: list[dict]) -> list[dict]:
     output: list[dict] = []
-    seen: set[tuple[str, str]] = set()
+    seen: set[tuple[str, ...]] = set()
     for candidate in candidates:
         record = candidate.get("record") or {}
         key = (
             str(record.get("name") or "").casefold(),
             str(record.get("source_url") or candidate.get("source_url") or "").casefold(),
         )
+        if record.get("entity_type") == "dish" and record.get("concept_id"):
+            key = ("dish-concept", str(record["concept_id"]).strip().casefold())
         if key != ("", "") and key in seen:
             continue
         if key != ("", ""):

@@ -1,0 +1,17 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1556.68it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 27564.94it/s]
+DEV-01: Hủ tiếu Nam Vang nước=U, Phở gà=U, Phở bò=U
+DEV-02: Hủ tiếu Nam Vang nước=0, Phở gà=0, Bún riêu cua=0
+DEV-03: NOT_RUN; missing query image / image-input runtime
+DEV-04: NOT_RUN; missing query image / image-input runtime
+DEV-05: NOT_RUN; missing query image / image-input runtime
+DEV-06: NOT_RUN; missing query image / image-input runtime
+DEV-07: NOT_RUN; missing query image / image-input runtime
+DEV-08: Hủ tiếu Nam Vang nước=0, Phở gà=0, Phở bò=0
+DEV-09: Hủ tiếu Nam Vang nước=U, Cao lầu=U, Phở bò=U
+DEV-10: Bánh cuốn nhân thịt=0, Bún thịt nướng=0, Gỏi cuốn tôm thịt=0
+{"evaluated_text_cases": 5, "input_blocked_cases": 5, "judgments_count": 70, "judgment_counts": {"U": 16, "0": 52, "1": 2}, "paid_api_calls": 0}

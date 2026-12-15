@@ -1,4 +1,5 @@
 from src.retrieval.search import build_where
+from src.retrieval.dietary import dietary_clause
 
 
 def test_build_where_maps_common_preferences():
@@ -13,7 +14,7 @@ def test_build_where_maps_common_preferences():
             {"cuisine": {"$eq": "Japanese"}},
             {"price": {"$in": ["$", "cheap", "budget"]}},
             {"location": {"$eq": "San Francisco"}},
-            {"dietary": {"$in": ["vegetarian"]}},
+            dietary_clause("vegetarian"),
         ]
     }
 

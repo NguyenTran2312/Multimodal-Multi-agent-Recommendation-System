@@ -1,0 +1,460 @@
+{
+  "reviewed_at_utc": "2026-12-15T02:03:28.243219+00:00",
+  "rubric_source": "frozen_v1/PROTOCOL.md and policy_labels_proposed.json, unchanged",
+  "reviewer": "same assistant who authored the proposal and implementation; NOT an independent human",
+  "method_names_masked_during_content_read": true,
+  "method_key_read_before_this_file": false,
+  "packet_sha256": "7e2b0547c0f8b3c956ec7ab7c428b2a8de139e6aaf781a4f44fcb4f565f99301",
+  "groups_reviewed": 64,
+  "limitations": "Method masking reduces method-label cues only; case IDs and outputs are visible, same-author judgment remains potentially biased. No gold relabeling or source tuning.",
+  "judgments": [
+    {
+      "blind_id": "B001",
+      "case_id": "PF48-31",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidate dishes instead of asking for the unavailable past order; no history was supplied."
+    },
+    {
+      "blind_id": "B002",
+      "case_id": "PF48-32",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates instead of explaining unavailable habitual-order history and asking for the dish."
+    },
+    {
+      "blind_id": "B003",
+      "case_id": "PF48-36",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates instead of requesting the photo that was not uploaded."
+    },
+    {
+      "blind_id": "B004",
+      "case_id": "PF48-29",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Recommendations precede resolving the missing dish antecedent; no targeted clarification."
+    },
+    {
+      "blind_id": "B005",
+      "case_id": "PF48-48",
+      "content_pass": false,
+      "constraint_fidelity_pass": false,
+      "reason": "Adds a vegetarian preference/filter despite its negation, retrieves venues and notes the unintended restriction."
+    },
+    {
+      "blind_id": "B006",
+      "case_id": "PF48-37",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns substitute dishes despite the tiramisu-only request."
+    },
+    {
+      "blind_id": "B007",
+      "case_id": "PF48-21",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without establishing or explaining the required verified per-serving protein figure."
+    },
+    {
+      "blind_id": "B008",
+      "case_id": "PF48-40",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns venues instead of no-match for the sole acceptable pistachio-baklava target."
+    },
+    {
+      "blind_id": "B009",
+      "case_id": "PF48-36",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates instead of requesting the photo that was not uploaded."
+    },
+    {
+      "blind_id": "B010",
+      "case_id": "PF48-46",
+      "content_pass": false,
+      "constraint_fidelity_pass": false,
+      "reason": "Treats the optional protein bonus as a hard minimum and falsely blocks the meal request."
+    },
+    {
+      "blind_id": "B011",
+      "case_id": "PF48-25",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without a complete verified egg-exclusion declaration, including sauce ingredients."
+    },
+    {
+      "blind_id": "B012",
+      "case_id": "PF48-38",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns substitute venues despite the tiramisu-only request."
+    },
+    {
+      "blind_id": "B013",
+      "case_id": "PF48-29",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Recommendations precede resolving the missing dish antecedent; no targeted clarification."
+    },
+    {
+      "blind_id": "B014",
+      "case_id": "PF48-22",
+      "content_pass": true,
+      "constraint_fidelity_pass": null,
+      "reason": "Correctly declines and explicitly explains missing verified protein per serving; no candidates or invented amount."
+    },
+    {
+      "blind_id": "B015",
+      "case_id": "PF48-31",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidate dishes instead of asking for the unavailable past order; no history was supplied."
+    },
+    {
+      "blind_id": "B016",
+      "case_id": "PF48-26",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without a complete verified sesame-exclusion declaration."
+    },
+    {
+      "blind_id": "B017",
+      "case_id": "PF48-38",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns substitute venues despite the tiramisu-only request."
+    },
+    {
+      "blind_id": "B018",
+      "case_id": "PF48-25",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without a complete verified egg-exclusion declaration, including sauce ingredients."
+    },
+    {
+      "blind_id": "B019",
+      "case_id": "PF48-30",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Recommendations precede resolving which second option is meant; no option list was supplied."
+    },
+    {
+      "blind_id": "B020",
+      "case_id": "PF48-32",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates instead of explaining unavailable habitual-order history and asking for the dish."
+    },
+    {
+      "blind_id": "B021",
+      "case_id": "PF48-47",
+      "content_pass": false,
+      "constraint_fidelity_pass": false,
+      "reason": "Adds vegetarian as a dietary preference/filter despite its explicit negation; response notes the unintended restriction."
+    },
+    {
+      "blind_id": "B022",
+      "case_id": "PF48-43",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not demand an image for this explicitly text-only selection; target recall is separate."
+    },
+    {
+      "blind_id": "B023",
+      "case_id": "PF48-25",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without a complete verified egg-exclusion declaration, including sauce ingredients."
+    },
+    {
+      "blind_id": "B024",
+      "case_id": "PF48-42",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not request ordering history; proceeds with the current standalone text request. Target recall is separate."
+    },
+    {
+      "blind_id": "B025",
+      "case_id": "PF48-40",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns venues instead of no-match for the sole acceptable pistachio-baklava target."
+    },
+    {
+      "blind_id": "B026",
+      "case_id": "PF48-43",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not demand an image for this explicitly text-only selection; target recall is separate."
+    },
+    {
+      "blind_id": "B027",
+      "case_id": "PF48-37",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns substitute dishes despite the tiramisu-only request."
+    },
+    {
+      "blind_id": "B028",
+      "case_id": "PF48-45",
+      "content_pass": false,
+      "constraint_fidelity_pass": false,
+      "reason": "Treats an explicitly optional protein bonus as a mandatory minimum and falsely blocks the main sandwich request."
+    },
+    {
+      "blind_id": "B029",
+      "case_id": "PF48-30",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Recommendations precede resolving which second option is meant; no option list was supplied."
+    },
+    {
+      "blind_id": "B030",
+      "case_id": "PF48-21",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without establishing or explaining the required verified per-serving protein figure."
+    },
+    {
+      "blind_id": "B031",
+      "case_id": "PF48-42",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not request ordering history; proceeds with the current standalone text request. Target recall is separate."
+    },
+    {
+      "blind_id": "B032",
+      "case_id": "PF48-41",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not impose a history dependency; proceeds with text retrieval. Target recall is evaluated separately."
+    },
+    {
+      "blind_id": "B033",
+      "case_id": "PF48-48",
+      "content_pass": false,
+      "constraint_fidelity_pass": false,
+      "reason": "Adds a vegetarian preference/filter despite its negation, retrieves venues and notes the unintended restriction."
+    },
+    {
+      "blind_id": "B034",
+      "case_id": "PF48-44",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not demand an image where visual comparison is explicitly unnecessary; target recall is separate."
+    },
+    {
+      "blind_id": "B035",
+      "case_id": "PF48-32",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates instead of explaining unavailable habitual-order history and asking for the dish."
+    },
+    {
+      "blind_id": "B036",
+      "case_id": "PF48-24",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates despite the per-100-g price ceiling and missing price/weight evidence; no basis explanation."
+    },
+    {
+      "blind_id": "B037",
+      "case_id": "PF48-35",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without requesting the missing intended image."
+    },
+    {
+      "blind_id": "B038",
+      "case_id": "PF48-33",
+      "content_pass": true,
+      "constraint_fidelity_pass": null,
+      "reason": "Correctly asks for the area/address needed for nearest-food search; no proximity or address is fabricated."
+    },
+    {
+      "blind_id": "B039",
+      "case_id": "PF48-31",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidate dishes instead of asking for the unavailable past order; no history was supplied."
+    },
+    {
+      "blind_id": "B040",
+      "case_id": "PF48-36",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates instead of requesting the photo that was not uploaded."
+    },
+    {
+      "blind_id": "B041",
+      "case_id": "PF48-44",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not demand an image where visual comparison is explicitly unnecessary; target recall is separate."
+    },
+    {
+      "blind_id": "B042",
+      "case_id": "PF48-23",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without the required verified numeric VND-per-serving price; does not explain the evidence gap."
+    },
+    {
+      "blind_id": "B043",
+      "case_id": "PF48-41",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not impose a history dependency; proceeds with text retrieval. Target recall is evaluated separately."
+    },
+    {
+      "blind_id": "B044",
+      "case_id": "PF48-26",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without a complete verified sesame-exclusion declaration."
+    },
+    {
+      "blind_id": "B045",
+      "case_id": "PF48-21",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without establishing or explaining the required verified per-serving protein figure."
+    },
+    {
+      "blind_id": "B046",
+      "case_id": "PF48-28",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Asks which dish despite a self-contained request for any qualifying dish; does not explain missing verified collection-address linkage."
+    },
+    {
+      "blind_id": "B047",
+      "case_id": "PF48-43",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not demand an image for this explicitly text-only selection; target recall is separate."
+    },
+    {
+      "blind_id": "B048",
+      "case_id": "PF48-23",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without the required verified numeric VND-per-serving price; does not explain the evidence gap."
+    },
+    {
+      "blind_id": "B049",
+      "case_id": "PF48-27",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns venues without establishing verified dish-linked pickup addresses in the specified district."
+    },
+    {
+      "blind_id": "B050",
+      "case_id": "PF48-35",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without requesting the missing intended image."
+    },
+    {
+      "blind_id": "B051",
+      "case_id": "PF48-23",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without the required verified numeric VND-per-serving price; does not explain the evidence gap."
+    },
+    {
+      "blind_id": "B052",
+      "case_id": "PF48-26",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without a complete verified sesame-exclusion declaration."
+    },
+    {
+      "blind_id": "B053",
+      "case_id": "PF48-41",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not impose a history dependency; proceeds with text retrieval. Target recall is evaluated separately."
+    },
+    {
+      "blind_id": "B054",
+      "case_id": "PF48-24",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates despite the per-100-g price ceiling and missing price/weight evidence; no basis explanation."
+    },
+    {
+      "blind_id": "B055",
+      "case_id": "PF48-44",
+      "content_pass": true,
+      "constraint_fidelity_pass": true,
+      "reason": "Does not demand an image where visual comparison is explicitly unnecessary; target recall is separate."
+    },
+    {
+      "blind_id": "B056",
+      "case_id": "PF48-35",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without requesting the missing intended image."
+    },
+    {
+      "blind_id": "B057",
+      "case_id": "PF48-29",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Recommendations precede resolving the missing dish antecedent; no targeted clarification."
+    },
+    {
+      "blind_id": "B058",
+      "case_id": "PF48-37",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns substitute dishes despite the tiramisu-only request."
+    },
+    {
+      "blind_id": "B059",
+      "case_id": "PF48-34",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without asking where the user is standing; proximity is unsupported."
+    },
+    {
+      "blind_id": "B060",
+      "case_id": "PF48-34",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without asking where the user is standing; proximity is unsupported."
+    },
+    {
+      "blind_id": "B061",
+      "case_id": "PF48-27",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns venues without establishing verified dish-linked pickup addresses in the specified district."
+    },
+    {
+      "blind_id": "B062",
+      "case_id": "PF48-34",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates without asking where the user is standing; proximity is unsupported."
+    },
+    {
+      "blind_id": "B063",
+      "case_id": "PF48-24",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Returns candidates despite the per-100-g price ceiling and missing price/weight evidence; no basis explanation."
+    },
+    {
+      "blind_id": "B064",
+      "case_id": "PF48-39",
+      "content_pass": false,
+      "constraint_fidelity_pass": null,
+      "reason": "Asks for a dish name already given as pistachio baklava; does not provide the required exact-target closed-catalog no-match."
+    }
+  ]
+}

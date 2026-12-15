@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-12-14T17:15:52.236258+00:00",
+  "source_results_sha256": "eef13e98ee34f5f41047ed8cbd17d313e24f9543ac6686dab6dcaa9e0c6a0b56",
+  "source_completion_sha256": "c2af6935a5e10027863400c0c76f206cdbf84a2bdb9184fa8fab44ec9dbd730d",
+  "freeze_manifest_sha256": "d88e279920d1d76e4bc2fcd37be3365c27b1e9ca94f55477785b481af41ab81f",
+  "generator_sha256": "00b5db61a9013d67fef58ba033a170e5ec2aedd89ac18713abf30e9d034e7f99",
+  "generated_files_sha256": {
+    "docs/review/HELDOUT30_TMC_RESULTS.md": "fb67eb2057967da8bb1e57717e739d476b1af4d395718ed092a9b8380d7b6903",
+    "evaluation/heldout30/analysis_v1/CASE_OUTCOMES.md": "c927cd6889884d5a6b652beee9f7be77feec01825a4c563b7b8d4fc42957e422",
+    "evaluation/heldout30/analysis_v1/robustness_interpretation.json": "9c170c0efaccb873f54bcdd61e2df16df40e68a6d3ab635b4918e7f4feacec87"
+  },
+  "editorial_note": "Post-generation wording/spacing clarified, including language-group mean wording; all numeric results, frozen code/labels and raw artifacts unchanged. Final report also documents the pytest snapshot collection fix and passing suite; no numerical changes."
+}

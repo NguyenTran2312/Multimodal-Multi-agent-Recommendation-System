@@ -1,0 +1,45 @@
+{
+  "policy_sha256": "698ae7fae42a24738978311a5c59a6e0c53ff3fec2477b710bf7fedf0b42a4e2",
+  "baseline_sha256": "15a0164267ebc90346b246b6a9e39901b14eab3d18f12e39b1f4fe2d1d7239ec",
+  "paid_api_calls": 0,
+  "signals": [
+    {
+      "id": "DEV-03",
+      "signal": {
+        "form": "pancake",
+        "scores": {
+          "noodle_soup": 0.26614967654359994,
+          "noodle_dish": 0.3163320403775844,
+          "roll": 0.29778003778036566,
+          "pancake": 0.33717829749157097,
+          "rice": 0.30727021076460204,
+          "sandwich": 0.24773515961912937
+        },
+        "margin": 0.020846257113986577,
+        "accepted": false,
+        "minimum_similarity": 0.2,
+        "minimum_margin": 0.03,
+        "calibrated_probability": false
+      }
+    },
+    {
+      "id": "DEV-04",
+      "signal": {
+        "form": "noodle_soup",
+        "scores": {
+          "noodle_soup": 0.3197856363700511,
+          "noodle_dish": 0.30196315981052296,
+          "roll": 0.25952147603743714,
+          "pancake": 0.22433428987784804,
+          "rice": 0.2378717776079243,
+          "sandwich": 0.20888362345800807
+        },
+        "margin": 0.017822476559528122,
+        "accepted": false,
+        "minimum_similarity": 0.2,
+        "minimum_margin": 0.03,
+        "calibrated_probability": false
+      }
+    }
+  ]
+}

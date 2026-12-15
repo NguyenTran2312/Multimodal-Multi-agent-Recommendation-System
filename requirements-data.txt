@@ -1,0 +1,7 @@
+# Optional acquisition tools; not needed to run the existing local demo.
+-r requirements.txt
+-c requirements-lock-win-py314.txt
+datasets==5.2.0
+dill==0.4.1
+multiprocess==0.70.19
+pyarrow==26.0.1

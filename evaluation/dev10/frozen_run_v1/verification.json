@@ -1,0 +1,14 @@
+{
+  "frozen_manifest_sha256": "24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4",
+  "frozen_bundle_intact": true,
+  "production_source_unchanged": true,
+  "normalized_data_unchanged": true,
+  "index_semantic_unchanged": true,
+  "evaluation_code_sha256": {
+    "scripts/freeze_dev10.py": "bd879348cef28cb72b61f633d7f314888af5f169dd6a2d458bcc562d93033ef6",
+    "scripts/evaluate_frozen_dev10.py": "917b4aa48a2d4eb2dfe661b90e6a7b9bdb8adf5b65cb213f86f76b778f948da2",
+    "evaluation/dev10/frozen_evaluation.py": "ece1d17538f3f5d7c9f66850517b9d3f0828e81143cbdc0dc44edb4ae2a9049a"
+  },
+  "results_sha256": "15a0164267ebc90346b246b6a9e39901b14eab3d18f12e39b1f4fe2d1d7239ec",
+  "report_links_valid": true
+}

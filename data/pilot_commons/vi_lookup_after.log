@@ -1,0 +1,41 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3462.14it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 27253.97it/s]
+VI-pho_bo: pho_bo -> pho_bo
+EN-pho_bo: pho_bo -> pho_bo
+VI-pho_ga: pho_ga -> pho_ga
+EN-pho_ga: pho_ga -> pho_ga
+VI-bun_bo_hue: bun_bo_hue -> bun_bo_hue
+EN-bun_bo_hue: bun_bo_hue -> bun_bo_hue
+VI-bun_rieu_cua: bun_rieu_cua -> bun_rieu_cua
+EN-bun_rieu_cua: bun_rieu_cua -> bun_rieu_cua
+VI-hu_tieu_nam_vang_nuoc: hu_tieu_nam_vang_nuoc -> hu_tieu_nam_vang_nuoc
+EN-hu_tieu_nam_vang_nuoc: hu_tieu_nam_vang_nuoc -> hu_tieu_nam_vang_nuoc
+VI-mi_quang: mi_quang -> mi_quang
+EN-mi_quang: mi_quang -> mi_quang
+VI-cao_lau: cao_lau -> cao_lau
+EN-cao_lau: cao_lau -> cao_lau
+VI-bun_cha: bun_rieu_cua -> bun_cha
+EN-bun_cha: bun_cha -> bun_cha
+VI-bun_thit_nuong: hu_tieu_nam_vang_nuoc -> bun_thit_nuong
+EN-bun_thit_nuong: bun_thit_nuong -> bun_thit_nuong
+VI-goi_cuon_tom_thit: hu_tieu_nam_vang_nuoc -> goi_cuon_tom_thit
+EN-goi_cuon_tom_thit: goi_cuon_tom_thit -> goi_cuon_tom_thit
+VI-banh_cuon_nhan_thit: banh_cuon_nhan_thit -> banh_cuon_nhan_thit
+EN-banh_cuon_nhan_thit: banh_cuon_nhan_thit -> banh_cuon_nhan_thit
+VI-banh_xeo: banh_xeo -> banh_xeo
+EN-banh_xeo: banh_xeo -> banh_xeo
+VI-com_tam_suon: hu_tieu_nam_vang_nuoc -> com_tam_suon
+EN-com_tam_suon: com_tam_suon -> com_tam_suon
+VI-banh_mi_kep: banh_mi_kep -> banh_mi_kep
+EN-banh_mi_kep: banh_mi_kep -> banh_mi_kep
+SOFT-VEGETARIAN: banh_mi_kep -> banh_mi_kep
+STRICT-VEGETARIAN: None -> None
+STRICT-VEGAN: None -> None
+STRICT-MULTIPLE: None -> None
+STRICT-CUISINE: None -> None
+STRICT-LOCATION: None -> None
+{"summary": {"VI-": {"before": 10, "after": 14, "total": 14}, "EN-": {"before": 14, "after": 14, "total": 14}}, "unchanged_data": true, "paid_api_calls": 0, "control_queries": 4, "variants": 3}

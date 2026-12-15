@@ -1,0 +1,568 @@
+{
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=banh+cuon+pork&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Csha1",
+  "pages": [
+    {
+      "pageid": 10824398,
+      "ns": 6,
+      "title": "File:Banh Cuon Thit (tossed).jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3107932,
+          "width": 3072,
+          "height": 2304,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Banh_Cuon_Thit_%28tossed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Banh_Cuon_Thit_(tossed).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10824398",
+          "sha1": "fffeeeeb7cf72366851364bb2e37a3ccbb2d3379",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2010-07-07 11:47:58",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Banh Cuon Thit (tossed)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon Digital IXUS 750|Giò lụa|Bánh cuốn|Flickr images uploaded by Flickr upload bot",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Rice flour rolls filled with ground beef, tossed together with slices of pork loaf (nem chua), cucumber, basil and bean sprouts @ Thanh Son Tofu",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-03-29 09:43:48",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "originally posted to <b><a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a></b> as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/91372089@N00/3395360587\">Banh Cuon Thit (tossed)</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/91372089@N00\">Ron Diggity</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 7 July 2010, 11:47 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/wiki/User:Nguy%E1%BB%85n_Thanh_Quang\" title=\"User:Nguyễn Thanh Quang\">Nguyễn Thanh Quang</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83152017,
+      "ns": 6,
+      "title": "File:Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg - Thanh Ha (3015036072).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 467843,
+          "width": 2048,
+          "height": 1536,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Special_Broken_Rice_with_Pork_Chop%2C_Shredded_Pork_Skin_and_Fried_Egg_-_Thanh_Ha_%283015036072%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Special_Broken_Rice_with_Pork_Chop,_Shredded_Pork_Skin_and_Fried_Egg_-_Thanh_Ha_(3015036072).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83152017",
+          "sha1": "aeff52c1a477b685fedace2fdd4f07bd3aa62930",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-17 09:04:25",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg - Thanh Ha (3015036072)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR 2|Rice with fried eggs|Files from rice tag of Alpha Flickr stream uploaded by Netha Hussain",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg - Thanh Ha AUD8\n</p><p><br>\nAs the names suggests, Thanh Ha is famous for Banh Cuon, silky rolled rice noodles, and that's what we love. It is also the only place in town that makes mung bean pie packed with tender mung beans and creamy taro binding.\n</p><p>I've never had the broken rice there, but I wasn't disappointed by the amount of accompaniments to the mound of rice. At first looks, the rice doesn't seem all that special, but the texture of each grain was firm and had a wonderful fragrance that can only come from lard, probably pork, mixed into the rice during cooking. If that disgusts you, think of coconut rice and how the rich coconut milk coats each grain of rice.\n</p><p>Thanh Ha also do wonderful Vietnamese Pancakes that is also another favourite of ours. That will have to be next time...\n</p><p>Banh Cuon Thanh Ha Restaurant\n(03) 9429 8130\nShp 1/ 172 Victoria St\nRichmond VIC 3121\n</p><p>Reviews:\n- &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html\">http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html</a>\"&gt;Thanh Ha - Mietta's&lt;/a&gt;\n</p><p><br>\nPhotos:\n- &lt;a href=\"/photos/avlxyz/3015034942/\"&gt;Mung Bean Pie&lt;/a&gt; - AUD2\n- &lt;a href=\"/photos/avlxyz/3015036072/\"&gt;Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg&lt;/a&gt; - AUD8\n</p>\n- &lt;a href=\"/photos/avlxyz/3014200871/\"&gt;Steamed Rice Noodles with Pork Loaf and Mung Bean Pie&lt;/a&gt; - AUD7.50",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-11-09 11:36",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/avlxyz/3015036072/\">Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg - Thanh Ha</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83152015,
+      "ns": 6,
+      "title": "File:Steamed Rice Noodles with Pork Loaf and Mung Bean Pie - Thanh Ha (3014200871).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 390103,
+          "width": 2048,
+          "height": 1536,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Steamed_Rice_Noodles_with_Pork_Loaf_and_Mung_Bean_Pie_-_Thanh_Ha_%283014200871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Steamed_Rice_Noodles_with_Pork_Loaf_and_Mung_Bean_Pie_-_Thanh_Ha_(3014200871).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83152015",
+          "sha1": "175ce833dff5f9f56b08aa6f6953236d23642cde",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-17 09:04:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Steamed Rice Noodles with Pork Loaf and Mung Bean Pie - Thanh Ha (3014200871)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR 2|Files from rice tag of Alpha Flickr stream uploaded by Netha Hussain",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Steamed Rice Noodles with Pork Loaf and Mung Bean Pie - AUD7.50\n</p><p><br>\nAs the names suggests, Thanh Ha is famous for Banh Cuon, silky rolled rice noodles, and that's what we love. It is also the only place in town that makes mung bean pie packed with tender mung beans and creamy taro binding.\n</p><p>I've never had the broken rice there, but I wasn't disappointed by the amount of accompaniments to the mound of rice. At first looks, the rice doesn't seem all that special, but the texture of each grain was firm and had a wonderful fragrance that can only come from lard, probably pork, mixed into the rice during cooking. If that disgusts you, think of coconut rice and how the rich coconut milk coats each grain of rice.\n</p><p>Thanh Ha also do wonderful Vietnamese Pancakes that is also another favourite of ours. That will have to be next time...\n</p><p>Banh Cuon Thanh Ha Restaurant\n(03) 9429 8130\nShp 1/ 172 Victoria St\nRichmond VIC 3121\n</p><p>Reviews:\n- &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html\">http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html</a>\"&gt;Thanh Ha - Mietta's&lt;/a&gt;\n</p><p><br>\nPhotos:\n- &lt;a href=\"/photos/avlxyz/3015034942/\"&gt;Mung Bean Pie&lt;/a&gt; - AUD2\n- &lt;a href=\"/photos/avlxyz/3015036072/\"&gt;Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg&lt;/a&gt; - AUD8\n</p>\n- &lt;a href=\"/photos/avlxyz/3014200871/\"&gt;Steamed Rice Noodles with Pork Loaf and Mung Bean Pie&lt;/a&gt; - AUD7.50",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-11-09 11:38",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/avlxyz/3014200871/\">Steamed Rice Noodles with Pork Loaf and Mung Bean Pie - Thanh Ha</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 35190579,
+      "ns": 6,
+      "title": "File:Vietnamese minced pork rice rolls.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 89098,
+          "width": 800,
+          "height": 600,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Vietnamese_minced_pork_rice_rolls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35190579",
+          "sha1": "df4b84659b16de8c492febdc9488a38f6ee59ba0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-09-06 20:41:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Vietnamese minced pork rice rolls",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Bánh cuốn|Pork dishes of Vietnam|Flickr images reviewed by FlickreviewR|Files uploaded by User:Northamerica1000|Vietnamese cuisine in Australia",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Vietnamese minced pork rice rolls",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007-01-06 18:42",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/avlxyz/348229976/\">Vietnamese Minced Pork Rice Rolls</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83152184,
+      "ns": 6,
+      "title": "File:米卷 Rice Paper Rolls filled with pork - Thanh Ha AUD6.50 (3437272319).jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 123888,
+          "width": 2048,
+          "height": 1371,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E7%B1%B3%E5%8D%B7_Rice_Paper_Rolls_filled_with_pork_-_Thanh_Ha_AUD6.50_%283437272319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E7%B1%B3%E5%8D%B7_Rice_Paper_Rolls_filled_with_pork_-_Thanh_Ha_AUD6.50_(3437272319).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83152184",
+          "sha1": "a1b93cbb5917b17aef92441711d3e765e11547d2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-17 09:10:29",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "米卷 Rice Paper Rolls filled with pork - Thanh Ha AUD6.50 (3437272319)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR 2|Files from rice tag of Alpha Flickr stream uploaded by Netha Hussain",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Great rice paper rolls require a chewy skin and a good filling. The rice paper rolls at Thanh Ha ticks both boxes with a chewy just moist rice paper wrapper and a filling of shredded lean pork and pork rind with enough shredded lettuce to make it moist. The requisite sprinkle of ground toasted rice gives the pork rind a nutty toasty flavour, and the shredded shiso leaf and mint lends sophistication to a simple snack.\n</p><p>The Cambodian Rice Noodle Soup is also good with lean pork, heart and liver all poached whole to perfection and then sliced thinly so that each of the stringy, chrunchy and floury textures hold their own. Added to this is a scattering of rendered cubes of pork fat for some extra porky flavour. Yum! It almost makes the slice of calamari and peeled prawn extraneous.\n</p><p>Banh Cuon Thanh Ha Restaurant\n(03) 9429 8130\nShp 1/ 172 Victoria St\nRichmond VIC 3121\n</p><p>Reviews:\n</p>\n- &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html\">http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html</a>\"&gt;Thanh Ha - Mietta's&lt;/a&gt;",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-04-13 14:24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/avlxyz/3437272319/\">米卷 Rice Paper Rolls filled with pork - Thanh Ha AUD6.50</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83152180,
+      "ns": 6,
+      "title": "File:金边粉 Cambodian Rice Noodle Soup - Thanh Ha AUD7.50 (3438081634).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 222307,
+          "width": 2048,
+          "height": 1371,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%E9%87%91%E8%BE%B9%E7%B2%89_Cambodian_Rice_Noodle_Soup_-_Thanh_Ha_AUD7.50_%283438081634%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E8%BE%B9%E7%B2%89_Cambodian_Rice_Noodle_Soup_-_Thanh_Ha_AUD7.50_(3438081634).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83152180",
+          "sha1": "f887df7e1208e637b8948532f6d5e546703bc93e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-17 09:10:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "金边粉 Cambodian Rice Noodle Soup - Thanh Ha AUD7.50 (3438081634)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR 2|Files from rice tag of Alpha Flickr stream uploaded by Netha Hussain",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Great rice paper rolls require a chewy skin and a good filling. The rice paper rolls at Thanh Ha ticks both boxes with a chewy just moist rice paper wrapper and a filling of shredded lean pork and pork rind with enough shredded lettuce to make it moist. The requisite sprinkle of ground toasted rice gives the pork rind a nutty toasty flavour, and the shredded shiso leaf and mint lends sophistication to a simple snack.\n</p><p>The Cambodian Rice Noodle Soup is also good with lean pork, heart and liver all poached whole to perfection and then sliced thinly so that each of the stringy, chrunchy and floury textures hold their own. Added to this is a scattering of rendered cubes of pork fat for some extra porky flavour. Yum! It almost makes the slice of calamari and peeled prawn extraneous.\n</p><p>Banh Cuon Thanh Ha Restaurant\n(03) 9429 8130\nShp 1/ 172 Victoria St\nRichmond VIC 3121\n</p><p>Reviews:\n</p>\n- &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html\">http://www.miettas.com.au/Australia/Victoria/Richmond/Thanh_Ha.html</a>\"&gt;Thanh Ha - Mietta's&lt;/a&gt;",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-04-13 14:25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/avlxyz/3438081634/\">金边粉 Cambodian Rice Noodle Soup - Thanh Ha AUD7.50</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

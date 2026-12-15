@@ -1,0 +1,644 @@
+{
+  "status": "DRAFT_PENDING_REVIEW",
+  "scope": "Same existing 14 exact photo representatives for ranking only; not the full policy corpus.",
+  "derived_from": "evaluation/heldout30/frozen_v1/candidate_evidence.json; catalog evidence reused, not old queries/qrels",
+  "candidates": [
+    {
+      "concept_id": "pho_bo",
+      "candidate_id": "commons:3516663",
+      "name": "Phở bò",
+      "image_path": "data/pilot_commons/images/commons_3516663.jpg",
+      "image_sha256": "1c5e09df05630795c67d6a6e4f07fbb44347ee8fff479cc4fba0c29dcfb4c095",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+      "license": "CC BY 3.0",
+      "author": "Kham Tran  -  www.khamtran.com",
+      "description": "Vietnamese beef noodle soup. Source title and description identify beef pho.",
+      "ingredients_partial": [
+        "beef"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_soup",
+      "is_soup": true,
+      "property_evidence": {
+        "name": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+          "basis": "Source title/description identifies dish."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "pho_ga",
+      "candidate_id": "commons:76066247",
+      "name": "Phở gà",
+      "image_path": "data/pilot_commons/images/commons_76066247.jpg",
+      "image_sha256": "82528c7abea781b026133fd0aa62bc6c84acba7128fa19de8584df97f9e62d2f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nowforever",
+      "description": "Phở gà / Chicken pho. Source description identifies chicken pho.",
+      "ingredients_partial": [
+        "chicken"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_soup",
+      "is_soup": true,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+          "basis": "Source description identifies chicken pho."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "bun_bo_hue",
+      "candidate_id": "commons:95980795",
+      "name": "Bún bò Huế",
+      "image_path": "data/pilot_commons/images/commons_95980795.jpg",
+      "image_sha256": "5af90d8b268753b6fdc0c76de0cf8965ed9a61305cdde570f38077761cb6e449",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Baoothersks",
+      "description": "Bún bò Huế / Bun bo Hue. Source description explicitly identifies beef balls and tendons.",
+      "ingredients_partial": [
+        "beef balls",
+        "tendons"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_soup",
+      "is_soup": true,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+          "basis": "Source description explicitly identifies beef balls and tendons."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "bun_rieu_cua",
+      "candidate_id": "commons:10730598",
+      "name": "Bún riêu cua",
+      "image_path": "data/pilot_commons/images/commons_10730598.jpg",
+      "image_sha256": "f9677a729fa1c4fdaabe435937b98f8c9c6073e29512585b4431cf341367f39c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alpha",
+      "description": "Bún riêu cua / Crab bun rieu. Source title and description identify crab bun rieu served in broth.",
+      "ingredients_partial": [
+        "crab"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_soup",
+      "is_soup": true,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg",
+          "basis": "Source title and description identify crab bun rieu served in broth."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "candidate_id": "commons:89820376",
+      "name": "Hủ tiếu Nam Vang nước",
+      "image_path": "data/pilot_commons/images/commons_89820376.jpg",
+      "image_sha256": "1ab7b7c329aa96cc46052238d8d9fdce2f9dbed38537539dd1f6a9018826c83c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+      "license": "Public domain (PD-self)",
+      "author": "Phương Huy  ( thảo luận )",
+      "description": "Hủ tiếu Nam Vang nước / Nam Vang noodle soup. Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted.",
+      "ingredients_partial": [
+        "meat (giò)"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_soup",
+      "is_soup": true,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+          "basis": "Source identifies Nam Vang hu tieu with gio. Visual inspection confirms broth and bone-in meat; exact meat species and full recipe are not asserted."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "mi_quang",
+      "candidate_id": "commons:119843025",
+      "name": "Mì Quảng",
+      "image_path": "data/pilot_commons/images/commons_119843025.jpg",
+      "image_sha256": "ba74d01710ce50b2bf7f23ffc334dffb48d7bae3d0f94fe9cb3221996334ba9c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jpatokal",
+      "description": "Mì Quảng / Mi Quang. Source description explicitly identifies Mi Quang with pork and shrimp.",
+      "ingredients_partial": [
+        "pork",
+        "shrimp"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_dish",
+      "is_soup": null,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+          "basis": "Source description explicitly identifies Mi Quang with pork and shrimp."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence.",
+        "Broth amount/category remains unresolved; preserve U where needed."
+      ]
+    },
+    {
+      "concept_id": "cao_lau",
+      "candidate_id": "commons:10823964",
+      "name": "Cao lầu",
+      "image_path": "data/pilot_commons/images/commons_10823964.jpg",
+      "image_sha256": "70e44763a3f6b85018da35c4f1fbd6c434b156963b8a50d8c0ad8c75e5e6e40f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Charles Haynes",
+      "description": "Cao lầu / Cao lau. Source title identifies Cao Lau; description explicitly identifies pork.",
+      "ingredients_partial": [
+        "pork"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_dish",
+      "is_soup": null,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg",
+          "basis": "Source title identifies Cao Lau; description explicitly identifies pork."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence.",
+        "Broth amount/category remains unresolved; preserve U where needed."
+      ]
+    },
+    {
+      "concept_id": "bun_cha",
+      "candidate_id": "commons:10730767",
+      "name": "Bún chả",
+      "image_path": "data/pilot_commons/images/commons_10730767.jpg",
+      "image_sha256": "9fd84b7c4c45d5f05b704bd4dafb24ea2f363f4c96df5debdfc7931c6760d4e7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Charles Haynes",
+      "description": "Bún chả / Bun cha. Source title identifies bun cha; description explicitly identifies grilled meat. Exact meat species is not separately asserted.",
+      "ingredients_partial": [
+        "meat"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_dish",
+      "is_soup": false,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg",
+          "basis": "Source title identifies bun cha; description explicitly identifies grilled meat. Exact meat species is not separately asserted."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence.",
+        "Noodles not verified in pictured variant; preserve U for noodle-dependent requests."
+      ]
+    },
+    {
+      "concept_id": "bun_thit_nuong",
+      "candidate_id": "commons:17065497",
+      "name": "Bún thịt nướng",
+      "image_path": "data/pilot_commons/images/commons_17065497.jpg",
+      "image_sha256": "5c63ea2f6d20f1579fdd366d32a1f0dc2af34851ec2e2d134a4036f8e1e7e17d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Takeaway",
+      "description": "Bún thịt nướng / Grilled pork vermicelli. Source description explicitly identifies barbecued pork on rice vermicelli.",
+      "ingredients_partial": [
+        "pork"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "noodle_dish",
+      "is_soup": false,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg",
+          "basis": "Source description explicitly identifies barbecued pork on rice vermicelli."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "goi_cuon_tom_thit",
+      "candidate_id": "commons:26890179",
+      "name": "Gỏi cuốn tôm thịt",
+      "image_path": "data/pilot_commons/images/commons_26890179.jpg",
+      "image_sha256": "32a9309208585a09a479311e024e4eeecdb33ffb8536abf2096fcdaedb9822dc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "cyclonebill  from Copenhagen, Denmark",
+      "description": "Gỏi cuốn tôm thịt / Shrimp and pork summer rolls. Source description explicitly identifies summer rolls with BOTH shrimp and pork.",
+      "ingredients_partial": [
+        "shrimp",
+        "pork"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "roll",
+      "is_soup": false,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg",
+          "basis": "Source description explicitly identifies summer rolls with BOTH shrimp and pork."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "banh_cuon_nhan_thit",
+      "candidate_id": "commons:35190579",
+      "name": "Bánh cuốn nhân thịt",
+      "image_path": "data/pilot_commons/images/commons_35190579.jpg",
+      "image_sha256": "dc96e7e4e8ea92ff9cf14ae7ec98d06fc3deeb0b9b2f5a65a9afe04ea1078f5b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alpha  from Melbourne, Australia",
+      "description": "Bánh cuốn nhân thịt / Meat-filled steamed rice rolls. Source title/description explicitly identify minced-pork rice rolls.",
+      "ingredients_partial": [
+        "pork"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "roll",
+      "is_soup": false,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg",
+          "basis": "Source title/description explicitly identify minced-pork rice rolls."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "banh_xeo",
+      "candidate_id": "commons:149678602",
+      "name": "Bánh xèo",
+      "image_path": "data/pilot_commons/images/commons_149678602.jpg",
+      "image_sha256": "8b39f1d1b5fc34cacaa24fa13500ce8312c0d25072e26f4fbb191dfd3b71cba2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ser Amantio di Nicolao",
+      "description": "Bánh xèo / Banh xeo. Source title explicitly identifies banh xeo with pork sausage and shrimp; this applies only to this pictured variant.",
+      "ingredients_partial": [
+        "pork sausage",
+        "shrimp"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "pancake",
+      "is_soup": false,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+          "basis": "Source title explicitly identifies banh xeo with pork sausage and shrimp; this applies only to this pictured variant."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "com_tam_suon",
+      "candidate_id": "commons:4277475",
+      "name": "Cơm tấm sườn",
+      "image_path": "data/pilot_commons/images/commons_4277475.jpg",
+      "image_sha256": "59c50d50beec94532265feb05a1a1961ffc6872b8ea5f4f407f2a1e15783f1c7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alpha  from Melbourne, Australia",
+      "description": "Cơm tấm sườn / Broken rice with pork chop. Source title identifies com tam suon bi cha; description explicitly identifies a pork chop.",
+      "ingredients_partial": [
+        "pork chop"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "rice",
+      "is_soup": false,
+      "property_evidence": {
+        "name_and_concept": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg",
+          "basis": "Source title identifies com tam suon bi cha; description explicitly identifies a pork chop."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    },
+    {
+      "concept_id": "banh_mi_kep",
+      "candidate_id": "commons:86440425",
+      "name": "Bánh mì kẹp",
+      "image_path": "data/pilot_commons/images/commons_86440425.jpg",
+      "image_sha256": "36b61679ba46098ee524c913dfe5c12683a5bde8357dee104ae29dea0499fabb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "jasonlam",
+      "description": "Vietnamese pork baguette sandwich. Source title identifies pork banh mi.",
+      "ingredients_partial": [
+        "pork"
+      ],
+      "ingredients_complete": false,
+      "dish_form": "sandwich",
+      "is_soup": false,
+      "property_evidence": {
+        "name": {
+          "status": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+          "basis": "Source title/description identifies dish."
+        },
+        "ingredients": {
+          "status": "partial",
+          "source": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        },
+        "vegetarian": {
+          "status": "verified_false",
+          "source": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg"
+        },
+        "price_location_allergens_temperature": {
+          "status": "unknown"
+        },
+        "dish_form": {
+          "source": "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+          "visual_review": "data/pilot_commons/visual_review14.json",
+          "status": "verified_shape",
+          "note": "Small-broth soup classification remains unknown for Mi Quang/Cao lau."
+        }
+      },
+      "cautions": [
+        "No transfer of recipe or other photo evidence.",
+        "No ingredient omission proves absence."
+      ]
+    }
+  ]
+}

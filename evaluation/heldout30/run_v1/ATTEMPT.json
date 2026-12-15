@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-14T17:12:45.602119+00:00",
+  "client_date": "2026-12-15",
+  "status": "STARTED",
+  "command": [
+    "evaluation/heldout30/run.py"
+  ],
+  "freeze_manifest_sha256": "d88e279920d1d76e4bc2fcd37be3365c27b1e9ca94f55477785b481af41ab81f"
+}

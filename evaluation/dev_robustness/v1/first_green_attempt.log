@@ -1,0 +1,28 @@
+..................F..........................F..F........                [100%]
+================================== FAILURES ===================================
+____________ test_new_dev_requests_follow_expected_policy[DEV-R19] ____________
+tests\test_dev_robustness.py:42: in test_new_dev_requests_follow_expected_policy
+    assert result['status'] == case['expected']
+E   AssertionError: assert 'retrieval_only' == 'no_match'
+E     
+E     - no_match
+E     + retrieval_only
+_______ test_verified_but_insufficient_protein_is_no_match_not_unknown ________
+tests\test_dev_robustness.py:118: in test_verified_but_insufficient_protein_is_no_match_not_unknown
+    assert runtime(Store([low])).recommend('At least 37 g protein per serving in a meal.')['status']=='no_match'
+E   AssertionError: assert 'insufficient_evidence' == 'no_match'
+E     
+E     - no_match
+E     + insufficient_evidence
+_____ test_pickup_address_requires_verified_location_not_name_or_caption ______
+tests\test_dev_robustness.py:141: in test_pickup_address_requires_verified_location_not_name_or_caption
+    assert runtime(Store([wrong])).recommend('A dish with a verified pickup address in District 8.')['status']=='no_match'
+E   AssertionError: assert 'insufficient_evidence' == 'no_match'
+E     
+E     - no_match
+E     + insufficient_evidence
+=========================== short test summary info ===========================
+FAILED tests/test_dev_robustness.py::test_new_dev_requests_follow_expected_policy[DEV-R19]
+FAILED tests/test_dev_robustness.py::test_verified_but_insufficient_protein_is_no_match_not_unknown
+FAILED tests/test_dev_robustness.py::test_pickup_address_requires_verified_location_not_name_or_caption
+3 failed, 54 passed in 1.21s

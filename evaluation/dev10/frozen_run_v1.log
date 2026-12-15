@@ -1,0 +1,29 @@
+Frozen dev10/v1 verified: 24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1906.54it/s]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 21038.39it/s]
+frozen_representatives DEV-01: RETURNED_RANKING; Phở bò=1, Bún bò Huế=1
+frozen_representatives DEV-02: RETURNED_RANKING; Gỏi cuốn tôm thịt=2
+frozen_representatives DEV-03: RETURNED_RANKING; Bánh xèo=2, Bánh cuốn nhân thịt=0, Cơm tấm sườn=0
+frozen_representatives DEV-04: RETURNED_RANKING; Phở gà=2, Bún bò Huế=2, Hủ tiếu Nam Vang nước=2
+frozen_representatives DEV-05: RETURNED_RANKING; Hủ tiếu Nam Vang nước=2, Bún bò Huế=2, Phở bò=2
+frozen_representatives DEV-06: NEEDS_CONFIRMATION; []
+frozen_representatives DEV-07: ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE; []
+frozen_representatives DEV-08: RETURNED_RANKING; Gỏi cuốn tôm thịt=2
+frozen_representatives DEV-09: ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE; []
+frozen_representatives DEV-10: ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH; []
+full_gallery_diagnostic DEV-01: RETURNED_RANKING; Phở bò=1, Bún bò Huế=1
+full_gallery_diagnostic DEV-02: RETURNED_RANKING; Gỏi cuốn tôm thịt=2
+full_gallery_diagnostic DEV-03: RETURNED_RANKING; Bánh xèo=2, Bánh cuốn nhân thịt=0, Cơm tấm sườn=0
+full_gallery_diagnostic DEV-04: RETURNED_RANKING; Phở gà=2, Bún bò Huế=2, Hủ tiếu Nam Vang nước=2
+full_gallery_diagnostic DEV-05: RETURNED_RANKING; Hủ tiếu Nam Vang nước=2, Bún bò Huế=2, Phở bò=UNJUDGED_VARIANT
+full_gallery_diagnostic DEV-06: NEEDS_CONFIRMATION; []
+full_gallery_diagnostic DEV-07: ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE; []
+full_gallery_diagnostic DEV-08: RETURNED_RANKING; Gỏi cuốn tôm thịt=2
+full_gallery_diagnostic DEV-09: ABSTAIN_INSUFFICIENT_REQUIRED_EVIDENCE; []
+full_gallery_diagnostic DEV-10: ABSTAIN_VERIFIED_CLOSED_CATALOG_NO_MATCH; []
+Frozen dev10/v1 verified: 24a9fa3ac7ed6cc744f679fcf140eb0f7af5bce05f10557481817a926fd549e4
+{"cases_attempted": 10, "returned_ranking_cases": 6, "needs_confirmation": ["DEV-06"], "evidence_abstentions": ["DEV-07", "DEV-09"], "verified_no_match": ["DEV-10"], "all_qrel_counts": {"0": 96, "2": 20, "1": 6, "U": 18}, "returned_label_counts": {"1": 2, "2": 9, "0": 2}, "full_ranking_metrics_available_for": ["DEV-02", "DEV-03"], "aggregate_metric": null, "aggregate_exclusion": "U in frozen qrels and DEV-06 clarification; no average pretending all ten have complete ranked outcomes."}

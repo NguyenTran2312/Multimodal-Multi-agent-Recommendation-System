@@ -3,6 +3,10 @@ from __future__ import annotations
 from typing import Callable, TypedDict
 
 from src.agents.schemas import RecommendationResponse, UserPreferences
+from src.retrieval.image_query import ImageQueryClarification
+from src.retrieval.dish_constraints import resolve_dish_preferences
+from src.retrieval.request_policy import (RequestBlocked, blocked_result,
+    ensure_query_context, filter_evidence_candidates)
 
 
 class WorkflowError(RuntimeError):
@@ -11,6 +15,12 @@ class WorkflowError(RuntimeError):
 
 class RecommendationState(TypedDict, total=False):
     query: str
+    query_image: object
+    confirmed_image_concept: str | None
+    image_diagnostics: dict
+    clarification: str
+    evidence_message: str
+    policy_diagnostics: dict
     preferences: UserPreferences
     profile: object
     candidates: list[dict]
@@ -41,16 +51,49 @@ class RecommendationWorkflow:
         self.nutrition_agent = nutrition_agent
         self.recommender = recommender
 
-    def recommend(self, query: str) -> dict:
+    def retrieve_state(self, state: dict) -> dict:
+        details = {}
+        preferences = state['preferences']
+        kwargs = {}
+        if state.get('query_image') is not None:
+            kwargs = dict(query_image=state['query_image'],
+                          confirmed_image_concept=state.get('confirmed_image_concept'),
+                          image_diagnostics=details)
         try:
-            preferences = self.preference_extractor(query)
-            candidates = self.retrieve(query, preferences)
+            preferences = resolve_dish_preferences(state['query'], state['preferences'])
+            ensure_query_context(state['query'], state.get('query_image'), preferences)
+            candidates = self.retrieve(state['query'], preferences, **kwargs)
+            if candidates:
+                candidates = filter_evidence_candidates(candidates,
+                    preferences.strict_constraints.model_dump(exclude_none=True), state['query'])
+        except RequestBlocked as exc:
+            return {**blocked_result(exc), 'preferences': preferences}
+        except ImageQueryClarification as exc:
+            return dict(candidates=[],status='needs_clarification',clarification=str(exc),
+                        image_diagnostics=exc.details)
+        return dict(candidates=candidates,image_diagnostics=details,preferences=preferences)
+
+    def recommend(self, query: str = '', *, query_image=None, confirmed_image_concept=None) -> dict:
+        try:
+            query = query or ''
+            if not query.strip() and query_image is None:
+                raise WorkflowError('Cần nhập text hoặc một ảnh query.')
+            if confirmed_image_concept is not None and query_image is None:
+                raise WorkflowError('Cần ảnh query để xác nhận concept trong ảnh.')
+            ensure_query_context(query, query_image)
+            preferences = self.preference_extractor(query) if query.strip() else UserPreferences()
+            retrieved = self.retrieve_state(dict(query=query,preferences=preferences,query_image=query_image,
+                                                 confirmed_image_concept=confirmed_image_concept))
+            candidates = retrieved['candidates']
+            preferences = retrieved.get('preferences', preferences)
             if not candidates:
-                return {"status": "no_match", "query": query, "candidates": []}
+                return {"query":query,"preferences":preferences,**retrieved,
+                        "status":retrieved.get('status','no_match')}
 
             profile = self.profile_agent(preferences)
             analyses = {
                 "user_query": query,
+                "image_query": retrieved['image_diagnostics'],
                 "trends": self.trend_agent(candidates, preferences),
                 "style": self.style_agent(candidates, preferences),
                 "nutrition": self.nutrition_agent(candidates, preferences),
@@ -70,7 +113,10 @@ class RecommendationWorkflow:
                 "candidates": candidates,
                 "analyses": analyses,
                 "recommendations": recommendations,
+                "image_diagnostics": retrieved['image_diagnostics'],
             }
+        except RequestBlocked as exc:
+            return {'query': query, **blocked_result(exc)}
         except WorkflowError:
             raise
         except Exception as exc:
@@ -78,12 +124,27 @@ class RecommendationWorkflow:
 
 
 class CompiledGraphWorkflow:
-    def __init__(self, graph):
+    def __init__(self, graph, *, retrieval_only=False, image_concepts=None):
         self.graph = graph
+        self.retrieval_only = retrieval_only
+        self.image_concepts = image_concepts or {}
 
-    def recommend(self, query: str) -> dict:
+    def recommend(self, query: str = '', *, query_image=None, confirmed_image_concept=None) -> dict:
         try:
-            return self.graph.invoke({"query": query})
+            query = query or ''
+            if not query.strip() and query_image is None:
+                raise WorkflowError('Cần nhập text hoặc một ảnh query.')
+            if confirmed_image_concept is not None and query_image is None:
+                raise WorkflowError('Cần ảnh query để xác nhận concept trong ảnh.')
+            ensure_query_context(query, query_image)
+            state = dict(query=query,query_image=query_image,confirmed_image_concept=confirmed_image_concept)
+            options = {'interrupt_after':['retrieve']} if self.retrieval_only else {}
+            result = self.graph.invoke(state, **options)
+            if self.retrieval_only:
+                result.setdefault('status','retrieval_only' if result.get('candidates') else 'no_match')
+            return result
+        except RequestBlocked as exc:
+            return {'query': query, **blocked_result(exc)}
         except WorkflowError:
             raise
         except Exception as exc:
@@ -102,16 +163,14 @@ def build_recommendation_graph(workflow: RecommendationWorkflow):
     graph = StateGraph(RecommendationState)
 
     def extract(state: RecommendationState):
-        return {"preferences": workflow.preference_extractor(state["query"])}
+        return {"preferences": workflow.preference_extractor(state["query"]) if state["query"].strip() else UserPreferences()}
 
     def retrieve(state: RecommendationState):
-        return {
-            "candidates": workflow.retrieve(state["query"], state["preferences"]),
-        }
+        return workflow.retrieve_state(state)
 
     def profile(state: RecommendationState):
         if not state["candidates"]:
-            return {"status": "no_match"}
+            return {"status": state.get('status','no_match')}
         return {"profile": workflow.profile_agent(state["preferences"])}
 
     def trends(state: RecommendationState):
@@ -131,9 +190,10 @@ def build_recommendation_graph(workflow: RecommendationWorkflow):
 
     def final(state: RecommendationState):
         if not state["candidates"]:
-            return {"status": "no_match"}
+            return {"status": state.get('status','no_match')}
         analyses = {
             "user_query": state["query"],
+            "image_query": state.get('image_diagnostics',{}),
             "trends": state.get("trends"),
             "style": state.get("style"),
             "nutrition": state.get("nutrition"),

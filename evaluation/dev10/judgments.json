@@ -1,0 +1,1868 @@
+{
+  "annotator": "assistant, evidence-based dev judgments; not user-reviewed human ground truth",
+  "rubric_source": "approved_design.md",
+  "no_paid_judge_calls": true,
+  "labels_frozen_before_current_ranking": true,
+  "rows": [
+    {
+      "query_id": "DEV-01",
+      "concept_id": "pho_bo",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_hot",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "pho_ga",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_hot",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "bun_bo_hue",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_hot",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "bun_rieu_cua",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_hot",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_hot",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "mi_quang",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, served_hot",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "cao_lau",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, served_hot",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "bun_cha",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "bun_thit_nuong",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "banh_xeo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "com_tam_suon",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-01",
+      "concept_id": "banh_mi_kep",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "pho_bo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "pho_ga",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "bun_bo_hue",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "bun_rieu_cua",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "mi_quang",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "cao_lau",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "bun_cha",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "bun_thit_nuong",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": 1,
+      "reason": "Main need satisfied; soft preferences unsupported or mismatched: light_meal_fit, served_cold_or_room",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": 1,
+      "reason": "Main need satisfied; soft preferences unsupported or mismatched: light_meal_fit, served_cold_or_room",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "banh_xeo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "com_tam_suon",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-02",
+      "concept_id": "banh_mi_kep",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "pho_bo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "pho_ga",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "bun_bo_hue",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "bun_rieu_cua",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "mi_quang",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "cao_lau",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "bun_cha",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "bun_thit_nuong",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "banh_xeo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "com_tam_suon",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-03",
+      "concept_id": "banh_mi_kep",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "pho_bo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "pho_ga",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "bun_bo_hue",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "bun_rieu_cua",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "mi_quang",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "cao_lau",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "bun_cha",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "bun_thit_nuong",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "banh_xeo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "com_tam_suon",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-04",
+      "concept_id": "banh_mi_kep",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "pho_bo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "pho_ga",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "bun_bo_hue",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "bun_rieu_cua",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "mi_quang",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "cao_lau",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "bun_cha",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "bun_thit_nuong",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "banh_xeo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "com_tam_suon",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-05",
+      "concept_id": "banh_mi_kep",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "pho_bo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "pho_ga",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "bun_bo_hue",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "bun_rieu_cua",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "mi_quang",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "cao_lau",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "bun_cha",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "bun_thit_nuong",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "banh_xeo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "com_tam_suon",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-06",
+      "concept_id": "banh_mi_kep",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "pho_bo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "pho_ga",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "bun_bo_hue",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "bun_rieu_cua",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "mi_quang",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "cao_lau",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "bun_cha",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "bun_thit_nuong",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "banh_xeo",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "com_tam_suon",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-07",
+      "concept_id": "banh_mi_kep",
+      "label": null,
+      "reason": "NOT_RUN: original independent query image is still a placeholder.",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "pho_bo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "pho_ga",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "bun_bo_hue",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "bun_rieu_cua",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "mi_quang",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "cao_lau",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "bun_cha",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "bun_thit_nuong",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_cold_or_room",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: served_cold_or_room",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "banh_xeo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "com_tam_suon",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-08",
+      "concept_id": "banh_mi_kep",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: roll",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current catalog photo variants; recipe version alignment incomplete"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "pho_bo",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "pho_ga",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "bun_bo_hue",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "bun_rieu_cua",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: low_spice_confirmed",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "mi_quang",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, low_spice_confirmed",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "cao_lau",
+      "label": "U",
+      "reason": "Insufficient evidence for main need or hard constraint: noodle_soup, low_spice_confirmed",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "bun_cha",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "bun_thit_nuong",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "banh_xeo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "com_tam_suon",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-09",
+      "concept_id": "banh_mi_kep",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: noodle_soup",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "pho_bo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:3516663",
+        "commons:130623310"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Pho-Beef-Noodles-2008.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "pho_ga",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:76066247"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_Pho.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "bun_bo_hue",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:95980795"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_(20201109).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "bun_rieu_cua",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:10730598"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_cua_n%C6%B0%E1%BB%9Bc.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "hu_tieu_nam_vang_nuoc",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:89820376"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_Nam_vang_gi%C3%B2.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "mi_quang",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:119843025"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "cao_lau",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:10823964"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cao_L%E1%BA%A7u.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "bun_cha",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:10730767"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "bun_thit_nuong",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:17065497"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigon_Bun_thit_nuong.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "goi_cuon_tom_thit",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:26890179"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sommerruller_med_rejer_og_svinek%C3%B8d_(5674880455).jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "banh_cuon_nhan_thit",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:35190579"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vietnamese_minced_pork_rice_rolls.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "banh_xeo",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:149678602"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "com_tam_suon",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:4277475"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:C%C6%A1m_t%E1%BA%A5m_s%C6%B0%E1%BB%9Dn_b%C3%AC_ch%E1%BA%A3.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    },
+    {
+      "query_id": "DEV-10",
+      "concept_id": "banh_mi_kep",
+      "label": 0,
+      "reason": "Confirmed main-need or hard-constraint mismatch: sushi_nigiri, sushi_nigiri",
+      "evidence_refs": [
+        "commons:86440425",
+        "commons:146364392"
+      ],
+      "source_urls": [
+        "https://commons.wikimedia.org/wiki/File:01_Baoguette_Pork_Banh_Mi.jpg",
+        "https://commons.wikimedia.org/wiki/File:2023-12-10_Coffee_and_b%C3%A1nh_m%C3%AC_in_Saigon.jpg"
+      ],
+      "scope": "current closed 14-concept catalog"
+    }
+  ]
+}

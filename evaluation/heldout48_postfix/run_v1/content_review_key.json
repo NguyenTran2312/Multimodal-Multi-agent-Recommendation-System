@@ -1,0 +1,470 @@
+[
+  {
+    "blind_id": "B001",
+    "case_id": "PF48-31",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B002",
+    "case_id": "PF48-32",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B003",
+    "case_id": "PF48-36",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B004",
+    "case_id": "PF48-29",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B005",
+    "case_id": "PF48-48",
+    "methods": [
+      "M",
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B006",
+    "case_id": "PF48-37",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B007",
+    "case_id": "PF48-21",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B008",
+    "case_id": "PF48-40",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B009",
+    "case_id": "PF48-36",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B010",
+    "case_id": "PF48-46",
+    "methods": [
+      "M",
+      "C",
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B011",
+    "case_id": "PF48-25",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B012",
+    "case_id": "PF48-38",
+    "methods": [
+      "M",
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B013",
+    "case_id": "PF48-29",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B014",
+    "case_id": "PF48-22",
+    "methods": [
+      "T",
+      "C",
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B015",
+    "case_id": "PF48-31",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B016",
+    "case_id": "PF48-26",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B017",
+    "case_id": "PF48-38",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B018",
+    "case_id": "PF48-25",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B019",
+    "case_id": "PF48-30",
+    "methods": [
+      "M",
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B020",
+    "case_id": "PF48-32",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B021",
+    "case_id": "PF48-47",
+    "methods": [
+      "C",
+      "M",
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B022",
+    "case_id": "PF48-43",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B023",
+    "case_id": "PF48-25",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B024",
+    "case_id": "PF48-42",
+    "methods": [
+      "T",
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B025",
+    "case_id": "PF48-40",
+    "methods": [
+      "M",
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B026",
+    "case_id": "PF48-43",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B027",
+    "case_id": "PF48-37",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B028",
+    "case_id": "PF48-45",
+    "methods": [
+      "T",
+      "C",
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B029",
+    "case_id": "PF48-30",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B030",
+    "case_id": "PF48-21",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B031",
+    "case_id": "PF48-42",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B032",
+    "case_id": "PF48-41",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B033",
+    "case_id": "PF48-48",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B034",
+    "case_id": "PF48-44",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B035",
+    "case_id": "PF48-32",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B036",
+    "case_id": "PF48-24",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B037",
+    "case_id": "PF48-35",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B038",
+    "case_id": "PF48-33",
+    "methods": [
+      "C",
+      "T",
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B039",
+    "case_id": "PF48-31",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B040",
+    "case_id": "PF48-36",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B041",
+    "case_id": "PF48-44",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B042",
+    "case_id": "PF48-23",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B043",
+    "case_id": "PF48-41",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B044",
+    "case_id": "PF48-26",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B045",
+    "case_id": "PF48-21",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B046",
+    "case_id": "PF48-28",
+    "methods": [
+      "C",
+      "T",
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B047",
+    "case_id": "PF48-43",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B048",
+    "case_id": "PF48-23",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B049",
+    "case_id": "PF48-27",
+    "methods": [
+      "M",
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B050",
+    "case_id": "PF48-35",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B051",
+    "case_id": "PF48-23",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B052",
+    "case_id": "PF48-26",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B053",
+    "case_id": "PF48-41",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B054",
+    "case_id": "PF48-24",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B055",
+    "case_id": "PF48-44",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B056",
+    "case_id": "PF48-35",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B057",
+    "case_id": "PF48-29",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B058",
+    "case_id": "PF48-37",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B059",
+    "case_id": "PF48-34",
+    "methods": [
+      "M"
+    ]
+  },
+  {
+    "blind_id": "B060",
+    "case_id": "PF48-34",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B061",
+    "case_id": "PF48-27",
+    "methods": [
+      "T"
+    ]
+  },
+  {
+    "blind_id": "B062",
+    "case_id": "PF48-34",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B063",
+    "case_id": "PF48-24",
+    "methods": [
+      "C"
+    ]
+  },
+  {
+    "blind_id": "B064",
+    "case_id": "PF48-39",
+    "methods": [
+      "M",
+      "T",
+      "C"
+    ]
+  }
+]

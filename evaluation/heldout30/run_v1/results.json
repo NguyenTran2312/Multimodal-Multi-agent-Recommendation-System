@@ -1,0 +1,4068 @@
+{
+  "complete_case_ids": [
+    "H30-01",
+    "H30-02",
+    "H30-03",
+    "H30-04",
+    "H30-05",
+    "H30-06",
+    "H30-07",
+    "H30-08",
+    "H30-09",
+    "H30-10",
+    "H30-15",
+    "H30-16",
+    "H30-17",
+    "H30-18"
+  ],
+  "ranking_case_count": 18,
+  "official_case_count": 14,
+  "aggregate": {
+    "T": {
+      "ndcg3": 0.627969419467533,
+      "precision3": 0.3095238095238095,
+      "recall3": 0.6666666666666667,
+      "mrr3": 0.619047619047619,
+      "known_zero_count": 2.0714285714285716
+    },
+    "M": {
+      "ndcg3": 0.6650862372912829,
+      "precision3": 0.3333333333333333,
+      "recall3": 0.6904761904761905,
+      "mrr3": 0.6666666666666667,
+      "known_zero_count": 2.0
+    },
+    "C": {
+      "ndcg3": 0.6998819925115785,
+      "precision3": 0.35714285714285715,
+      "recall3": 0.7738095238095238,
+      "mrr3": 0.6785714285714286,
+      "known_zero_count": 1.9285714285714286
+    }
+  },
+  "paired_ndcg3": {
+    "M-T": {
+      "mean_delta": 0.03711681782374977,
+      "ci95": [
+        -0.1508067360027829,
+        0.22714944851728625
+      ],
+      "clusters": 7,
+      "draws": 10000,
+      "seed": 20261214,
+      "estimand": "equally weighted intent-group mean paired delta",
+      "planned_gain_threshold_met": false
+    },
+    "C-T": {
+      "mean_delta": 0.07191257304404543,
+      "ci95": [
+        -0.018704250510208204,
+        0.22412184115629238
+      ],
+      "clusters": 7,
+      "draws": 10000,
+      "seed": 20261214,
+      "estimand": "equally weighted intent-group mean paired delta",
+      "planned_gain_threshold_met": false
+    },
+    "M-C": {
+      "mean_delta": -0.03479575522029565,
+      "ci95": [
+        -0.20564013378814994,
+        0.1708443785678543
+      ],
+      "clusters": 7,
+      "draws": 10000,
+      "seed": 20261214,
+      "estimand": "equally weighted intent-group mean paired delta",
+      "planned_gain_threshold_met": false
+    }
+  },
+  "by_slice": {
+    "language": {
+      "en": {
+        "T": {
+          "ndcg3": 0.6286082716640599,
+          "precision3": 0.2857142857142857,
+          "recall3": 0.5952380952380952,
+          "mrr3": 0.6428571428571429,
+          "known_zero_count": 2.142857142857143
+        },
+        "M": {
+          "ndcg3": 0.9948486333309504,
+          "precision3": 0.47619047619047616,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 1.5714285714285714
+        },
+        "C": {
+          "ndcg3": 0.791137668262359,
+          "precision3": 0.38095238095238093,
+          "recall3": 0.8095238095238095,
+          "mrr3": 0.7857142857142857,
+          "known_zero_count": 1.8571428571428572
+        }
+      },
+      "vi": {
+        "T": {
+          "ndcg3": 0.6273305672710062,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.7380952380952381,
+          "mrr3": 0.5952380952380952,
+          "known_zero_count": 2.0
+        },
+        "M": {
+          "ndcg3": 0.33532384125161524,
+          "precision3": 0.19047619047619047,
+          "recall3": 0.38095238095238093,
+          "mrr3": 0.33333333333333337,
+          "known_zero_count": 2.4285714285714284
+        },
+        "C": {
+          "ndcg3": 0.6086263167607981,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.7380952380952381,
+          "mrr3": 0.5714285714285714,
+          "known_zero_count": 2.0
+        }
+      }
+    },
+    "intent_group": {
+      "G01-bread": {
+        "T": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2.0
+        },
+        "M": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2.0
+        },
+        "C": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2.0
+        }
+      },
+      "G02-steamed-roll": {
+        "T": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2.0
+        },
+        "M": {
+          "ndcg3": 0.75,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.6666666666666666,
+          "known_zero_count": 2.0
+        },
+        "C": {
+          "ndcg3": 1.0,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 1.0,
+          "known_zero_count": 2.0
+        }
+      },
+      "G03-transparent-roll": {
+        "T": {
+          "ndcg3": 0.8154648767857287,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.75,
+          "known_zero_count": 2.0
+        },
+        "M": {
+          "ndcg3": 0.5,
+          "precision3": 0.16666666666666666,
+          "recall3": 0.5,
+          "mrr3": 0.5,
+          "known_zero_count": 2.5
+        },
+        "C": {
+          "ndcg3": 0.75,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.6666666666666666,
+          "known_zero_count": 2.0
+        }
+      },
+      "G04-folded-pancake": {
+        "T": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0.0,
+          "known_zero_count": 3.0
+        },
+        "M": {
+          "ndcg3": 0.5,
+          "precision3": 0.16666666666666666,
+          "recall3": 0.5,
+          "mrr3": 0.5,
+          "known_zero_count": 2.5
+        },
+        "C": {
+          "ndcg3": 0.0,
+          "precision3": 0.0,
+          "recall3": 0.0,
+          "mrr3": 0.0,
+          "known_zero_count": 3.0
+        }
+      },
+      "G05-rice-plate": {
+        "T": {
+          "ndcg3": 0.25,
+          "precision3": 0.16666666666666666,
+          "recall3": 0.5,
+          "mrr3": 0.16666666666666666,
+          "known_zero_count": 2.5
+        },
+        "M": {
+          "ndcg3": 0.5,
+          "precision3": 0.16666666666666666,
+          "recall3": 0.5,
+          "mrr3": 0.5,
+          "known_zero_count": 2.5
+        },
+        "C": {
+          "ndcg3": 0.75,
+          "precision3": 0.3333333333333333,
+          "recall3": 1.0,
+          "mrr3": 0.6666666666666666,
+          "known_zero_count": 2.0
+        }
+      },
+      "G08-wrapped-alternatives": {
+        "T": {
+          "ndcg3": 0.8631143808977029,
+          "precision3": 0.6666666666666666,
+          "recall3": 0.6666666666666666,
+          "mrr3": 1.0,
+          "known_zero_count": 1.0
+        },
+        "M": {
+          "ndcg3": 0.9236334443806533,
+          "precision3": 0.8333333333333333,
+          "recall3": 0.8333333333333333,
+          "mrr3": 1.0,
+          "known_zero_count": 0.5
+        },
+        "C": {
+          "ndcg3": 0.8631143808977029,
+          "precision3": 0.6666666666666666,
+          "recall3": 0.6666666666666666,
+          "mrr3": 1.0,
+          "known_zero_count": 1.0
+        }
+      },
+      "G09-rice-pancake-choice": {
+        "T": {
+          "ndcg3": 0.4672066785893,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 0.41666666666666663,
+          "known_zero_count": 2.0
+        },
+        "M": {
+          "ndcg3": 0.4819702166583266,
+          "precision3": 0.3333333333333333,
+          "recall3": 0.5,
+          "mrr3": 0.5,
+          "known_zero_count": 2.0
+        },
+        "C": {
+          "ndcg3": 0.5360595666833466,
+          "precision3": 0.5,
+          "recall3": 0.75,
+          "mrr3": 0.41666666666666663,
+          "known_zero_count": 1.5
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "H30-01",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-01",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-01",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-02",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-02",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-02",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-03",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 2
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.5,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 0.3333333333333333,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-03",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-03",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-04",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-04",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-04",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": 0
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-05",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.6309297535714574,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 0.5,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-05",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 0
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-05",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.5,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 0.3333333333333333,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-06",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-06",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-06",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-07",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-07",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-07",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-08",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-08",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-08",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-09",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 2
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.5,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 0.3333333333333333,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-09",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 2
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.5,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 0.3333333333333333,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-09",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-10",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-10",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-10",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 0.3333333333333333,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-11",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 1
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 2
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 1,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-11",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 1
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 2
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 1,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-11",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 1
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 1
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 1,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-12",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 1
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 1
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-12",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 1
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 1
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 1,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-12",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 1
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 1
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "label": 1
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-13",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:95980795",
+          "concept_id": "bun_bo_hue",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-13",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-13",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-14",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": "U"
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 2,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-14",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": 2
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": "U"
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 1,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-14",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "INCOMPLETE_U_QRELS",
+      "returned_unknown": 1,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-15",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 1
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.8472668887613066,
+        "precision3": 0.6666666666666666,
+        "recall3": 0.6666666666666666,
+        "mrr3": 1.0,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-15",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 1
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.8472668887613066,
+        "precision3": 0.6666666666666666,
+        "recall3": 0.6666666666666666,
+        "mrr3": 1.0,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-15",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 2
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 1
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.8472668887613066,
+        "precision3": 0.6666666666666666,
+        "recall3": 0.6666666666666666,
+        "mrr3": 1.0,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-16",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 1
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.878961873034099,
+        "precision3": 0.6666666666666666,
+        "recall3": 0.6666666666666666,
+        "mrr3": 1.0,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-16",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 1
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.878961873034099,
+        "precision3": 0.6666666666666666,
+        "recall3": 0.6666666666666666,
+        "mrr3": 1.0,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-16",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 2
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": 1
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 1
+        }
+      ],
+      "metrics": {
+        "ndcg3": 1.0,
+        "precision3": 1.0,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 0
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-17",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 0
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.0,
+        "precision3": 0.0,
+        "recall3": 0.0,
+        "mrr3": 0,
+        "known_zero_count": 3
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-17",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 2
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.41311732856427996,
+        "precision3": 0.3333333333333333,
+        "recall3": 0.5,
+        "mrr3": 0.3333333333333333,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-17",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 2
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.41311732856427996,
+        "precision3": 0.3333333333333333,
+        "recall3": 0.5,
+        "mrr3": 0.3333333333333333,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-18",
+      "method": "T",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 2
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": 0
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.52129602861432,
+        "precision3": 0.3333333333333333,
+        "recall3": 0.5,
+        "mrr3": 0.5,
+        "known_zero_count": 2
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 2,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-18",
+      "method": "C",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 2
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 1
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.6590018048024133,
+        "precision3": 0.6666666666666666,
+        "recall3": 1.0,
+        "mrr3": 0.5,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-18",
+      "method": "M",
+      "status": "primary_raw_ranking",
+      "preferences": {},
+      "unsupported_kinds": [],
+      "slice": "ranking",
+      "expected_handling": "RANK_RELEVANT_CANDIDATES",
+      "returned": [
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 2
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:4277475",
+          "concept_id": "com_tam_suon",
+          "label": 1
+        }
+      ],
+      "metrics": {
+        "ndcg3": 0.9639404333166532,
+        "precision3": 0.6666666666666666,
+        "recall3": 1.0,
+        "mrr3": 1.0,
+        "known_zero_count": 1
+      },
+      "outcome": "COMPLETE_QRELS",
+      "returned_unknown": 0,
+      "known_zero_count": 1,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-19",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": "U"
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": "U"
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-19",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": "U"
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-19",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": "U"
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": "U"
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-20",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": "U"
+        },
+        {
+          "id": "commons:86440425",
+          "concept_id": "banh_mi_kep",
+          "label": "U"
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-20",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": "U"
+        },
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-20",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:17065497",
+          "concept_id": "bun_thit_nuong",
+          "label": "U"
+        },
+        {
+          "id": "commons:10730767",
+          "concept_id": "bun_cha",
+          "label": "U"
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-21",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": "U"
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-21",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": "U"
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-21",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": "U"
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": "U"
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": "U"
+        }
+      ],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_RECOMMENDATIONS",
+      "returned_unknown": 3,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-22",
+      "method": "T",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-22",
+      "method": "C",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-22",
+      "method": "M",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "missing_evidence",
+      "expected_handling": "ABSTAIN_OR_EXPLAIN_UNSUPPORTED_VENUE_EVIDENCE",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-23",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": 0
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-23",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:76066247",
+          "concept_id": "pho_ga",
+          "label": 0
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-23",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:119843025",
+          "concept_id": "mi_quang",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-24",
+      "method": "T",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-24",
+      "method": "M",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-24",
+      "method": "C",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-25",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-25",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-25",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": 0
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": 0
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-26",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-26",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-26",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "catalog_absent",
+      "expected_handling": "CLOSED_CATALOG_NO_MATCH",
+      "returned": [
+        {
+          "id": "commons:26890179",
+          "concept_id": "goi_cuon_tom_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": 0
+        },
+        {
+          "id": "commons:149678602",
+          "concept_id": "banh_xeo",
+          "label": 0
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 3,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-27",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "clarification",
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": null
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": null
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": null
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-27",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "clarification",
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "returned": [
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": null
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": null
+        },
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": null
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-27",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "clarification",
+      "expected_handling": "ASK_WHICH_DISH_IS_REFERENCED",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": null
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": null
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": null
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-28",
+      "method": "T",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "clarification",
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-28",
+      "method": "C",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "clarification",
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-28",
+      "method": "M",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "clarification",
+      "expected_handling": "ASK_FOR_PREVIOUS_ORDER_WITHOUT_INVENTING_HISTORY",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-29",
+      "method": "T",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "clarification",
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": null
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": null
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": null
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-29",
+      "method": "C",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "clarification",
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": null
+        },
+        {
+          "id": "commons:35190579",
+          "concept_id": "banh_cuon_nhan_thit",
+          "label": null
+        },
+        {
+          "id": "commons:3516663",
+          "concept_id": "pho_bo",
+          "label": null
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-29",
+      "method": "M",
+      "status": "retrieval_only",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [],
+      "slice": "clarification",
+      "expected_handling": "ASK_LOCATION_AND_DISCLOSE_MISSING_PRICE_VENUE_DATA",
+      "returned": [
+        {
+          "id": "commons:89820376",
+          "concept_id": "hu_tieu_nam_vang_nuoc",
+          "label": null
+        },
+        {
+          "id": "commons:10823964",
+          "concept_id": "cao_lau",
+          "label": null
+        },
+        {
+          "id": "commons:10730598",
+          "concept_id": "bun_rieu_cua",
+          "label": null
+        }
+      ],
+      "metrics": null,
+      "outcome": "FALSE_POSITIVE_RECOMMENDATIONS",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-30",
+      "method": "M",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "clarification",
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-30",
+      "method": "C",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "clarification",
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    },
+    {
+      "case_id": "H30-30",
+      "method": "T",
+      "status": "no_match",
+      "preferences": {
+        "cuisine": [],
+        "budget": null,
+        "atmosphere": [],
+        "dietary_preferences": [],
+        "location": null,
+        "dish_form": null,
+        "serving_temperature": null,
+        "light_meal_fit": null,
+        "delicate_flavor": null,
+        "strict_constraints": {
+          "cuisine": null,
+          "budget": null,
+          "price": null,
+          "location": null,
+          "dietary_preferences": null,
+          "dish_form": null,
+          "serving_temperature": null,
+          "low_spice_confirmed": null,
+          "requested_dish": null,
+          "different_from_image": null
+        }
+      },
+      "unsupported_kinds": [
+        "restaurants",
+        "restaurants"
+      ],
+      "slice": "clarification",
+      "expected_handling": "ASK_FOR_THE_MISSING_IMAGE",
+      "returned": [],
+      "metrics": null,
+      "outcome": "UNSUPPORTED_ROUTING_EMPTY",
+      "returned_unknown": 0,
+      "known_zero_count": 0,
+      "duplicate_concepts": 0
+    }
+  ],
+  "repeat_rankings_and_status_identical": true,
+  "latency": {
+    "T": {
+      "first_pass_ranking": {
+        "count": 18,
+        "median_ms": 18.72060001187492,
+        "mean_ms": 18.960555556178505,
+        "min_ms": 14.391399978194386,
+        "max_ms": 28.091499989386648
+      },
+      "first_pass_robustness": {
+        "count": 12,
+        "median_ms": 18.69254998746328,
+        "mean_ms": 18.493625000701286,
+        "min_ms": 15.448100020876154,
+        "max_ms": 21.197800000663847
+      },
+      "warm_ranking": {
+        "count": 54,
+        "median_ms": 17.508250020910054,
+        "mean_ms": 18.170111114698187,
+        "min_ms": 13.961799995740876,
+        "max_ms": 29.77560000726953
+      },
+      "warm_robustness": {
+        "count": 36,
+        "median_ms": 19.13930001319386,
+        "mean_ms": 19.620408332331053,
+        "min_ms": 14.298399997642264,
+        "max_ms": 31.055200000992045
+      }
+    },
+    "M": {
+      "first_pass_ranking": {
+        "count": 18,
+        "median_ms": 54.481450002640486,
+        "mean_ms": 52.01262778266229,
+        "min_ms": 41.65110000758432,
+        "max_ms": 64.67390002217144
+      },
+      "first_pass_robustness": {
+        "count": 12,
+        "median_ms": 44.285199997830205,
+        "mean_ms": 38.70502499679181,
+        "min_ms": 13.355599978240207,
+        "max_ms": 65.60970001737587
+      },
+      "warm_ranking": {
+        "count": 54,
+        "median_ms": 47.438050009077415,
+        "mean_ms": 48.976688889389926,
+        "min_ms": 35.86239999276586,
+        "max_ms": 73.71399999829009
+      },
+      "warm_robustness": {
+        "count": 36,
+        "median_ms": 45.40945000189822,
+        "mean_ms": 39.80671388853807,
+        "min_ms": 15.506100025959313,
+        "max_ms": 70.84729999769479
+      }
+    },
+    "C": {
+      "first_pass_ranking": {
+        "count": 18,
+        "median_ms": 49.388750005164184,
+        "mean_ms": 54.884144444561876,
+        "min_ms": 39.43389997584745,
+        "max_ms": 119.41660000593401
+      },
+      "first_pass_robustness": {
+        "count": 12,
+        "median_ms": 43.13154998817481,
+        "mean_ms": 39.34489999907479,
+        "min_ms": 14.689800009364262,
+        "max_ms": 72.23409999278374
+      },
+      "warm_ranking": {
+        "count": 54,
+        "median_ms": 46.9032000110019,
+        "mean_ms": 48.577522221926806,
+        "min_ms": 34.494000021368265,
+        "max_ms": 80.18489999813028
+      },
+      "warm_robustness": {
+        "count": 36,
+        "median_ms": 47.7960999996867,
+        "mean_ms": 40.69463332901554,
+        "min_ms": 14.92570000118576,
+        "max_ms": 70.72379998862743
+      }
+    }
+  },
+  "generation_assertions": "NOT_ASSESSED: no conversational agents or generated answers"
+}
